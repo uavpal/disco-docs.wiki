@@ -1,0 +1,7 @@
+==buttons==
+Button presses in firmware 1.7.0:
+* 1 short press: on/off
+* 2 short presses: enable USB network and telnet (purple fast blink)
+* 3 short presses: switch between Parrot Autopilot (with skycontroller/freefligh etc) and Arduplane (https://community.parrot.com/t5/Disco-Knowledge-Base/Arduplane-for-Parrot-Disco/ta-p/154274)
+* long press: switch to 5Ghz or back to 2.5Ghz (default)
+* very long press: reset to factory default
