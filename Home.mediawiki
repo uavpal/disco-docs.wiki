@@ -1,0 +1,7 @@
+Welcome to the disco-docs wiki!
+* [[Batteries]] - extending flight time
+* [[Protection]] - keeping your Disco alive
+* [[Buttons and lights]] - understanding the controls
+* [[photos and videos]] - overlays, 360 pictures
+* [[flightdata]]
+* [[hardware mods]] not covered in [[protection]]; nice blinky lights and stuff
