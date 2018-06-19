@@ -1,0 +1,1 @@
+Want to chat? Add something? Join [https://uavpal.slack.com/ uavpal on Slack].
