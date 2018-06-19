@@ -1,4 +1,5 @@
-==Documentation for the Parrot Disco FPV==
+=Documentation for the Parrot Disco FPV=
+
 The French company Parrot made an "airplane drone" (fixed wing/flying wing/rc plane/sUA/UAV). The Disco was launched in 2016 and discontinued in 2018.
 It features a an EPP ('styrofoam') body, a Linux/Android-based flight computer and 180 degree camera.
 * [[Batteries]] - extending flight time
