@@ -1,0 +1,43 @@
+Replacing (or supplementing) your stock battery with a larger capacity battery can extend the flight time from 45 minutes to well over an hour. On the bottom of this page you can find some general information about batteries.
+==Requirements== 
+* 11.1V, but the CHUCK (and motor) can take more
+* 14A battery requirement during take-off; when cruising the current is 6-8A (unverified)
+** the label on the Disco says 30A
+* balanced (the battery sits about in the middle, but too heavy or too much to a side makes your Disco unstable)
+* dimensions: ??
+** you can cut out a bit of foam, but the servo wires run close to the battery
+** there's a bit of spare height available as-is
+* XT60 connector
+==Software configuration of custom batteries==
+When using custom batteries "you do also have to update a voltage table in the disco to get a proper % remaining reading with these packs as the Disco does not measure current but uses a voltage under load to determine how much is remaining. "
+==Stock equipment==
+* a 2.7Ah battery, 10C
+* a balance charger 
+* the SkyController 2 has it's own battery, charged with the  
+
+==Popular battery upgrades==
+* Turingy/Multistar is Hobbyking's own brand
+* Battery packs sold on eBay and Aliexpress often have poor quality
+==18650 battery packs==
+There are mixed reviews on using 3S Li Ion packs <ref>https://www.rcgroups.com/forums/showpost.php?s=698f68a404429deff8bd0a8c61545523&p=39822551&postcount=2940</ref>
+* Some fly 3S2P cells made of 18650 cells. Those cells are cheap and relatively light.
+* modern 18650 cells exist that supply 30A, so in theory a 3S1P would suffice.
+
+==Battery basics==
+* 3000mAh is 3Ah, meaning the '[https://en.wikipedia.org/wiki/Ampere_hour Amp hour]' capacity: a 3Ah battery can provide a stream of 3 Ampere for 1 hour or 1 Ampere for 3 hours.
+* 1 C means "can discharge (supply it's full capacity to the drone) in one hour". So a 3Ah battery that is 10C, can give 3*10=30A of continuous power. A 2.5Ah battery that is 20C, could give 2.5*20=50A.
+** there is a difference in continuous C, peak C, and charging C.
+
+* the term 'LiPo pack' is commonly used for flat battery packs common in RC and thin laptops
+** the term 'LiIon" or "Li-Ion" is commonly used for round cells, like the ubiquitous '18650' that looks like a fat penlite - found in Tesla's, vapers, older laptops.
+* normal cells deliver 3.7V and are charged at 4.2V.
+** "LiHV" cells run at 3.8V; some Multistar batteries are LiHV
+** some cells still deliver 3.6V, but are rare
+* 3S means three in series, so 3.7V*3=11.1V, or 3.8V*3=11.4V
+* 3S2P means three in series, but two parallel, to double the power
+* (LiFePo4 can safely be ignored)
+
+* because the battery pack consists of three cells, each cell has to be balanced while charging: hence, you need a balance charger.
+
+==references==
+<references />
