@@ -1,11 +1,12 @@
 ==Specs==
-* No 5Ghz?
+* No 5.8Ghz (in contrast to the Skycontroller 1)
+* No GPS (you'll use the GPS on your phone/tablet to see your position relative to your Disco)
 * Android-like Linux OS
 
 ==Firmware hacking==
 The firmware runs an Android-like Linux and has 'adb' (Android Debugging Bridge) enabled by default.
 
-The skycontroller2 connects to the drone over IP, and has a session on port 9988. Thus, you can find the Skycontroller's IP address from the Disco using the command <code>netstat -nu |grep 9988 </code>. Then you can connect with <code>/data/ftp/uavpal/bin/adb connect <ip>:9050</code>.<ref>https://github.com/uavpal/disco4g/tree/master/skycontroller2</ref>
+The Skycontroller2 connects to the Disco over IP, and has a session on port 9988. Thus, you can find the Skycontroller's IP address from the Disco using the command <code>netstat -nu |grep 9988 </code>. Then you can connect with <code>/data/ftp/uavpal/bin/adb connect <ip>:9050</code>.<ref>https://github.com/uavpal/disco4g/tree/master/skycontroller2</ref>
 
 ==Mod: smoother control with longer joysticks==
 You can drop a 2.87mm screw in the joystick to elongate it.<ref>https://www.youtube.com/watch?v=MF9Qv2D3W14</ref>
