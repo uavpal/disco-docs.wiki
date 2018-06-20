@@ -1,0 +1,2 @@
+==DIY 'foldable hiking case'==
+Ray Leung made a case out of corrugated plastic sheets<ref>https://www.youtube.com/watch?v=rr9f66wv0yQ</ref>, Ian Perry made a nice how-to.<ref>https://www.youtube.com/watch?v=rr9BcBG8bwU</ref>.
