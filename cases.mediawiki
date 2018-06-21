@@ -1,5 +1,5 @@
 ==DIY 'corriboard case'==
-Ray Leung made a hiking case out of [https://en.wikipedia.org/wiki/Corrugated_plastic corrugated plastic sheets]<ref>https://www.youtube.com/watch?v=rr9f66wv0yQ</ref>, Ian Perry made a nice how-to.<ref>https://www.youtube.com/watch?v=rr9BcBG8bwU</ref>.
+Ray Leung made a hiking case out of [https://en.wikipedia.org/wiki/Corrugated_plastic corrugated plastic sheets (corriboard)]<ref>https://www.youtube.com/watch?v=rr9f66wv0yQ</ref>, Ian Perry made a nice how-to.<ref>https://www.youtube.com/watch?v=rr9BcBG8bwU</ref>. The inside can be padded and the case can be secured with glue, zip-ties and [https://en.wikipedia.org/wiki/Hook-and-loop_fastener velcro]
 
 For convenience sake, these are the blueprints from Ian Perry's video:
 [[https://github.com/uavpal/disco-docs/blob/master/corriboard%20case/Disco%20DIY%20carry%20pack%20main%20part.jpg|blueprint with dimensions for main part]]
