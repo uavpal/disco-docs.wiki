@@ -1,3 +1,8 @@
+==General requirements==
+When wings and body are put on top of each other, they span about 42cm*25cm.
+
+The most sensitive to protect are the servo connectors, the motor, and the camera. The wings should not be able to warp (over time).
+
 ==DIY 'corriboard case'==
 Ray Leung made a hiking case out of [https://en.wikipedia.org/wiki/Corrugated_plastic corrugated plastic sheets (corriboard)]<ref>https://www.youtube.com/watch?v=rr9f66wv0yQ</ref>, Ian Perry made a nice how-to.<ref>https://www.youtube.com/watch?v=rr9BcBG8bwU</ref>. The inside can be padded and the case can be secured with glue, zip-ties and [https://en.wikipedia.org/wiki/Hook-and-loop_fastener velcro]
 
