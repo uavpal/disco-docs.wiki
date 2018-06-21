@@ -1,5 +1,13 @@
-==DIY 'foldable hiking case'==
-Ray Leung made a case out of corrugated plastic sheets<ref>https://www.youtube.com/watch?v=rr9f66wv0yQ</ref>, Ian Perry made a nice how-to.<ref>https://www.youtube.com/watch?v=rr9BcBG8bwU</ref>.
+==DIY 'corriboard case'==
+Ray Leung made a hiking case out of [https://en.wikipedia.org/wiki/Corrugated_plastic corrugated plastic sheets]<ref>https://www.youtube.com/watch?v=rr9f66wv0yQ</ref>, Ian Perry made a nice how-to.<ref>https://www.youtube.com/watch?v=rr9BcBG8bwU</ref>.
 
+For convenience sake, these are the blueprints from Ian Perry's video:
+[[https://github.com/uavpal/disco-docs/blob/master/corriboard%20case/Disco%20DIY%20carry%20pack%20main%20part.jpg|blueprint with dimensions for main part]]
+If you want to make this out of one piece of corriboard, you need:
+* The full length seems 40" (~100cm)
+* the max width seems to be 26.5" (~70cm)
+[[https://github.com/uavpal/disco-docs/blob/master/corriboard%20case/servo%20and%20motor%20protector.jpg|blueprint with dimensions for servo and motor-protector|thumb]]
+* 14.5" (~37cm) by 10.5" (~27cm)
+(Corrugated plastic sheets are also known as corriboard/Coroplast/Prorex/Corflute)
 ==References==
 <references />
