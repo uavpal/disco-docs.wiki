@@ -6,6 +6,8 @@
 CA glue for fixing the plastic parts between servo and aileron
 ==Navigation lights==
 * [https://www.firehousetechnology.com/store/p56/%22ARC%22_II_High_Intensity_Cree_LED_Strobe_Light_for_Drones_FAA_107_Compliant_NO_WIRING_NEEDED_Fits_all_Quadcopters_DJI_Inspire_Phantom_Typhoon_H_MAVIC_Q500_Spark_RC_Plane.html Strobe light without battery]
-
+==Better camera lens (or just not scratched)==
+The lens housing is not threaded so it is a bit difficult to get a new lens in and focussed. Expect to be messing with glue. Alternative lenses might be GoPro3-compatible. Alternative lenses could have a higher quality (letting in more light). Take note of the Field of View.
+* [https://carolinadronz.com/products/cd-upgraded-lens-82-degrees-for-yuneec-typhoon-h-cgo3-cgo3 CarolinaDronz possible Yuneec replacement lens?]
 ==Skycontroller 2==
 See: [[skycontroller 2]]
