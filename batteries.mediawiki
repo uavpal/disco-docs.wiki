@@ -28,6 +28,7 @@ When using custom batteries "you do also have to update a voltage table in the d
 General instructions for DIY battery packs:
 * http://www.instructables.com/id/DIY-Battery-Pack-for-Quadcopter-recycling-18650-ce/
 * https://www.youtube.com/watch?v=L6mOPb81Ais
+* https://hackaday.io/project/46436-3-cell-rc-battery-pack-made-with-18650-batteries
 
 ==Battery basics==
 * 3000mAh is 3Ah, meaning the '[https://en.wikipedia.org/wiki/Ampere_hour Amp hour]' capacity: a 3Ah battery can provide a stream of 3 Ampere for 1 hour or 1 Ampere for 3 hours.
