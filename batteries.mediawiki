@@ -19,9 +19,15 @@ When using custom batteries "you do also have to update a voltage table in the d
 * Turingy/Multistar is Hobbyking's own brand
 * Battery packs sold on eBay and Aliexpress often have poor quality
 ==18650 battery packs==
-There are mixed reviews on using 3S Li Ion packs <ref>https://www.rcgroups.com/forums/showpost.php?s=698f68a404429deff8bd0a8c61545523&p=39822551&postcount=2940</ref>
 * Some fly 3S2P cells made of 18650 cells. Those cells are cheap and relatively light.
+* Some criticism exists about their reliability<ref>https://www.rcgroups.com/forums/showpost.php?s=698f68a404429deff8bd0a8c61545523&p=39822551&postcount=2940</ref>
 * modern 18650 cells exist that supply 30A, so in theory a 3S1P would suffice.
+* A 18650 cell is shorter (65mm) than the battery compartment (87mm) and two are thinner (2*18=36mm) than the 43mm space, but three cells (3*18mm) are too heigh.
+* Li-Ion cells have a sharper voltage drop, so configuring the CHUCK is paramount
+
+General instructions for DIY battery packs:
+* http://www.instructables.com/id/DIY-Battery-Pack-for-Quadcopter-recycling-18650-ce/
+* https://www.youtube.com/watch?v=L6mOPb81Ais
 
 ==Battery basics==
 * 3000mAh is 3Ah, meaning the '[https://en.wikipedia.org/wiki/Ampere_hour Amp hour]' capacity: a 3Ah battery can provide a stream of 3 Ampere for 1 hour or 1 Ampere for 3 hours.
