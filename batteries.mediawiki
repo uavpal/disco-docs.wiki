@@ -13,7 +13,7 @@ When using custom batteries "you do also have to update a voltage table in the d
 ==Stock equipment==
 * a 2.7Ah battery, 10C
 * a balance charger 
-* the SkyController 2 has it's own battery, charged with the  
+* the SkyController 2 has it's own battery, charged with the same balance charger as the Disco's battery
 
 ==Popular battery upgrades==
 * Turingy/Multistar is Hobbyking's own brand
