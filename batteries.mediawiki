@@ -4,16 +4,22 @@ Replacing (or supplementing) your stock battery with a larger capacity battery c
 * 14A battery requirement during take-off; when cruising the current is 6-8A (unverified)
 ** the label on the Disco says 30A
 * balanced (the battery sits about in the middle, but too heavy or too much to a side makes your Disco unstable)
-* dimensions: ??
+* dimensions: 3.4" wide, 1.7" long; the stock battery is 1.2" high but there's room for more.
 ** you can cut out a bit of foam, but the servo wires run close to the battery
 ** there's a bit of spare height available as-is
 * XT60 connector
 ==Software configuration of custom batteries==
-When using custom batteries "you do also have to update a voltage table in the disco to get a proper % remaining reading with these packs as the Disco does not measure current but uses a voltage under load to determine how much is remaining. "
+When using custom batteries "you do also have to update a voltage table in the disco to get a proper % remaining reading with these packs as the Disco does not measure current but uses a voltage under load to determine how much is remaining."
+
+This is most likely only needed with 18650 and LiHV batteries that have a different voltage (drop) than standard 11.1V LiPo packs.
 ==Stock equipment==
-* a 2.7Ah battery, 10C
+* a 2.7Ah battery
+** '45 minutes runtime'
+** 10C
+** 3.4 x 1.2 x 1.7 inches<ref>https://www.dronethusiast.com/parrot-disco-fpv-accessories/</ref>
+** 6.5 ounches
 * a balance charger 
-* the SkyController 2 has it's own battery, charged with the same balance charger as the Disco's battery
+* the SkyController 2 has a 7.4 V, 2.7 Ah battery<ref>[http://www.techinsights.com/reports-and-subscriptions/open-market-reports/Report-Profile/?ReportKey=11539 TechInsights: Deep Dive Teardown of the Parrot Disco FPV - Drone]</ref>, charged with the same balance charger as the Disco's battery
 
 ==Popular battery upgrades==
 * Turingy/Multistar is Hobbyking's own brand
