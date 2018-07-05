@@ -1,4 +1,3 @@
-=Battery=
 Replacing (or supplementing) your stock battery with a larger capacity battery can extend the flight time from 45 minutes to well over an hour. On the bottom of this page you can find some general information about batteries.
 ==Requirements== 
 * 11.1V, but the CHUCK (and motor) can take more. The motor is reported to drop in power around 9.5V: loosing height when turning, slow climbing.
