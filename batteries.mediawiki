@@ -1,6 +1,6 @@
 Replacing (or supplementing) your stock battery with a larger capacity battery can extend the flight time from 45 minutes to well over an hour. On the bottom of this page you can find some general information about batteries.
 ==Requirements== 
-* 11.1V, but the CHUCK (and motor) can take more
+* 11.1V, but the CHUCK (and motor) can take more. The motor is reported to drop in power around 9.5V: loosing height when turning, slow climbing.
 * 14A battery requirement during take-off; when cruising the current is 6-8A (unverified)
 ** the label on the Disco says 30A
 * balanced (the battery sits about in the middle, but too heavy or too much to a side makes your Disco unstable)
@@ -31,7 +31,7 @@ You need to [[C.H.U.C.K.|configure the C.H.U.C.K.]] by modifying /etc/parameters
 * Some criticism exists about their reliability<ref>https://www.rcgroups.com/forums/showpost.php?s=698f68a404429deff8bd0a8c61545523&p=39822551&postcount=2940</ref>
 * modern 18650 cells exist that supply 30A, so in theory a 3S1P would suffice.
 * A 18650 cell is shorter (65mm) than the battery compartment (87mm) and two are thinner (2*18=36mm) than the 43mm space, but three cells (3*18mm) are too heigh.
-* Li-Ion cells have a sharper voltage drop, so configuring the CHUCK is paramount
+* Li-Ion cells have a sharper voltage drop, so configuring the CHUCK is paramount. Notice the voltage requirement for the motor.
 
 General instructions for DIY battery packs:
 * http://www.instructables.com/id/DIY-Battery-Pack-for-Quadcopter-recycling-18650-ce/
