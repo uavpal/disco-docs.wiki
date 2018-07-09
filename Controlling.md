@@ -5,7 +5,7 @@ The stock remote transmits/receives over 2.4Ghz WiFi. In America, FCC mode allow
 You can not control the Disco over WiFi directly from phone/tablet; the remote is required.
 
 There is no known combination of remote controller's WiFi + Repeater.
-##4g mobile internet
+## 4g mobile internet
 [UAVpal](http://uavpal.com) is the home of "Disco4g", where you ad a mobile phone dongle to your Disco, and tether your remote controller to a disco
 
 ## Traditional RC controller
@@ -15,6 +15,6 @@ You can use a traditional remote controller for airplanes by connecting a corres
 
 **WANTED: English tuotrial**
 
-==Groundstation==
+## Groundstation
 Ardupilot flight plans.
 This wiki would love an English tutorial for setting up RC controllers.
