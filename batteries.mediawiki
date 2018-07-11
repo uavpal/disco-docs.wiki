@@ -54,5 +54,7 @@ General instructions for DIY battery packs:
 
 * because the battery pack consists of three cells, each cell has to be balanced while charging: hence, you need a balance charger.
 
+* "RC Airplane (How to...) - LiPo (Li-Po) Batteries Basics and Tips" https://www.youtube.com/watch?v=nRMwOMlA2M4&feature=youtu.be
+
 ==references==
 <references />
