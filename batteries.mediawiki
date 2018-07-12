@@ -13,7 +13,7 @@ When using custom batteries "you do also have to update a voltage table in the d
 
 This is most likely only needed with 18650 and LiHV batteries that have a different voltage (drop) than standard 11.1V LiPo packs.
 
-You need to [[C.H.U.C.K.|configure the C.H.U.C.K.]] by modifying /etc/parameters.conf; both 'battery' and 'safety' sections need to be modified according to the battery pack's behaviour.<ref>https://github.com/uavpal/disco-docs/issues/1</ref>
+You need to [[CHUCK|configure the C.H.U.C.K.]] by modifying /etc/parameters.conf; both 'battery' and 'safety' sections need to be modified according to the battery pack's behaviour.<ref>https://github.com/uavpal/disco-docs/issues/1</ref><ref>[CrazyPilot's video how-to modify parameters.conf](https://www.youtube.com/watch?v=NbjnA0IQi_8)</ref>
 ==Stock equipment==
 * a 2.7Ah battery
 ** '45 minutes runtime'
