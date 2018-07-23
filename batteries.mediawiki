@@ -33,7 +33,7 @@ You need to [[CHUCK|configure the C.H.U.C.K.]] by modifying /etc/parameters.conf
 * A 18650 cell is shorter (65mm) than the battery compartment (87mm) and two are thinner (2*18=36mm) than the 43mm space, but three cells (3*18mm) are too heigh.
 * Li-Ion cells have a sharper voltage drop, so configuring the CHUCK is paramount. Notice the voltage requirement for the motor.
 
-General instructions for DIY battery packs:
+===General instructions for DIY battery packs:===
 * http://www.instructables.com/id/DIY-Battery-Pack-for-Quadcopter-recycling-18650-ce/
 * https://www.youtube.com/watch?v=L6mOPb81Ais
 * https://hackaday.io/project/46436-3-cell-rc-battery-pack-made-with-18650-batteries
@@ -55,6 +55,11 @@ General instructions for DIY battery packs:
 * because the battery pack consists of three cells, each cell has to be balanced while charging: hence, you need a balance charger.
 
 * "RC Airplane (How to...) - LiPo (Li-Po) Batteries Basics and Tips" https://www.youtube.com/watch?v=nRMwOMlA2M4&feature=youtu.be
-
+===Popular 18650 cells for RC flying===
+* Panasonic ncr18650b 3400mah is a trusted brand, good power to weight ratio
+* [https://www.orbtronic.com/18650-protected-battery-3500mah-lithium-ion Orbtronic] is Panasonic/Sanyo, 3500mAh/48g
+* [https://www.imrbatteries.com/hohm-life-18650-3077mah-flat-top-battery Hohm life] is 3077mAh/44.73g lightweight, low voltage drop
+*
+* 
 ==references==
 <references />
