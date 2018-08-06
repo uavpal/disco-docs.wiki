@@ -1,7 +1,7 @@
 Replacing (or supplementing) your stock battery with a larger capacity battery can extend the flight time from 45 minutes to well over an hour. On the bottom of this page you can find some general information about batteries.
 ==Requirements== 
 * 11.1V, but the CHUCK (and motor) can take more. The motor is reported to drop in power around 9.5V: loosing height when turning, slow climbing.
-* 14A battery requirement during take-off; when cruising the current is 6-8A (unverified)
+* 16A power requirement during take-off<ref>https://youtu.be/2i0zmSclT8g</ref>; when cruising the current draw is 6-8A (unverified)
 ** the label on the Disco says 30A
 * balanced (the battery sits about in the middle, but too heavy or too much to a side makes your Disco unstable)
 * dimensions: 3.4" wide, 1.7" long; the stock battery is 1.2" high but there's room for more.
