@@ -1,4 +1,4 @@
-Replacing (or supplementing) your stock battery with a larger capacity battery can extend the flight time from 45 minutes to well over an hour. On the bottom of this page you can find some general information about batteries.
+Replacing (or supplementing) your stock battery with a larger capacity battery can extend the flight time from 45 minutes to well over two hours with Li-Ion cells<ref>[https://www.youtube.com/watch?v=tWWhD1Ld-Xk Louis Mcnair: 150 minute flight on YouTube]</ref>. On the bottom of this page you can find some general information about batteries.
 ==Requirements== 
 * 11.1V, but the CHUCK (and motor) can take more. The motor is reported to drop in power around 9.5V: loosing height when turning, slow climbing.
 * 16A power requirement during take-off<ref>https://youtu.be/2i0zmSclT8g</ref>; when cruising the current draw is 6-8A (unverified)
