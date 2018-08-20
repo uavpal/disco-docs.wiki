@@ -13,7 +13,36 @@ When using custom batteries "you do also have to update a voltage table in the d
 
 This is most likely only needed with 18650 and LiHV batteries that have a different voltage (drop) than standard 11.1V LiPo packs.
 
-You need to [[CHUCK|configure the C.H.U.C.K.]] by modifying /etc/parameters.conf; both 'battery' and 'safety' sections need to be modified according to the battery pack's behaviour.<ref>https://github.com/uavpal/disco-docs/issues/1</ref><ref>[CrazyPilot's video how-to modify parameters.conf](https://www.youtube.com/watch?v=NbjnA0IQi_8)</ref>
+You need to [[CHUCK|configure the C.H.U.C.K.]] by modifying /etc/parameters.conf; both 'battery' and 'safety' sections need to be modified according to the battery pack's behaviour.<ref>[CrazyPilot's video how-to modify parameters.conf](https://www.youtube.com/watch?v=NbjnA0IQi_8)</ref>
+===Reference configuration parameters===
+This is just an example that works for some; the numbers you enter might vary from battery to battery (and personal preference/experience/tuning). ''Please [https://github.com/uavpal/disco-docs/issues/1 join the discussion if you're knowledgable]:'' we don't know what the parameters exactly do, and the Li-Ion characteristics aren't well understood by this writer.
+<pre>#/////////////////////////////////////////////////////////////
+# BATTERY
+BATTERY_FILTER_CO_HZ = 1.0
+VBAT_MIN = 9.7
+VBAT_LOW = 9.8
+VBAT_SHUTDOWN = 9.0
+BATTERY_PERCENTAGE_TABLE_LENGTH = 15
+BATTERY_PERCENTAGE_TABLE_VOLTAGE = 9.05, 9.45, 9.86, 10.09, 10.36, 10.83, 11.14, 11.78, 11.92, 12.01, 12.05, 12.11, 12.15, 12.22, 12.38
+BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 5, 10, 15, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100
+</pre><pre>
+#/////////////////////////////////////////////////////////////
+# PREFLIGHT
+PREFLIGHT_BATTERY_LOW_LEVEL = 10
+#/////////////////////////////////////////////////////////////
+</pre><pre># SAFETY
+SAFETY_GROUND_PROXIMITY_CHECK_ENABLED = true
+# Battery voltage below which a warning is emitted.
+SAFETY_LOW_BATTERY_VOLTAGE = 9.8
+# Battery voltage below which a critical failure is reported.
+SAFETY_CRITICAL_BATTERY_VOLTAGE = 9.6
+# Battery voltage above which a EMPTY BAT failure is cancelled
+SAFETY_UNCRITICAL_BATTERY_VOLTAGE = 10.3
+# Battery voltage below which a warning is emitted.
+SAFETY_LOW_BATTERY_PERCENT = 10
+#Battery voltage below which a critical alert is emitted.
+SAFETY_CRITICAL_BATTERY_PERCENT = 0</pre>
+
 ==Stock equipment==
 * a 2.7Ah battery
 ** '45 minutes runtime'
