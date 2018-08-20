@@ -23,9 +23,11 @@ You need to [[CHUCK|configure the C.H.U.C.K.]] by modifying /etc/parameters.conf
 * a balance charger 
 * the SkyController 2 has a 7.4 V, 2.7 Ah battery<ref>[http://www.techinsights.com/reports-and-subscriptions/open-market-reports/Report-Profile/?ReportKey=11539 TechInsights: Deep Dive Teardown of the Parrot Disco FPV - Drone]</ref>, charged with the same balance charger as the Disco's battery
 
-==Popular battery upgrades==
-* Turingy/Multistar is Hobbyking's own brand
+==Popular LiPo battery upgrades==
+* Turingy/Multistar is Hobbyking's own brand; a bit larger than the stock battery, so *carefully* cut out a bit of space in the width of the Disco
 * Battery packs sold on eBay and Aliexpress often have poor quality
+
+Also check the pre-built Li-Ions packs below.
 ==(DIY) 18650 battery packs==
 * Some fly 3S2P cells made of 18650 cells. Those cells are cheap and relatively light.
 * Some criticism exists about their reliability<ref>https://www.rcgroups.com/forums/showpost.php?s=698f68a404429deff8bd0a8c61545523&p=39822551&postcount=2940</ref>
@@ -59,7 +61,10 @@ You need to [[CHUCK|configure the C.H.U.C.K.]] by modifying /etc/parameters.conf
 * Panasonic ncr18650b 3400mah is a trusted brand, good power to weight ratio
 * [https://www.orbtronic.com/18650-protected-battery-3500mah-lithium-ion Orbtronic] is Panasonic/Sanyo, 3500mAh/48g
 * [https://www.imrbatteries.com/hohm-life-18650-3077mah-flat-top-battery Hohm life] is 3077mAh/44.73g lightweight, low voltage drop
-*
-* 
+
+==Popular pre-built Li-Ion packs==
+* [https://www.gettitanpower.com/products/3-5ah-11-1v-60w-endurance Titan 3S appears to be reputable]. One pack could work as they can be discharged at high current, but gets a bit hot. Two packs only fit the Disco when you cut out a part behind the original battery compartment. The shift in centre of gravity is reported to not be an issue.
+* FPV-brain.net makes a 3S2P pack that is fitted for the Disco, with a 3d-printed cradle. They're only available on Facebook.
+ 
 ==references==
 <references />
