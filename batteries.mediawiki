@@ -58,7 +58,7 @@ Also check the pre-built Li-Ions packs below.
 
 * "RC Airplane (How to...) - LiPo (Li-Po) Batteries Basics and Tips" https://www.youtube.com/watch?v=nRMwOMlA2M4&feature=youtu.be
 ===Popular 18650 cells for RC flying===
-* Panasonic ncr18650b 3400mah is a trusted brand, good power to weight ratio
+* Panasonic ncr18650b 3400mah is a trusted brand, good power to weight ratio. NCR18650GA might have better discharge?
 * [https://www.orbtronic.com/18650-protected-battery-3500mah-lithium-ion Orbtronic] is Panasonic/Sanyo, 3500mAh/48g
 * [https://www.imrbatteries.com/hohm-life-18650-3077mah-flat-top-battery Hohm life] is 3077mAh/44.73g lightweight, low voltage drop
 
