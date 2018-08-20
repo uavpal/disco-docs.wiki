@@ -1,3 +1,24 @@
+The CHUCK is basically a Un*x computer with an ARM core. The OS is very similar to Android, but you can only access it through a shell.
+## Getting into the shell prompt
+* turn Disco on
+On firmware > 1.7.0:
+* double-press the power button; first press is blinks green, second it blinks purple-blue-purple-blue
+* connect to Disco's wifi
+* telnet to 192.168.41.1
+
+## testing the temperature
+There are three known temperature sensors, see: https://github.com/uavpal/disco-docs/issues/9
+
+## BLDC test
+As the Disco doesn't have the Brushless Direct Current (BLDC) motors, many options do not work in the program `BLDC_Test_bench`.
+
+### Locator sound when you loose your Disco
+`BLDC_Test_bench -M -1` or `-2` plays sound #1 respectively #2 in a loop.
+
+## dragon-prog
+can only have one instance, because /tmp/.dragon-prog.lock is used as lock file. **When you `killall dragon-prog`, the cooling stops!**
+https://github.com/uavpal/disco-docs/blob/master/dragon-prog%20-h.txt
+
 ## Editing the configuration
 Most configuration is in a file called /etc/parameters.conf, on-board the drone.
 * [CrazyPilot's YouTube tutorial on editing /etc/parameters.conf](https://www.youtube.com/watch?v=NbjnA0IQi_8)
