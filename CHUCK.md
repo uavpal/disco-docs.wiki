@@ -10,5 +10,11 @@ at -q 500, the lag is really noticeable
 
 ## USB ports
 The right USB-port supports OTG without issues.
+> left USB port does not seem to power devices - UNLESS you plug USB hub into it?
 
-"left USB port does not seem to power devices - UNLESS you plug USB hub into it?"
+The USB-ports are Micro-USB AB; they are a tiny bit larger than micro B, because they are missing the chamfer. They are backwards compatible but feel less tight. This is especially a problem when flying with a Disco4g-modem connected.
+
+Kristian @ slack:
+>it is part number 475890001 or 475891001 from molex (identical parts)
+>https://www.molex.com/pdm_docs/sd/475890001_sd.pdf
+>https://www.molex.com/pdm_docs/sd/475891001_sd.pdf
