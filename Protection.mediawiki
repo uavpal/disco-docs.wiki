@@ -25,6 +25,8 @@ a 37mm filter can be fitted with a [https://www.banggood.com/37mm-UV-CPL-Filter-
 https://www.rcgroups.com/forums/showpost.php?p=39457952&postcount=2159
 https://www.rcgroups.com/forums/showpost.php?p=39460928&postcount=2174
 https://www.rcgroups.com/forums/showpost.php?p=39442083&postcount=2089
-
+===3d printed lenses
+https://www.thingiverse.com/thing:2907463
+https://www.thingiverse.com/thing:3037963
 ==Waterproof electronics==
-CorrosionX can be used to protect electronics (servos, C.H.U.C.K. except the barometer) from water/corrosion<ref>https://www.youtube.com/watch?v=imjY_w3zJMo</ref>
+CorrosionX can be used to protect electronics (servos, C.H.U.C.K. except the barometer) from water/corrosion<ref>https://www.youtube.com/watch?v=imjY_w3zJMo</ref><ref>https://diydrones.com/profiles/blogs/parrot-disco-for-whale-and-dolphin-survey-and-a-teardown</ref>
