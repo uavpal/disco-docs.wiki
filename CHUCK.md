@@ -25,3 +25,6 @@ Kristian @ slack:
 >it is part number 475890001 or 475891001 from molex (identical parts)
 >https://www.molex.com/pdm_docs/sd/475890001_sd.pdf
 >https://www.molex.com/pdm_docs/sd/475891001_sd.pdf
+
+==boards==
+https://diydrones.com/profiles/blogs/parrot-disco-for-whale-and-dolphin-survey-and-a-teardown
