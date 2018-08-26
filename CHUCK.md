@@ -6,7 +6,8 @@ On firmware > 1.7.0:
 * connect to Disco's wifi
 * telnet to 192.168.41.1
 
-Read on: [manipulating CHUCK firmware](manipulating CHUCK firmware)
+Read on:
+[manipulating CHUCK firmware](manipulating_CHUCK_firmware)
 
 ## Network ports
 * 21
