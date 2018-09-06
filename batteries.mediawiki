@@ -28,14 +28,14 @@ Also check the pre-built Li-Ions packs below.
 * Some criticism exists about their reliability<ref>https://www.rcgroups.com/forums/showpost.php?s=698f68a404429deff8bd0a8c61545523&p=39822551&postcount=2940</ref>
 * modern 18650 cells exist that supply 30A, so in theory a 3S1P would suffice.
 * A 18650 cell is shorter (65mm) than the battery compartment (87mm) and two are thinner (2*18=36mm) than the 43mm space, but three cells (3*18mm) are too heigh.
-* Li-Ion cells have a sharper voltage drop, so configuring the CHUCK is paramount. Notice the voltage requirement for the motor.
+* Li-Ion cells have a sharper voltage drop, so configuring the CHUCK (battery table) is paramount. Notice the voltage requirement for the motor.
 
 ==Software configuration of custom batteries==
 When using custom batteries "you do also have to update a voltage table in the disco to get a proper % remaining reading with these packs as the Disco does not measure current but uses a voltage under load to determine how much is remaining."
 
 This is most likely only needed with 18650 and LiHV batteries that have a different voltage (drop) than standard 11.1V LiPo packs.
 
-You need to [[CHUCK|configure the C.H.U.C.K.]] by modifying /etc/parameters.conf; both 'battery' and 'safety' sections need to be modified according to the battery pack's behaviour.<ref>[CrazyPilot's video how-to modify parameters.conf](https://www.youtube.com/watch?v=NbjnA0IQi_8)</ref>
+You need to [[manipulating CHUCK firmware|configure the C.H.U.C.K flight computer]] by modifying /etc/parameters.conf; both 'battery' and 'safety' sections need to be modified according to the battery pack's behaviour. Make note of the hints on [[manipulating CHUCK firmware]]: settings get overwritten on upgrades! <ref>[CrazyPilot's video how-to modify parameters.conf](https://www.youtube.com/watch?v=NbjnA0IQi_8)</ref>
 ===Reference configuration parameters===
 This is just an example that works for some; the numbers you enter might vary from battery to battery (and personal preference/experience/tuning). ''Please [https://github.com/uavpal/disco-docs/issues/1 join the discussion if you're knowledgable]:'' we don't know what the parameters exactly do, and the Li-Ion characteristics aren't well understood by this writer.
 <pre>#/////////////////////////////////////////////////////////////
