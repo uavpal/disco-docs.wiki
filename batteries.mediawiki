@@ -13,8 +13,8 @@ Replacing (or supplementing) your stock battery with a larger capacity battery c
 * a 2.7Ah battery
 ** '45 minutes runtime'
 ** 10C
-** 3.4 x 1.2 x 1.7 inches<ref>https://www.dronethusiast.com/parrot-disco-fpv-accessories/</ref>
-** 6.5 ounches
+** 3.4 x 1.2 x 1.7 inches<ref>https://www.dronethusiast.com/parrot-disco-fpv-accessories/</ref> (86mm * 30mm * 4.32mm)
+** 185g (6.5 ounches)
 * a balance charger 
 * the SkyController 2 has a 7.4 V, 2.7 Ah battery<ref>[http://www.techinsights.com/reports-and-subscriptions/open-market-reports/Report-Profile/?ReportKey=11539 TechInsights: Deep Dive Teardown of the Parrot Disco FPV - Drone]</ref>, charged with the same balance charger as the Disco's battery
 
