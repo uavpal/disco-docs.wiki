@@ -12,3 +12,7 @@ It features a an EPP ('styrofoam') body, a Linux/Android-based flight computer a
 * [[hardware mods]] not covered in [[protection]]; mostly cosmetic (blinkenlights!)
 * [[cases]] for transporting your drone safely
 * [[landing]] because it's hard for some, hmmkay?
+
+==Wind==
+max wind: 24mph=38km/h=10.7m/s=5 bft
+* so the following is too much: "Large branches in motion; whistling heard in telegraph wires; umbrellas used with difficulty."
