@@ -14,5 +14,10 @@ If you want to make this out of one piece of corriboard, you need:
 [[https://github.com/uavpal/disco-docs/blob/master/corriboard%20case/servo%20and%20motor%20protector.jpg|blueprint with dimensions for servo and motor-protector|thumb]]
 * 14.5" (~37cm) by 10.5" (~27cm)
 (Corrugated plastic sheets are also known as corriboard/Coroplast/Prorex/Corflute)
+==(Archery) bag/backpack with the Disco box-linng==
+Cut and re-use the contents of the Disco's cardboard box and put them in a long bag that can be opened from the long side.
+Decathlon sells affordable archery bags in Europe:
+* [https://www.decathlon.nl/p/rugzak-boogschieten-club-500/_/R-p-132745?utm_source=Awin&utm_medium=affiliation&utm_term=deeplink&utm_campaign=324801 Club 500 (€40)]
+* [https://www.decathlon.nl/p/tas-boogschieten-discovery-300/_/R-p-154351?utm_source=Awin&utm_medium=affiliation&utm_term=deeplink&utm_campaign=324801 Discovery 300 (€20)]
 ==References==
 <references />
