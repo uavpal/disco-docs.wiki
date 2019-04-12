@@ -31,7 +31,7 @@ https://www.thingiverse.com/thing:3037963
 ==Waterproof electronics==
 CorrosionX can be used to protect electronics (servos, C.H.U.C.K. except the barometer) from water/corrosion<ref>https://www.youtube.com/watch?v=imjY_w3zJMo</ref><ref>https://diydrones.com/profiles/blogs/parrot-disco-for-whale-and-dolphin-survey-and-a-teardown</ref>
 
-==Retrieving a crashed/lost drone==
+==Retrieving a crashed and lost drone==
 disco4g can track your drone with 4g and built-in gps, even when you're flying over wifi. Downside: if the drone crashes so hard the system shuts down, the locationing will also shut down.
 
 Stand-alone trackers can be the solution: https://uavcoach.com/find-lost-drone-3-awesome-gps-drone-trackers/
