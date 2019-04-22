@@ -3,11 +3,13 @@ Replacing (or supplementing) your stock battery with a larger capacity battery c
 * 11.1V, but the CHUCK (and motor) can take more. The motor is reported to drop in power around 9.5V: loosing height when turning, slow climbing.
 * 16A power requirement during take-off<ref>https://youtu.be/2i0zmSclT8g</ref>; when cruising the current draw should be ~3.5A<ref>calculated from capacity devided by flight time https://github.com/uavpal/disco-docs/issues/14</ref>
 ** the label on the Disco says 30A
-* balanced (the battery sits about in the middle, but too heavy or too much to a side makes your Disco unstable)
+* balanced (the battery sits about in the middle, but too heavy or too much to a side makes your Disco unstable/quirky/inefficient)
+** people have been using batteries of up to 900 grams, but it will impact flight (and landing...)
 * dimensions: 3.4" wide, 1.7" long; the stock battery is 1.2" high but there's room for more.
 ** you can cut out a bit of foam, but the servo wires run close to the battery
 ** there's a bit of spare height available as-is
 * XT60 connector
+
 
 ==Stock equipment==
 * a 2.7Ah battery
