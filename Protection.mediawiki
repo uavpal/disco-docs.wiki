@@ -32,8 +32,12 @@ https://www.thingiverse.com/thing:3037963
 CorrosionX can be used to protect electronics (servos, C.H.U.C.K. except the barometer) from water/corrosion<ref>https://www.youtube.com/watch?v=imjY_w3zJMo</ref><ref>https://diydrones.com/profiles/blogs/parrot-disco-for-whale-and-dolphin-survey-and-a-teardown</ref>
 
 ==Retrieving a crashed and lost drone==
-disco4g can track your drone with 4g and built-in gps, even when you're flying over wifi. Downside: if the drone crashes so hard the system shuts down, the locationing will also shut down.
-
-Stand-alone trackers can be the solution: https://uavcoach.com/find-lost-drone-3-awesome-gps-drone-trackers/
-
-another route is having an RF or beeping locator beacon in the drone
+Three routes:
+# disco4g can track your drone with 4g and built-in gps, even when you're flying over wifi. Downside: if the drone crashes so hard the system shuts down, the locationing will also shut down.
+# Stand-alone trackers can be the solution, showing the GPS location over cellular network: 
+#* note that many cheaper trackers have only LBS (location based positioning based on cell towers nearby, which is generally very coarse and not usable for finding a drone)
+#* make sure the tracker works on your cell phone network (most people buy a prepaid SIM)
+#* https://uavcoach.com/find-lost-drone-3-awesome-gps-drone-trackers/
+# another route is having an RF or beeping locator beacon in the drone (could be combined with GPS)
+#* https://www.rcgroups.com/forums/showthread.php?993165-Low-cost-DIY-XBee-GPS-plane-locator
+#* https://www.cnx-software.com/2018/07/06/esp32-lora-gps-tracker-ttgo-t-beam-board/
