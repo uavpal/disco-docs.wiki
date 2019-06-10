@@ -1,7 +1,7 @@
 <a name="top">![UAVPAL Logo](https://uavpal.com/img/uavpal-logo-cut-461px.png)</a>
 # EMAX ES08MD II Digital Servo Replacement for the Parrot Disco
 
-[photo of Disco and EMAX servos]
+![Parrot Disco with EMAX Servos](https://uavpal.com/img/disco_emax_title.jpg)
 
 ## Introduction
 The Parrot Disco comes with two built-in servos which control the wings' elevons (combined elevator and aileron).
