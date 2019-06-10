@@ -2,9 +2,7 @@
 (what size and strenght?)
 one suggested motor: https://hobbyking.com/en_us/multistar-elite-2308-1400-multi-rotor-motor-cw-ccw.html
 ==Better servos==
-* https://www.rcgroups.com/forums/showpost.php?p=39475660&postcount=2197
-* https://www.rcgroups.com/forums/showpost.php?p=39436344&postcount=2056
-CA glue for fixing the plastic parts between servo and aileron
+* [https://uavpal.com/disco-docs/Servo-Replacement-for-the-Parrot-Disco EMAX ES08MD II Digital Servo Replacement for the Parrot Disco]
 ==Navigation lights==
 * [https://www.firehousetechnology.com/store/p56/%22ARC%22_II_High_Intensity_Cree_LED_Strobe_Light_for_Drones_FAA_107_Compliant_NO_WIRING_NEEDED_Fits_all_Quadcopters_DJI_Inspire_Phantom_Typhoon_H_MAVIC_Q500_Spark_RC_Plane.html Strobe light without battery]
 ==Better camera lens (or just not scratched)==
