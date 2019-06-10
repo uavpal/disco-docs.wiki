@@ -11,9 +11,10 @@ This How-to Wiki article explains in detail how you can replace the servos with 
 
 ## Requirements
 - 2x EMAX ES08MD II Digital Servos, you can buy a 4-pack for US$25.23 from [AliExpress (direct link)](http://s.click.aliexpress.com/e/blgaXxgc)\
-  :warning: **Note**: there are many counterfeited EMAX servos, which are of sub-standard quality!\
+![EMAX ES08MD II](https://uavpal.com/img/emax_ES08MDII.jpg)
+
+  :warning: **Note**: many online shops sell counterfeited EMAX servos, which are of sub-standard quality!\
   The ones we ordered from the link provided above are genuine EMAX servos.
-[photo EMAX servos]
 - Crosstip screwdriver (aka "Phillips head")
 - Torx T8 screwdriver
 - Glue or double-sided tape
@@ -21,7 +22,7 @@ This How-to Wiki article explains in detail how you can replace the servos with 
 ## Instructions
 You have to open the central body/fuselage first. Remove the wings if you haven't done so already.
 
-[photo body from below with circles screws]
+![Disco from below with screws circled](https://uavpal.com/img/disco_below_servo_circles.jpg)
 
 Remove the circled plastic screws with the crosstip screwdriver from the bottom: 3x behind, 4x Wi-Fi antenna cover, 2x left and right of the opening.
 
