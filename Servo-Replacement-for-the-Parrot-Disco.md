@@ -58,7 +58,7 @@ Don’t re-use the old servo screws, use the black ones that came with the new s
 
 [photo of both servos with horns]
 
-Make sure the horns are aligned and somewhat horizontal. Poweroff CHCK and close the Disco's body and put all screws back.
+Make sure the horns are aligned and somewhat horizontal. Power off CHCK and close the Disco's body and put all screws back.
 
 :warning: **Note**: Before attaching the wings, make a few tests with powering the Disco on and off. Make sure the horns don't rotate more than 90 degrees, as that might damage the wings!
 
