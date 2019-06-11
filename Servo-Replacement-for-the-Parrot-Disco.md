@@ -26,7 +26,7 @@ You have to open the central body/fuselage first. Remove the wings if you haven'
 
 Remove the circled plastic screws with the cross-tip screwdriver from the bottom: 3x behind, 4x Wi-Fi antenna cover, 2x left and right of the opening.
 
-[photo of motor screw being opened]
+![Removing lower motor mount screws](https://uavpal.com/img/removing_motor_screws.jpg)
 
 Remove the two lower screws of the motor mount using the Torx T8 screwdriver.
 
