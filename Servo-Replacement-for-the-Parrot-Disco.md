@@ -1,4 +1,4 @@
-<a name="top">![UAVPAL Logo](https://uavpal.com/img/uavpal-community-logo-cut-461px.png)</a>
+<a name="top">![UAVPAL Logo](https://uavpal.com/img/uavpal-community-logo-cut-461px-with-spacing.png)</a>
 # EMAX ES08MD II Digital Servo Replacement for the Parrot Disco
 
 ![Parrot Disco with EMAX Servos](https://uavpal.com/img/disco_emax_title.jpg)
