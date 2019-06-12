@@ -39,7 +39,7 @@ The lower part of the fuselage can be removed now.
 Remove the servos from the body by wiggling them gently while pulling them out - the double-sided tape should come off the foam.
 Unplug the old servos from CHUCK and wire the new ones via the canal the old ones were put in.
 
-[photo of old servo cable being removed from CHUCK] [photo of new servo cable plugged into CHUCK]
+![Opened Disco fuselage](https://uavpal.com/img/servo_cable.jpg)
 
 When you plug the new servo cables into CHUCK, make sure the yellow wire is on top (for both servos).
 
