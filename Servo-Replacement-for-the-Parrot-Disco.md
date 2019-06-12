@@ -63,7 +63,7 @@ Make sure the horns are aligned and somewhat horizontal. Power off CHUCK and clo
 Also check out our amazing [4G/LTE softmod](https://uavpal.com/disco) if you are interested in flying your Parrot Disco without any range limitation!
 
 ## Test before take-off
-To test the servos, you have to simulate a take-off. The Disco needs GPS signal (flashing green power LED), so should be done outdoors. Press the take-off button on the Skycontroller 2 but hold the Disco firmly in your hand. The motor will spin and the Disco will stop the motor after 15 seconds if not being released into the air. During these 15 seconds, rotate the Disco along the central axis and observe the elevons. They should move upwards if the wing goes down and vice-versa.
+To test the servos, you have to simulate a take-off. The Disco needs GPS signal (flashing green power LED), so should be done outdoors. Press the take-off button on the Skycontroller 2 but hold the Disco firmly in your hand. The motor will spin and the Disco will stop the motor after 15 seconds if not being released into the air. During these 15 seconds, rotate the Disco along the central axis and observe the elevons. They should move upwards when the wing goes up and vice-versa.
 
 :point_right: This test is strongly recommended as part of every Disco pre-flight check! It helped me to identify that one stock servo was faulty before taking-off (and facing an unexpected crash).
 
