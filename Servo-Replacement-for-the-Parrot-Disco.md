@@ -30,7 +30,7 @@ Remove the circled plastic screws with the cross-tip screwdriver from the bottom
 
 Remove the two lower screws of the motor mount using the Torx T8 screwdriver.
 
-[photo of opened Disco fuselage]
+![Opened Disco fuselage](https://uavpal.com/img/opened_fuselage.jpg)
 
 The lower part of the fuselage can be removed now.
 
@@ -39,26 +39,26 @@ The lower part of the fuselage can be removed now.
 Remove the servos from the body by wiggling them gently while pulling them out - the double-sided tape should come off the foam.
 Unplug the old servos from CHUCK and wire the new ones via the canal the old ones were put in.
 
-[photo of new servo plugged into CHUCK - to be taken]
+[photo of old servo cable being removed from CHUCK] [photo of new servo cable plugged into CHUCK]
 
 When you plug the new servo cables into CHUCK, make sure the yellow wire is on top (for both servos).
 
-[photo of new servo put in place]
+Push the new servos into the notch. Apply a drop of (hot) glue or apply double-sided tape on the servos.
 
-Push the new servos into the notch. Apply a drop of (hot) glue or apply double-sided tape on the servos. Unscrew the horns from the original servos using the cross-tip screwdriver.
+[photo screwdriver inside horn on old servos]
+
+Unscrew the horns from the original servos using the cross-tip screwdriver.
 Do not attach the wings yet! Turn on CHUCK so the servos are moved to their neutral position.
 
 :point_right: We recommend to use a servo tester to set the servos' neutral positions correctly before attaching the horns. The servos should ideally be tested for 10 to 20 minutes as well.
 
 Now you can attach the horns to the new EMAX servos.
 
-[photo screwdriver inside horn]
-
 Don’t re-use the old servo screws, use the black ones that came with the new servos.
 
-[photo of both servos with horns]
+![EMAX servos installed](https://uavpal.com/img/emax_servos_installed.jpg)
 
-Make sure the horns are aligned and somewhat horizontal. Power off CHCK and close the Disco's body and put all screws back.
+Make sure the horns are aligned and somewhat horizontal. Power off CHUCK and close the Disco's body and put all screws back.
 
 :warning: **Note**: Before attaching the wings, make a few tests with powering the Disco on and off. Make sure the horns don't rotate more than 90 degrees, as that might damage the wings!
 
