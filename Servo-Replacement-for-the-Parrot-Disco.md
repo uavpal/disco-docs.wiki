@@ -45,16 +45,14 @@ When you plug the new servo cables into CHUCK, make sure the yellow wire is on t
 
 Push the new servos into the notch. Apply a drop of (hot) glue or apply double-sided tape on the servos.
 
-[photo screwdriver inside horn on old servos]
+![Removing the horns from the old servos](https://uavpal.com/img/servo_horn_screwdriver.jpg)
 
 Unscrew the horns from the original servos using the cross-tip screwdriver.
 Do not attach the wings yet! Turn on CHUCK so the servos are moved to their neutral position.
 
 :point_right: We recommend to use a servo tester to set the servos' neutral positions correctly before attaching the horns. The servos should ideally be tested for 10 to 20 minutes as well.
 
-Now you can attach the horns to the new EMAX servos.
-
-Don’t re-use the old servo screws, use the black ones that came with the new servos.
+Now you can attach the horns to the new EMAX servos. Don’t re-use the old servo screws, use the black ones that came with the new servos.
 
 ![EMAX servos installed](https://uavpal.com/img/emax_servos_installed.jpg)
 
