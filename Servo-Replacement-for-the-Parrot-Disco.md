@@ -14,7 +14,8 @@ This How-to Wiki article explains in detail how you can replace the servos with 
 ![EMAX ES08MD II](https://uavpal.com/img/emax_ES08MDII.jpg)
 
   :warning: **Note**: many online shops sell counterfeited EMAX servos, which are of sub-standard quality!\
-  The ones we ordered from the link provided above are genuine EMAX servos.
+  The ones we ordered from the link provided above are genuine EMAX servos.\
+  :point_right: there is also a analog variant, EMAX ES08MA II. They have been reported to develop high temperature during flights. We have seen reports of burnt out "MA" servos which led to Discos crashing. Hence, our recommendation to use the digital "MD" variant.
 - Cross-tip screwdriver (aka "Phillips head")
 - Torx T8 screwdriver
 - Glue or double-sided tape
