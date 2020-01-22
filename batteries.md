@@ -92,14 +92,28 @@ SAFETY_CRITICAL_BATTERY_PERCENT = 0</pre>
 * because the battery pack consists of three cells, each cell has to be balanced while charging: hence, you need a balance charger.
 
 * "RC Airplane (How to...) - LiPo (Li-Po) Batteries Basics and Tips" https://www.youtube.com/watch?v=nRMwOMlA2M4&feature=youtu.be
+
 ===Popular 18650 cells for RC flying===
-* Panasonic ncr18650b 3400mah is a trusted brand, good power to weight ratio. NCR18650GA might have better discharge?
-* [https://www.orbtronic.com/18650-protected-battery-3500mah-lithium-ion Orbtronic] is Panasonic/Sanyo, 3500mAh/48g
-* [https://www.imrbatteries.com/hohm-life-18650-3077mah-flat-top-battery Hohm life] is 3077mAh/44.73g lightweight, low voltage drop
+* As a general rule, higher storage capacity cells have lower current discharge rate. You need at least 16A discharge rate for the pack, which in a "2P" pack means minimum 8A per cell. A "3P" pack can make do with 6A per cell.
+* [https://lygte-info.dk/info/batteryIndex.html Lygte-info] contains capacity measurements for hundreds of different li-ion cells. Set the table to show 3.0V cut-off values and sort on 3A capatity to find the best long-range Disco cell:
+* Samsung INR18650-35E 3500mAh produces 3146 mAh @ 3A and 2814 mAh @ 10A.
+* Sanyo NCR18650GA 3500mAh produces 3071 mAh @ 3A and 2791 mAh @ 10A.
+* Panasonic NCR18650B 3400mah is a cell from a trusted brand with good capacity to weight ratio, but it has a very low discharge capability at <5A. You're better off picking a cell with higher discharge rate.
+
+===21700 cells===
+* 21700 cells suit the Disco well. The generally higher discharge rage of 21700 cells also means it is possible to build light-weight 1P (3-cell) battery packs using these cells while still getting a capacity boost compared to the stock battery.
+* [https://lygte-info.dk/info/batteryIndex.html Lygte-info] has tests of 21700s too, and these rank highly:
+* For 1P packs (3 cells):
+  * Samsung INR21700-40T (3647 mAh @ 3A)
+  * Sony US21700VTC6A 4000mAh (3492 mAh @ 3A)
+* For 2P packs (6 cells):
+  * LG 21700 M50 5000mAh (4630 mAh @ 3A)
+  * Samsung INR21700-50E 5000mAh (4235 mAh @ 3A)
 
 ==Popular pre-built Li-Ion packs==
 * [https://www.gettitanpower.com/products/3-5ah-11-1v-60w-endurance Titan 3S appears to be reputable]. One pack could work as they can be discharged at high current, but gets a bit hot. Two packs only fit the Disco when you cut out a part behind the original battery compartment. The shift in centre of gravity is reported to not be an issue.
 * FPV-brain.net makes a 3S2P pack that is fitted for the Disco, with a 3d-printed cradle. They're only available on Facebook.
+* [https://www.aliexpress.com/item/32944696094.html Kluosi UAV 7000mAh] from AliExpress claim to contain genuine Sanyo NCR18650GA cells. Many products on AliExpress are fake, but a number people have reported these battery packs are the real thing.
 
 <a name="ballpentrick">
 ==Ballpen Trick==
