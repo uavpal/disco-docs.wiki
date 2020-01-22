@@ -104,11 +104,11 @@ SAFETY_CRITICAL_BATTERY_PERCENT = 0</pre>
 * 21700 cells suit the Disco well. The generally higher discharge rage of 21700 cells also means it is possible to build light-weight 1P (3-cell) battery packs using these cells while still getting a capacity boost compared to the stock battery.
 * [https://lygte-info.dk/info/batteryIndex.html Lygte-info] has tests of 21700s too, and these rank highly:
 * For 1P packs (3 cells):
-  * Samsung INR21700-40T (3647 mAh @ 3A)
-  * Sony US21700VTC6A 4000mAh (3492 mAh @ 3A)
+** Samsung INR21700-40T (3647 mAh @ 3A)
+** Sony US21700VTC6A 4000mAh (3492 mAh @ 3A)
 * For 2P packs (6 cells):
-  * LG 21700 M50 5000mAh (4630 mAh @ 3A)
-  * Samsung INR21700-50E 5000mAh (4235 mAh @ 3A)
+** LG 21700 M50 5000mAh (4630 mAh @ 3A)
+** Samsung INR21700-50E 5000mAh (4235 mAh @ 3A)
 
 ==Popular pre-built Li-Ion packs==
 * [https://www.gettitanpower.com/products/3-5ah-11-1v-60w-endurance Titan 3S appears to be reputable]. One pack could work as they can be discharged at high current, but gets a bit hot. Two packs only fit the Disco when you cut out a part behind the original battery compartment. The shift in centre of gravity is reported to not be an issue.
