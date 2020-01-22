@@ -95,9 +95,9 @@ SAFETY_CRITICAL_BATTERY_PERCENT = 0</pre>
 
 ===Popular 18650 cells for RC flying===
 * As a general rule, higher storage capacity cells have lower current discharge rate. You need at least 16A discharge rate for the pack, which in a "2P" pack means minimum 8A per cell. A "3P" pack can make do with 6A per cell.
-* [https://lygte-info.dk/info/batteryIndex.html Lygte-info] contains capacity measurements for hundreds of different li-ion cells. Set the table to show 3.0V cut-off values and sort on 3A capatity to find the best long-range Disco cell:
-* Samsung INR18650-35E 3500mAh produces 3146 mAh @ 3A and 2814 mAh @ 10A.
-* Sanyo NCR18650GA 3500mAh produces 3071 mAh @ 3A and 2791 mAh @ 10A.
+* [https://lygte-info.dk/info/batteryIndex.html Lygte-info] contains capacity measurements for hundreds of different li-ion cells. Set the table to show 3.0V cut-off values and sort on 3A capatity to find the best long-range Disco cell that also fulfills the discharge rate requirements:
+* Samsung INR18650-35E 3500mAh (3146 mAh @ 3A)
+* Sanyo NCR18650GA 3500mAh (3071 mAh @ 3A)
 * Panasonic NCR18650B 3400mah is a cell from a trusted brand with good capacity to weight ratio, but it has a very low discharge rate at <5A. You're better off picking a cell with a higher discharge rate.
 
 ===21700 cells===
@@ -108,7 +108,7 @@ SAFETY_CRITICAL_BATTERY_PERCENT = 0</pre>
 ** Sony US21700VTC6A 4000mAh (3492 mAh @ 3A)
 * For 2P packs (6 cells):
 ** LG 21700 M50 5000mAh (4630 mAh @ 3A)
-** Samsung INR21700-50E 5000mAh (4235 mAh @ 3A)
+** Samsung INR21700-50E 5000mAh (4551 mAh @ 3A)
 
 ==Popular pre-built Li-Ion packs==
 * [https://www.gettitanpower.com/products/3-5ah-11-1v-60w-endurance Titan 3S appears to be reputable]. One pack could work as they can be discharged at high current, but gets a bit hot. Two packs only fit the Disco when you cut out a part behind the original battery compartment. The shift in centre of gravity is reported to not be an issue.
