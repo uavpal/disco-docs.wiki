@@ -55,15 +55,16 @@ Replacing (or supplementing) your stock battery with a larger capacity battery c
 * FPV-brain.net makes a 3S2P pack that is fitted for the Disco, with a 3d-printed cradle. They're only available on Facebook.
 * [https://www.aliexpress.com/item/32944696094.html Kluosi UAV 7000mAh] from AliExpress claims to contain genuine Sanyo NCR18650GA cells. Some products on AliExpress are fake, but a number people have reported these battery packs are the real thing.
 
-===Popular 18650 cells for RC flying===
+===Recommended 18650 cells===
 * As a general rule, higher storage capacity cells have lower discharge rate. You need at least 16A discharge rate for the pack, which in a 3S2P pack means minimum 8A per cell. A 3S3P pack can make do with 6A per cell.
-* [https://lygte-info.dk/info/batteryIndex.html Lygte-info] contains capacity measurements for hundreds of different li-ion cells. Set the table to show 3.0V cut-off values and sort on 3A capatity to find the best long-range Disco cell that also fulfills the discharge rate requirements:
-* Samsung INR18650-35E 3500mAh (3146 mAh @ 3A)
-* Sanyo NCR18650GA 3500mAh (3071 mAh @ 3A)
-* Panasonic NCR18650B 3400mah is a cell from a trusted brand with good capacity to weight ratio, but it has a very low discharge rate at <5A. You're better off picking a cell with a higher discharge rate.
-* If you want to build a lightweight 3S1P pack, your best brand-name choice is Sony US18650VTC6 3000mAh (2809 mAh @ 3A and 2483 mAh @ 20A)
+* [https://lygte-info.dk/info/batteryIndex.html Lygte-info] contains capacity measurements for hundreds of different li-ion cells.
+* For 1P packs (3 cells):
+** Sony US18650VTC6 3000mAh (2809 mAh @ 3A and 2483 mAh @ 20A)
+* For 2P and 3P packs (3/6 cells):
+** Samsung INR18650-35E 3500mAh (3146 mAh @ 3A)
+** Sanyo NCR18650GA 3500mAh (3071 mAh @ 3A)
 
-===21700 cells===
+===Recommended 21700 cells===
 * 21700 cells suit the Disco well. The generally higher discharge rate of 21700 cells also means it is possible to build light-weight 3S1P (3-cell) battery packs using these cells while still getting a capacity boost compared to the stock battery.
 * [https://lygte-info.dk/info/batteryIndex.html Lygte-info] has tests of 21700s too, and these rank highly:
 * For 1P packs (3 cells):
