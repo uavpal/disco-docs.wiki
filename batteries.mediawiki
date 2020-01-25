@@ -74,14 +74,16 @@ Replacing (or supplementing) your stock battery with a larger capacity battery c
 ** LG 21700 M50 5000mAh (4630 mAh @ 3A)
 ** Samsung INR21700-50E 5000mAh (4551 mAh @ 3A)
 
-==Software configuration of custom batteries==
-When using custom batteries "you do also have to update a voltage table in the disco to get a proper % remaining reading with these packs as the Disco does not measure current but uses a voltage under load to determine how much is remaining."
+==Software configuration for custom batteries==
+When using batteries other than LiPo, you have to modify a voltage table in the disco to get proper % remaining reading with these packs as the Disco does not measure current but uses a voltage under load to determine how much battery is remaining.
 
-This is most likely only needed with 18650 and LiHV batteries that have a different voltage (drop) than standard 11.1V LiPo packs.
+This is only needed with LiIon and LiHV batteries that have a different voltage curve than 11.1V LiPo packs.
 
-You need to [[manipulating CHUCK firmware|configure the C.H.U.C.K flight computer]] by modifying /etc/parameters.conf; both 'battery' and 'safety' sections need to be modified according to the battery pack's behaviour. Make note of the hints on [[manipulating CHUCK firmware]]: settings get overwritten on upgrades! <ref>[CrazyPilot's video how-to modify parameters.conf](https://www.youtube.com/watch?v=NbjnA0IQi_8)</ref>
-===Reference configuration parameters===
-This is just an example that works for some; the numbers you enter might vary from battery to battery (and personal preference/experience/tuning). ''Please [https://github.com/uavpal/disco-docs/issues/1 join the discussion if you're knowledgable]:'' we don't know what the parameters exactly do, and the Li-Ion characteristics aren't well understood by this writer.
+You need to [[manipulating CHUCK firmware|configure the C.H.U.C.K flight computer]] by modifying /etc/parameters.conf; you may want to modify both the 'battery' and 'safety' sections according to the battery pack's behaviour. Make note of the hints on [[manipulating CHUCK firmware]]: settings get overwritten on upgrades! <ref>[CrazyPilot's video how-to modify parameters.conf](https://www.youtube.com/watch?v=NbjnA0IQi_8)</ref>
+
+===Configuration parameters===
+Here is a list of parameters related to battery voltage. This example has a LiIon-adapted battery_percentage table, all other parameters are stock.
+
 <pre>#/////////////////////////////////////////////////////////////
 # BATTERY
 BATTERY_FILTER_CO_HZ = 1.0
@@ -108,6 +110,65 @@ SAFETY_UNCRITICAL_BATTERY_VOLTAGE = 10.3
 SAFETY_LOW_BATTERY_PERCENT = 10
 #Battery voltage below which a critical alert is emitted.
 SAFETY_CRITICAL_BATTERY_PERCENT = 0</pre>
+
+===Cell specific battery tables===
+These tables were generated using measurement data kindly donated by Henrik at https://lygte-info.dk.
+The table length is extended from stock to allow more granularity in the lower percentages where voltage drops fast.
+
+Note! These tables are created so that 0% is at motor cutoff voltage. There is no "reserve" below 0% battery. If you want 0% to be slightly above motor cutoff, raise the first value a little.
+
+====Sanyo NCR18650GA====
+3S2P pack (2A average cell load):
+<pre>
+BATTERY_PERCENTAGE_TABLE_LENGTH = 19
+BATTERY_PERCENTAGE_TABLE_VOLTAGE = [9.00, 9.24, 9.43, 9.58, 9.70, 9.79, 9.98, 10.12, 10.23, 10.70, 10.98, 11.60, 11.75, 11.83, 11.88, 11.93, 11.96, 12.02, 12.25]
+BATTERY_PERCENTAGE_TABLE_PERCENTAGE = [0, 2, 4, 6, 8, 10, 15, 20, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100]
+</pre>
+
+3S3P pack (1A average cell load):
+<pre>
+BATTERY_PERCENTAGE_TABLE_LENGTH = 19
+BATTERY_PERCENTAGE_TABLE_VOLTAGE = [9.00, 9.26, 9.49, 9.67, 9.82, 9.93, 10.13, 10.26, 10.39, 10.86, 11.13, 11.75, 11.91, 12.00, 12.05, 12.10, 12.14, 12.20, 12.38]
+BATTERY_PERCENTAGE_TABLE_PERCENTAGE = [0, 2, 4, 6, 8, 10, 15, 20, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100]
+</pre>
+
+====Samsung INR18650-35E====
+
+3S2P pack (2A average cell load):
+<pre>
+BATTERY_PERCENTAGE_TABLE_LENGTH = 19
+BATTERY_PERCENTAGE_TABLE_VOLTAGE = [9.00, 9.19, 9.34, 9.47, 9.58, 9.68, 9.86, 10.00, 10.12, 10.62, 10.90, 11.60, 11.74, 11.80, 11.86, 11.91, 11.96, 12.05, 12.32]
+BATTERY_PERCENTAGE_TABLE_PERCENTAGE = [0, 2, 4, 6, 8, 10, 15, 20, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100]
+</pre>
+
+3S3P pack (1A average cell load):
+<pre>
+BATTERY_PERCENTAGE_TABLE_LENGTH = 19
+BATTERY_PERCENTAGE_TABLE_VOLTAGE = [9.00, 9.23, 9.40, 9.58, 9.74, 9.88, 10.09, 10.24, 10.37, 10.83, 11.12, 11.78, 11.92, 11.98, 12.02, 12.07, 12.12, 12.20, 12.41]
+BATTERY_PERCENTAGE_TABLE_PERCENTAGE = [0, 2, 4, 6, 8, 10, 15, 20, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100]
+</pre>
+
+====Sony US18650VTC6====
+3S1P pack (5A average cell load):
+<pre>
+BATTERY_PERCENTAGE_TABLE_LENGTH = 19
+BATTERY_PERCENTAGE_TABLE_VOLTAGE = [9.00, 9.15, 9.30, 9.45, 9.59, 9.71, 9.94, 10.10, 10.24, 10.75, 11.01, 11.61, 11.69, 11.75, 11.79, 11.83, 11.88, 11.95, 12.22]
+BATTERY_PERCENTAGE_TABLE_PERCENTAGE = [0, 2, 4, 6, 8, 10, 15, 20, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100]
+</pre>
+
+3S2P pack (2A average cell load):
+<pre>
+BATTERY_PERCENTAGE_TABLE_LENGTH = 19
+BATTERY_PERCENTAGE_TABLE_VOLTAGE = [9.00, 9.18, 9.34, 9.49, 9.65, 9.79, 10.06, 10.26, 10.39, 10.95, 11.22, 11.84, 11.95, 12.00, 12.04, 12.09, 12.13, 12.20, 12.41]
+BATTERY_PERCENTAGE_TABLE_PERCENTAGE = [0, 2, 4, 6, 8, 10, 15, 20, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100]
+</pre>
+
+3S3P pack (1A average cell load):
+<pre>
+BATTERY_PERCENTAGE_TABLE_LENGTH = 19
+BATTERY_PERCENTAGE_TABLE_VOLTAGE = [9.00, 9.19, 9.35, 9.50, 9.66, 9.81, 10.10, 10.33, 10.45, 11.04, 11.30, 11.95, 12.06, 12.11, 12.14, 12.19, 12.23, 12.30, 12.47]
+BATTERY_PERCENTAGE_TABLE_PERCENTAGE = [0, 2, 4, 6, 8, 10, 15, 20, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100]
+</pre>
 
 ===General instructions for DIY battery packs:===
 * http://www.instructables.com/id/DIY-Battery-Pack-for-Quadcopter-recycling-18650-ce/
