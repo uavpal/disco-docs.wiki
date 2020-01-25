@@ -10,7 +10,7 @@ The Skycontroller2 connects to the Disco over IP, and has a session on port 9988
 
 ==Battery==
 The SkyController 2 is powered by a 2-cell LiPo battery pack or a 1-cell LiIon cell.
-Both variants use nonstandard wiring so they can not be charged using normal balance chargers. They are charged by SC2.
+Both variants use nonstandard wiring so they can not be charged using normal balance chargers. They are charged by connecting the power cable of the SC2.
 * It uses a Molex connector instead of a standard JST-XH balance connector
 * The individual cells are not wired to the connector. Instead the wiring is like this:
 ** Pin 1 (black) is ground
