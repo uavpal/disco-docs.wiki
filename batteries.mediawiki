@@ -55,7 +55,7 @@ Replacing (or supplementing) your stock battery with a larger capacity battery c
 * FPV-brain.net makes a 3S2P pack that is fitted for the Disco, with a 3d-printed cradle. They're only available on Facebook.
 * [https://www.aliexpress.com/item/32944696094.html Kluosi UAV 7000mAh] from AliExpress claims to contain genuine Sanyo NCR18650GA cells. Some products on AliExpress are fake, but a number people have reported these battery packs are the real thing.
 
-==DIY LiIon packs===
+==DIY LiIon packs==
 An important factor when considering making your own LiIon battery packs is how to connect the cells together. They are not easy to solder, you can easily damage the cells by heating them up too much. All professionally made cells are spot welded, a method that transmit far less heat to the cell internals.
 
 ===Recommended 18650 cells===
