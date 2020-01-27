@@ -13,12 +13,14 @@ The SkyController 2 is powered by a 2-cell LiPo battery pack or a 1-cell LiIon c
 Both variants use nonstandard wiring so they can not be charged using normal balance chargers. They are charged by connecting the power cable of the SC2.
 * It uses a Molex connector instead of a standard JST-XH balance connector
 * The individual cells are not wired to the connector. Instead the wiring is like this:
-** Pin 1 (black) is ground
-** Pin 2 (blue) is a termistor!
-** Pin 3 (red) is pack voltage, i.e the full 7.4 volts of both cells in series.
+** Pin 1 (black) is ground/negative
+** Pin 2 (blue) is a termistor
+** Pin 3 (red) is positive pack voltage, i.e the full 7.4 volts of both cells in series.
 * The pack has a built-in charging circuit to balance the cells. This does not always work great.
 
 Christopher R. Smith has written a detailed blog post<ref>https://thehighproglow.blogspot.com/2018/06/parrot-skycontroller-2-battery.html</ref> about optional hardware modifications to the SC2 battery situation.
+
+Jay Drone has done a video tutorial<ref>https://www.youtube.com/watch?v=nwXfEPhX8jE</ref> on how to wire up a balance connector to the 2-cell lipo.
 
 ==Mod: smoother control with longer joysticks==
 You can drop a 2.87mm screw in the joystick to elongate it.<ref>https://www.youtube.com/watch?v=MF9Qv2D3W14</ref>
