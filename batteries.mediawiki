@@ -77,6 +77,17 @@ An important factor when considering making your own Li-Ion battery packs is how
 ** LG 21700 M50 5000mAh (4630 mAh @ 3A)
 ** Samsung INR21700-50E 5000mAh (4551 mAh @ 3A)
 
+===How does my pack fit in the Disco?===
+Depending on the size and disposition of your battery pack, you might have to carve a little in the foam on the side and/or behind the stock battery bay.
+
+Here is a top view drawing of the stock battery bay showing the size of 18650 and 21700 li-ion cells in transverse and longitudinal configurations:
+[[https://user-images.githubusercontent.com/229360/73398553-014dab00-42e6-11ea-8a9b-6500167b8328.png]]
+
+Here is a side view drawing comparing various battery pack configurations with the stock battery bay:
+[[https://user-images.githubusercontent.com/229360/73398661-2f32ef80-42e6-11ea-846d-ee5c8787b795.png]]
+
+Note the approximate center of gravity marked with a dashed line. While it might be tempting to just carve out a cavern behind the stock battery bay and stick your new pack there, it is a good idea to keep an eye on the balance. Tail-heavy wings don't fly well.
+
 ==Software configuration for custom batteries==
 When using batteries other than LiPo, you have to modify a voltage table in the disco to get proper % remaining reading with these packs as the Disco does not measure current but uses a voltage under load to determine how much battery is remaining.
 
