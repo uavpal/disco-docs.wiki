@@ -41,8 +41,8 @@ Replacing (or supplementing) your stock battery with a larger capacity battery c
 * "RC Airplane (How to...) - LiPo (Li-Po) Batteries Basics and Tips" https://www.youtube.com/watch?v=nRMwOMlA2M4&feature=youtu.be
 
 ==Popular LiPo battery upgrades==
-* Turingy/Multistar is Hobbyking's own brand; a bit larger than the stock battery, so *carefully* cut out a bit of space in the width of the Disco
-* Battery packs sold on eBay and Aliexpress often have poor quality
+* [https://hobbyking.com/en_us/turnigy-graphene-4000mah-3s-15c-w-xt60.html Turnigy Graphene 4000 mAh] and [https://hobbyking.com/en_us/turnigy-graphene-5200mah-3s-15c-w-xt60.html 5200 mAh] is Hobbyking's own brand; a bit larger than the stock battery, so *carefully* cut out a bit of space in the width of the Disco.
+* Be careful with battery packs sold on eBay and Aliexpress, they often have poor quality
 
 ==Li-Ion battery packs==
 * Some fly 3S2P cells made of 18650 Li-Ion cells. These cells are cheap and relatively light.
