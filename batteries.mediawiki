@@ -193,6 +193,8 @@ BATTERY_PERCENTAGE_TABLE_PERCENTAGE = [0, 2, 4, 6, 8, 10, 15, 20, 25, 45, 55, 79
 * [http://scriptasylum.com/rc_speed/lipo.html wiring scheme generator for RC packs] - versatile
 
 ==Battery chargers==
+The battery charger included with the Parrot Disco is unfortunately rather poor at keeping the cells in balance, and it is recommended to replace it with a third party charger.
+
 Chargers come in a wide range of complexity and price. You don't have to buy an expensive charger for your li-ion packs, alternatives can be had from $5 and up. LiPo and Li-Ion batteries are charged using the same algorithm, so all lipo chargers can also charge li-ion packs.
 
 [[https://user-images.githubusercontent.com/229360/78888953-02782280-7a63-11ea-8880-2a61243e3ee1.jpg||SkyRC e3]]
