@@ -193,11 +193,11 @@ BATTERY_PERCENTAGE_TABLE_PERCENTAGE = [0, 2, 4, 6, 8, 10, 15, 20, 25, 45, 55, 79
 * [http://scriptasylum.com/rc_speed/lipo.html wiring scheme generator for RC packs] - versatile
 
 ==Battery chargers==
-Chargers come in a very wide range of complexity and price. You don't have to buy an expensive charger for your li-ion packs, suitable alternatives exist from $5 and up. LiPo and Li-Ion batteries are charged using the same algorithm, so all lipo chargers can also charge li-ion packs.
+Chargers come in a wide range of complexity and price. You don't have to buy an expensive charger for your li-ion packs, alternatives can be had from $5 and up. LiPo and Li-Ion batteries are charged using the same algorithm, so all lipo chargers can also charge li-ion packs.
 
 [[https://user-images.githubusercontent.com/229360/78888953-02782280-7a63-11ea-8880-2a61243e3ee1.jpg||SkyRC e3]]
 
-The cheapest chargers are non-configurable chargers that have a fixed charge rate and charge through the balance connector. These work perfectly fine and are pretty foolproof. A downside is that they are a bit slow since the balance connector can only feed limited current. Examples:
+The simplest chargers are plug-and-play non-configurable chargers that have a fixed charge rate and only connect the balance connector. These work perfectly fine and are pretty foolproof. A downside is that they are a bit slow since the balance connector can only feed limited current. Examples:
 
 * [https://www.skyrc.com/Charger/Compact/e3_Charger SkyRC e3] (shown above) Is the archetypical design of these simple chargers. $15.
 * [https://hobbyking.com/en_us/turnigy-12v-2-3s-basic-balance-charger.html Turnigy 12V 2-3S Basic Balance Charger] costs a mere $5 but requires a separate 12V supply
@@ -205,13 +205,13 @@ The cheapest chargers are non-configurable chargers that have a fixed charge rat
 
 [[https://user-images.githubusercontent.com/229360/78888831-bcbb5a00-7a62-11ea-8f72-4ca8d6797fd7.jpg]]
 
-The slightly more expensive chargers have a separate charge connector where you plug in the main battery lead, which allows them to charge faster. These chargers are also typically configurable, both in terms of battery type and charging speed. This is what is commonly referred to as "hobby chargers". Examples:
+The slightly more advanced chargers have a separate charge connector where you plug in the main battery lead, which allows them to charge faster. The balance connector is then only used to ensure cell balance. These chargers are typically configurable, both in terms of battery type and charging speed. Examples:
 
 * [https://www.skyrc.com/iMAX_B6_Charger SkyRC Imax B6 v2] (shown above) is an updated version of the workhorse Imax B6 that's been around since 2008. Max 6 cells and 6 amps. $35.
 * [https://www.isdt.co/q6-lite.html?lang=en ISDT Q6 Lite] Is a very compact and convenient charger with a color display. Max 6 cells and 8 amps. $50.
 * [https://hobbyking.com/en_us/imax-b6-dc-charger-5a-50w-copy.html Imax B6 v1 (copy)] is Hobbyking's (clearly labeled) clone of the Skyrc Imax B6 v1 charger. It has lots of happy users and sells for a mere $12!
 
-If you climb higher on the price range from here, you get capacity for more cells and higher amps. You can also get the ability to charge multiple packs in parallell, or connect the charger to your phone or computer.
+If you climb higher on the price ladder, you typically get capacity for more cells and higher amps. You can also get features such as the ability to charge multiple packs in parallell, connect the charger to your phone or computer, more advanced diagnostic functions, faster discharge etc.
 
 <a name="ballpentrick">
 ==Ballpen Trick==
