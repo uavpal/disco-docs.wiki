@@ -193,14 +193,18 @@ BATTERY_PERCENTAGE_TABLE_PERCENTAGE = [0, 2, 4, 6, 8, 10, 15, 20, 25, 45, 55, 79
 * [http://scriptasylum.com/rc_speed/lipo.html wiring scheme generator for RC packs] - versatile
 
 ==Battery chargers==
-Chargers come in a very wide range of complexity and price. You don't have to buy an expensive charger for your li-ion packs, suitable alternatives exist from $5 and up.
+Chargers come in a very wide range of complexity and price. You don't have to buy an expensive charger for your li-ion packs, suitable alternatives exist from $5 and up. LiPo and Li-Ion batteries are charged using the same algorithm, so all lipo chargers can also charge li-ion packs.
 
-The cheapest chargers are non-configurable chargers that have a set charge rate and charge through the balance connector. These work just fine and are pretty foolproof. A downside is that they are a bit slow since the balance connector can only take limited current. Examples:
- * [https://hobbyking.com/en_us/turnigy-12v-2-3s-basic-balance-charger.html Turnigy 12V 2-3S Basic Balance Charger] (requires a separate 12V supply)
- * [https://hobbyking.com/en_us/hobbykingr-b3ac-compact-charger-us-plug.html HobbyKing B3AC 2-3S AC Compact Charger (US Plug)] (plugs direcly into the wall)
+The cheapest chargers are non-configurable chargers that have a fixed charge rate and charge through the balance connector. These work perfectly fine and are pretty foolproof. A downside is that they are a bit slow since the balance connector can only feed limited current. Examples:
+
+* [https://www.skyrc.com/Charger/Compact/e3_Charger SkyRC e3] is the basic design that many makers have imitated.
+* [https://hobbyking.com/en_us/turnigy-12v-2-3s-basic-balance-charger.html Turnigy 12V 2-3S Basic Balance Charger] (requires a separate 12V supply)
+* [https://hobbyking.com/en_us/hobbykingr-b3ac-compact-charger-us-plug.html HobbyKing B3AC 2-3S AC Compact Charger (US Plug)] (plugs direcly into the wall)
 
 The slightly more expensive chargers have a separate charge connector where you plug in the main battery lead, which allows them to charge faster. These chargers are also typically configurable, both in terms of battery type and charging speed. This is what is commonly referred to as "hobby chargers". Examples:
- * [https://www.skyrc.com/iMAX_B6_Charger SkyRC Imax B6] is the granddaddy of hobby chargers. This one is getting hard to find, but the design has been copied widely. A $12 copy (clearly labeled as such) is [https://hobbyking.com/en_us/imax-b6-dc-charger-5a-50w-copy.html available from Hobbyking].
+
+* [https://www.skyrc.com/iMAX_B6_Charger SkyRC Imax B6] is the granddaddy of hobby chargers since 2008. It is is getting hard to find, but the design has been copied widely. A $12 copy (clearly labeled as such) is [https://hobbyking.com/en_us/imax-b6-dc-charger-5a-50w-copy.html available from Hobbyking].
+* 
 
 <a name="ballpentrick">
 ==Ballpen Trick==
