@@ -15,6 +15,7 @@ This How-to Wiki article explains in detail how you can replace the servos with 
 
   :warning: **Note**: many online shops sell counterfeited EMAX servos, which are of sub-standard quality!\
   The ones we ordered from the link provided above are genuine EMAX servos.\
+The EMAX package has a sticker below labeled "Scratch coating to check its authenticity". The number that shows is what you need to enter on the [manufacturer's website](http://www.yinyanmodel.com/en/query/index.html).\
   :point_right: there is also a analog variant, EMAX ES08MA II. They have been reported to develop high temperature during flights. We have seen reports of burnt out "MA" servos which led to Discos crashing. Hence, our recommendation to use the digital "MD" variant.
 - Cross-tip screwdriver (aka "Phillips head")
 - Torx T8 screwdriver
