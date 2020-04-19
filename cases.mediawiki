@@ -21,5 +21,12 @@ Decathlon sells affordable archery bags in Europe:
 * [https://www.decathlon.nl/p/tas-boogschieten-discovery-300/_/R-p-154351?utm_source=Awin&utm_medium=affiliation&utm_term=deeplink&utm_campaign=324801 Discovery 300 (€20)]
 Decathlon Club 500 configuration example from JRibeiro (don't overthink it, it's a perfect fit ;) :
 [[https://github.com/uavpal/disco-docs/blob/master/cases/Disco%20in%20Decathlon%20Club%20500%20example%202.jpg|Decathlon Club 500 configuration example]]
+
+==Rifle cases==
+Really sturdy, widely available in the USA. Allows you to put body and wings separate from each other: makes a very long case.
+* https://www.harborfreight.com/9800-weatherproof-protective-rifle-case-long-tan-56862.html
+* https://www.amazon.com/Plano-Weather-Scoped-Rifle-Shotgun/dp/B07B7ZB484
+* https://www.youtube.com/watch?v=Iv9SsRCU9wM
+
 ==References==
 <references />
