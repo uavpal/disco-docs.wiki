@@ -8,5 +8,8 @@ one suggested motor: https://hobbyking.com/en_us/multistar-elite-2308-1400-multi
 ==Better camera lens (or just not scratched)==
 The lens housing is not threaded so it is a bit difficult to get a new lens in and focussed. Expect to be messing with glue. Alternative lenses might be GoPro3-compatible. Alternative lenses could have a higher quality (letting in more light). Take note of the Field of View.
 * [https://carolinadronz.com/products/cd-upgraded-lens-82-degrees-for-yuneec-typhoon-h-cgo3-cgo3 CarolinaDronz possible Yuneec replacement lens?]
+==Stronger bolts for top and bottom==
+The glued-in nuts that hold together the top and bottom part of the body can get loose.
+Replacement that's better affixed to the EPP: https://www.thingiverse.com/thing:3698424
 ==Skycontroller 2==
 See: [[skycontroller 2]]
