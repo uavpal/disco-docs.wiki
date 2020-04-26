@@ -14,13 +14,14 @@ Replacing (or supplementing) your stock battery with a larger capacity battery c
 * XT60 connector
 
 ==Stock equipment==
-* a 2.7Ah battery
+* a 2700 mAh battery
 ** '45 minutes runtime'
-** 10C
+** 25A <ref>https://www.parrot.com/us/drones/parrot-disco-fpv</ref>
+** 10C (source?)
 ** 3.4 x 1.2 x 1.7 inches<ref>https://www.dronethusiast.com/parrot-disco-fpv-accessories/</ref> (86mm * 30mm * 4.32mm)
 ** 185g (6.5 ounches)
 * a balance charger 
-* the SkyController 2 has a 7.4 V, 2.7 Ah battery<ref>[http://www.techinsights.com/reports-and-subscriptions/open-market-reports/Report-Profile/?ReportKey=11539 TechInsights: Deep Dive Teardown of the Parrot Disco FPV - Drone]</ref>, charged with the same balance charger as the Disco's battery
+* the SkyController 2 has a 7.4 V, 2.7 Ah battery<ref>Now behind a paywall: [http://www.techinsights.com/reports-and-subscriptions/open-market-reports/Report-Profile/?ReportKey=11539 TechInsights: Deep Dive Teardown of the Parrot Disco FPV - Drone]</ref>, charged with the same balance charger as the Disco's battery through a barrel plug
 
 ==Battery basics==
 * 3000mAh is 3Ah, meaning the '[https://en.wikipedia.org/wiki/Ampere_hour Amp hour]' capacity: a 3Ah battery can provide a stream of 3 Ampere for 1 hour or 1 Ampere for 3 hours.
@@ -41,8 +42,9 @@ Replacing (or supplementing) your stock battery with a larger capacity battery c
 * "RC Airplane (How to...) - LiPo (Li-Po) Batteries Basics and Tips" https://www.youtube.com/watch?v=nRMwOMlA2M4&feature=youtu.be
 
 ==Available LiPo battery upgrades==
+LiPo doesn't require reconfiguring your Disco, but you should cut out a bit of space for a new battery and buy a hobby charger. Note that you need an XT60 connector.
 * [https://hobbyking.com/en_us/turnigy-graphene-4000mah-3s-15c-w-xt60.html Turnigy Graphene 4000 mAh] and [https://hobbyking.com/en_us/turnigy-graphene-5200mah-3s-15c-w-xt60.html 5200 mAh] is Hobbyking's own brand; a bit larger than the stock battery, so *carefully* cut out a bit of space in the width of the Disco.
-* Be careful with battery packs sold on eBay and Aliexpress, they often have poor quality
+* Be careful with battery packs sold on eBay and AliExpress, they often have poor quality
 
 ==Li-Ion battery packs==
 * Some fly 3S2P cells made of 18650 Li-Ion cells. These cells are cheap and relatively light.
