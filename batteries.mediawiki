@@ -215,7 +215,7 @@ The slightly more advanced chargers have a separate charge connector where you p
 
 * [https://www.skyrc.com/iMAX_B6_Charger SkyRC Imax B6 v2] (shown above) is an updated version of the workhorse Imax B6 that's been around since 2008 and copied by everyone. Max 6 cells and 6 amps. $35 for DC version, $50 for AC.
 * [https://www.isdt.co/q6-lite.html ISDT Q6 Lite] is a modern compact charger with a big color display. Max 6S and 8A. DC only. $50.
-* [https://www.toolkitrc.com/m6 ToolkitRC M6] is another popular compact charger with a color display and 6S/10A capacity. DC only. $25.
+* [https://www.toolkitrc.com/m6 ToolkitRC M6] is another popular compact charger with a color display and 6S/10A capacity. DC only. $25. Note: it is imprecise, you might want to calibrate it.
 * [https://www.isdt.co/608ac.html?lang=en ISDT 608AC] is one of the cheaper AC-capable modern chargers (i.e. that are not just iMAX B6 clones). Its' AC adapter is cleverly detachable so you get the best of both worlds. The display is smaller than on the Q6 though. 6S/10A. $50.
 * [https://hobbyking.com/en_us/imax-b6-dc-charger-5a-50w-copy.html Imax B6 v1 (copy)] is Hobbyking's (clearly labeled) clone of the SkyRC Imax B6 v1 charger. It sells for a mere $12 (or [https://hobbyking.com/en_us/imax-b6-ac-dc-charger-5a-50w-with-us-plug-copy.html $25 with AC plug])
 
