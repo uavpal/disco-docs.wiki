@@ -22,12 +22,12 @@ The lens on the nose is difficult to replace and easy to scratch or dislodge (le
 Many use a CPL filter (polarisation) or ND2/ND4 filter (grey filter, helping against over-exposure).
 a 37mm filter can be fitted with a [https://www.banggood.com/37mm-UV-CPL-Filter-Lens-Adapter-Protector-Set-For-GoPro-Hero-3-3-p-950762.html?stayold=1&cur_warehouse=CN GoPro Hero 3 adapter].
 
-https://www.rcgroups.com/forums/showpost.php?p=39457952&postcount=2159
-https://www.rcgroups.com/forums/showpost.php?p=39460928&postcount=2174
-https://www.rcgroups.com/forums/showpost.php?p=39442083&postcount=2089
-===3d printed lenses
-https://www.thingiverse.com/thing:2907463
-https://www.thingiverse.com/thing:3037963
+* https://www.rcgroups.com/forums/showpost.php?p=39457952&postcount=2159
+* https://www.rcgroups.com/forums/showpost.php?p=39460928&postcount=2174
+* https://www.rcgroups.com/forums/showpost.php?p=39442083&postcount=2089
+===3d printed lenses===
+* https://www.thingiverse.com/thing:2907463
+* https://www.thingiverse.com/thing:3037963
 ==Waterproof electronics==
 CorrosionX can be used to protect electronics (servos, C.H.U.C.K. except the barometer) from water/corrosion<ref>https://www.youtube.com/watch?v=imjY_w3zJMo</ref><ref>https://diydrones.com/profiles/blogs/parrot-disco-for-whale-and-dolphin-survey-and-a-teardown</ref>
 
