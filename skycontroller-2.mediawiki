@@ -20,10 +20,11 @@ Both variants use nonstandard wiring so they can not be charged using normal bal
 
 Christopher R. Smith has written a detailed blog post about [https://thehighproglow.blogspot.com/2018/06/parrot-skycontroller-2-battery.html SC2 battery modifications].
 
-Jay Drone has done a video tutorial on how to [https://www.youtube.com/watch?v=nwXfEPhX8jE wire up a balance connector] to the 2-cell lipo.
+Jay Drone has done a video tutorial on how to [https://www.youtube.com/watch?v=nwXfEPhX8jE wire up a balance connector] to the 2-cell lipo. For regular charging, see: [[batteries]]
 
 ==Mod: smoother control with longer joysticks==
 You can [https://www.youtube.com/watch?v=MF9Qv2D3W14 drop a 2.87mm screw in the joystick to elongate it].
+
 
 ==References==
 <references />
