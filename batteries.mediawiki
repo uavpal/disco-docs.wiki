@@ -21,8 +21,9 @@ Replacing (or supplementing) your stock battery with a larger capacity battery c
 ** 3.4 x 1.2 x 1.7 inches<ref>https://www.dronethusiast.com/parrot-disco-fpv-accessories/</ref> (86mm * 30mm * 4.32mm)
 ** 185g (6.5 ounches)
 * a balance charger 
-* the SkyController 2 has a 7.4 V, 2.7 Ah battery<ref>Now behind a paywall: [http://www.techinsights.com/reports-and-subscriptions/open-market-reports/Report-Profile/?ReportKey=11539 TechInsights: Deep Dive Teardown of the Parrot Disco FPV - Drone]</ref>
+* the [[skycontroller 2|SkyController 2]] has a 7.4 V, 2.7 Ah battery<ref>Now behind a paywall: [http://www.techinsights.com/reports-and-subscriptions/open-market-reports/Report-Profile/?ReportKey=11539 TechInsights: Deep Dive Teardown of the Parrot Disco FPV - Drone]</ref>
 ** charged with the same provided charger as the Disco's battery - but through a barrel plug.
+** the plug is probably a 3.4mm "Type H" (but perhaps a 3.5mm - input welcome: [mailto:disco-docs@dwizzy.nl disco-docs@dwizzy.nl])
 ** the barrel plug needs 12V, center positive <ref>source: Björn @ uavpal</ref>
 
 ==Battery basics==
