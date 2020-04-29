@@ -1,6 +1,9 @@
 ==Stronger motor==
-(what size and strenght?)
-one suggested motor: https://hobbyking.com/en_us/multistar-elite-2308-1400-multi-rotor-motor-cw-ccw.html
+(what size and strenght?
+The cylindrical portion of the motor is called the "can". Can size is a crude proxy for power. The wider and longer the can is, the more power it can handle.)
+* Leopard 2835 has been used by multiple people, also in the [https://www.youtube.com/watch?v=FZ81hwX20e4 Night Fury]
+* SunnySky X2216 looks like a good alternative.
+* a previously suggested motor with a much smaller can but higher claimed power: https://hobbyking.com/en_us/multistar-elite-2308-1400-multi-rotor-motor-cw-ccw.html
 ==Better servos==
 * [https://uavpal.com/disco-docs/Servo-Replacement-for-the-Parrot-Disco EMAX ES08MD II Digital Servo Replacement for the Parrot Disco]
 ==Navigation lights==
