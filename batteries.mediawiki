@@ -3,8 +3,9 @@ Replacing (or supplementing) your stock battery with a larger capacity battery c
 ==Requirements== 
 * 9-12.6 volts (Stock is a 3-cell LiPo battery pack)
 ** The motor is reported to drop in power around 9.5V: loosing height when turning, slow climbing.
-** The motor/ESC cuts out at 9.0V<ref>according to 'jc fa' on slack; video proof: https://www.youtube.com/watch?v=YVNAgieJl9k</ref> 
-* 16A power requirement during take-off<ref>https://youtu.be/2i0zmSclT8g</ref>; when cruising the current draw should be ~3.5A<ref>calculated from capacity devided by flight time https://github.com/uavpal/disco-docs/issues/14</ref>
+** The ESC sounds an alarm (using the motor) if voltage is below 9.1V before launch<ref>https://www.youtube.com/watch?v=YVNAgieJl9k</ref> and will cut off power at 9.0V with stock settings to protect the lipo battery.
+** This cutoff voltage can be lowered in parameters.cfg if you use a li-ion battery.
+* 16A power requirement during take-off<ref>https://youtu.be/2i0zmSclT8g</ref>; when cruising the current draw should average out to ~3.6A<ref>calculated from capacity devided by flight time https://github.com/uavpal/disco-docs/issues/14</ref>
 ** the label on the Disco says 30A
 * balanced (the battery sits about in the middle, but too heavy or too much to a side makes your Disco unstable/quirky/inefficient)
 ** people have been using batteries of up to 900 grams, but it will impact flight (and landing...)
@@ -96,24 +97,23 @@ Here is a side view drawing comparing various battery pack configurations with t
 Note the approximate center of gravity marked with a dashed line. While it might be tempting to just carve out a cavern behind the stock battery bay and stick your new pack there, it is a good idea to keep an eye on the balance. Tail-heavy wings don't fly well.
 
 ==Software configuration for custom batteries==
-When using batteries other than LiPo, you have to modify a voltage table in the disco to get proper % remaining reading with these packs as the Disco does not measure current but uses a voltage under load to determine how much battery is remaining.
+When using a li-ion battery pack, you don't ''have'' to change any parameters. But if you don't, the Disco will think you are still using a lipo and not use the whole capacity of your battery.
 
-This is only needed with LiIon and LiHV batteries that have a different voltage curve than 11.1V LiPo packs.
+To use all of your capacity and to get proper % remaining reading with these packs, you need to change the voltage table the Disco uses to calculate battery state.
 
-You need to [[manipulating CHUCK firmware|configure the C.H.U.C.K flight computer]] by modifying /etc/parameters.conf; you may want to modify both the 'battery' and 'safety' sections according to the battery pack's behaviour. Make note of the hints on [[manipulating CHUCK firmware]]: settings get overwritten on upgrades! <ref>[CrazyPilot's video how-to modify parameters.conf](https://www.youtube.com/watch?v=NbjnA0IQi_8)</ref>
+You need to [[manipulating CHUCK firmware|configure the C.H.U.C.K flight computer]] by modifying /etc/parameters.conf. Make note of the hints on [[manipulating CHUCK firmware]]: settings get overwritten on upgrades! 
 
 ===Configuration parameters===
-Here is a list of parameters related to battery voltage. This example has a LiIon-adapted battery_percentage table, all other parameters are stock.
+Here are the parameters related to battery voltage you need to change. They come from [https://www.youtube.com/watch?v=NbjnA0IQi_8 CrazyPilot's video].
+
+First is a list of voltage levels for various warnings and limits. Below that you have battery cell-specific tables to calculate percentage battery left.
 
 <pre>#/////////////////////////////////////////////////////////////
 # BATTERY
 BATTERY_FILTER_CO_HZ = 1.0
-VBAT_MIN = 9.7
-VBAT_LOW = 9.8
-VBAT_SHUTDOWN = 9.0
-BATTERY_PERCENTAGE_TABLE_LENGTH = 15
-BATTERY_PERCENTAGE_TABLE_VOLTAGE = 9.05, 9.45, 9.86, 10.09, 10.36, 10.83, 11.14, 11.78, 11.92, 12.01, 12.05, 12.11, 12.15, 12.22, 12.38
-BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 5, 10, 15, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100
+VBAT_MIN = 8.8
+VBAT_LOW = 8.9
+VBAT_SHUTDOWN = 8.3
 </pre><pre>
 #/////////////////////////////////////////////////////////////
 # PREFLIGHT
@@ -122,73 +122,72 @@ PREFLIGHT_BATTERY_LOW_LEVEL = 10
 </pre><pre># SAFETY
 SAFETY_GROUND_PROXIMITY_CHECK_ENABLED = true
 # Battery voltage below which a warning is emitted.
-SAFETY_LOW_BATTERY_VOLTAGE = 9.8
+SAFETY_LOW_BATTERY_VOLTAGE = 9.0
 # Battery voltage below which a critical failure is reported.
-SAFETY_CRITICAL_BATTERY_VOLTAGE = 9.6
+SAFETY_CRITICAL_BATTERY_VOLTAGE = 8.5
 # Battery voltage above which a EMPTY BAT failure is cancelled
-SAFETY_UNCRITICAL_BATTERY_VOLTAGE = 10.3
+SAFETY_UNCRITICAL_BATTERY_VOLTAGE = 9.3
 # Battery voltage below which a warning is emitted.
-SAFETY_LOW_BATTERY_PERCENT = 10
+SAFETY_LOW_BATTERY_PERCENT = 9.6
 #Battery voltage below which a critical alert is emitted.
 SAFETY_CRITICAL_BATTERY_PERCENT = 0</pre>
 
 ===Cell specific battery tables===
 These tables were generated using measurement data kindly donated by Henrik at https://lygte-info.dk.
-The table length is extended from stock to allow more granularity in the lower percentages where voltage drops fast.
 
-Note! These tables are created so that 0% is at motor cutoff voltage. There is no "reserve" below 0% battery. If you want 0% to be slightly above motor cutoff, raise the first value a little.
+Note! These tables are designed to let you use your battery to the fullest. There is very little "reserve" below 0% battery. Even before reaching 0%, your motor may produce less thrust due to the lower voltage. Plan accordingly.
 
 ====Sanyo NCR18650GA====
 3S2P pack (2A average cell load):
 <pre>
-BATTERY_PERCENTAGE_TABLE_LENGTH = 19
-BATTERY_PERCENTAGE_TABLE_VOLTAGE = 9.00, 9.24, 9.43, 9.58, 9.70, 9.79, 9.98, 10.12, 10.23, 10.70, 10.98, 11.60, 11.75, 11.83, 11.88, 11.93, 11.96, 12.02, 12.25
-BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 2, 4, 6, 8, 10, 15, 20, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100
+BATTERY_PERCENTAGE_TABLE_LENGTH = 20
+BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.67, 8.83, 8.97, 9.22, 9.42, 9.58, 9.7, 9.8, 9.88, 10.04, 10.18, 10.79, 11.45, 11.61, 11.76, 11.86, 11.94, 12.02, 12.25
+BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 50, 75, 80, 85, 90, 95, 98, 100
 </pre>
 
 3S3P pack (1A average cell load):
 <pre>
-BATTERY_PERCENTAGE_TABLE_LENGTH = 19
-BATTERY_PERCENTAGE_TABLE_VOLTAGE = 9.00, 9.26, 9.49, 9.67, 9.82, 9.93, 10.13, 10.26, 10.39, 10.86, 11.13, 11.75, 11.91, 12.00, 12.05, 12.10, 12.14, 12.20, 12.38
-BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 2, 4, 6, 8, 10, 15, 20, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100
+BATTERY_PERCENTAGE_TABLE_LENGTH = 20
+BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.68, 8.84, 8.99, 9.26, 9.49, 9.68, 9.83, 9.95, 10.04, 10.2, 10.33, 10.95, 11.6, 11.76, 11.93, 12.03, 12.12, 12.2, 12.38
+BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 50, 75, 80, 85, 90, 95, 98, 100
 </pre>
 
 ====Samsung INR18650-35E====
 
 3S2P pack (2A average cell load):
 <pre>
-BATTERY_PERCENTAGE_TABLE_LENGTH = 19
-BATTERY_PERCENTAGE_TABLE_VOLTAGE = 9.00, 9.19, 9.34, 9.47, 9.58, 9.68, 9.86, 10.00, 10.12, 10.62, 10.90, 11.60, 11.74, 11.80, 11.86, 11.91, 11.96, 12.05, 12.32
-BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 2, 4, 6, 8, 10, 15, 20, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100
+BATTERY_PERCENTAGE_TABLE_LENGTH = 20
+BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.66, 8.8, 8.94, 9.15, 9.31, 9.45, 9.57, 9.67, 9.75, 9.92, 10.05, 10.71, 11.42, 11.61, 11.75, 11.83, 11.93, 12.05, 12.32
+BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 50, 75, 80, 85, 90, 95, 98, 100
 </pre>
 
 3S3P pack (1A average cell load):
 <pre>
-BATTERY_PERCENTAGE_TABLE_LENGTH = 19
-BATTERY_PERCENTAGE_TABLE_VOLTAGE = 9.00, 9.23, 9.40, 9.58, 9.74, 9.88, 10.09, 10.24, 10.37, 10.83, 11.12, 11.78, 11.92, 11.98, 12.02, 12.07, 12.12, 12.20, 12.41
-BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 2, 4, 6, 8, 10, 15, 20, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100
+BATTERY_PERCENTAGE_TABLE_LENGTH = 20
+BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.69, 8.85, 8.99, 9.23, 9.41, 9.59, 9.76, 9.89, 9.99, 10.17, 10.31, 10.93, 11.6, 11.79, 11.93, 12.01, 12.09, 12.2, 12.41
+BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 50, 75, 80, 85, 90, 95, 98, 100
 </pre>
 
 ====Sony US18650VTC6====
 3S1P pack (5A average cell load):
 <pre>
-BATTERY_PERCENTAGE_TABLE_LENGTH = 19
-BATTERY_PERCENTAGE_TABLE_VOLTAGE = 9.00, 9.15, 9.30, 9.45, 9.59, 9.71, 9.94, 10.10, 10.24, 10.75, 11.01, 11.61, 11.69, 11.75, 11.79, 11.83, 11.88, 11.95, 12.22
-BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 2, 4, 6, 8, 10, 15, 20, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100
+BATTERY_PERCENTAGE_TABLE_LENGTH = 20
+BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.64, 8.77, 8.87, 9.05, 9.21, 9.37, 9.52, 9.66, 9.77, 9.99, 10.15, 10.82, 11.47, 11.61, 11.7, 11.77, 11.85, 11.95, 12.22
+BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 50, 75, 80, 85, 90, 95, 98, 100
 </pre>
 
 3S2P pack (2A average cell load):
 <pre>
-BATTERY_PERCENTAGE_TABLE_LENGTH = 19
-BATTERY_PERCENTAGE_TABLE_VOLTAGE = 9.00, 9.18, 9.34, 9.49, 9.65, 9.79, 10.06, 10.26, 10.39, 10.95, 11.22, 11.84, 11.95, 12.00, 12.04, 12.09, 12.13, 12.20, 12.41
-BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 2, 4, 6, 8, 10, 15, 20, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100
+BATTERY_PERCENTAGE_TABLE_LENGTH = 20
+BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.68, 8.82, 8.94, 9.14, 9.31, 9.47, 9.63, 9.77, 9.9, 10.15, 10.32, 11.04, 11.68, 11.85, 11.96, 12.02, 12.11, 12.2, 12.41
+BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 50, 75, 80, 85, 90, 95, 98, 100
 </pre>
 
 3S3P pack (1A average cell load):
 <pre>
-BATTERY_PERCENTAGE_TABLE_LENGTH = 19
-BATTERY_PERCENTAGE_TABLE_VOLTAGE = 9.00, 9.19, 9.35, 9.50, 9.66, 9.81, 10.10, 10.33, 10.45, 11.04, 11.30, 11.95, 12.06, 12.11, 12.14, 12.19, 12.23, 12.30, 12.47
-BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 2, 4, 6, 8, 10, 15, 20, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100
+BATTERY_PERCENTAGE_TABLE_LENGTH = 20
+BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.69, 8.85, 8.98, 9.18, 9.35, 9.5, 9.67, 9.82, 9.95, 10.21, 10.39, 11.13, 11.78, 11.96, 12.07, 12.13, 12.21, 12.3, 12.47
+BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 50, 75, 80, 85, 90, 95, 98, 100
 </pre>
 
 ===General instructions for DIY battery packs:===
