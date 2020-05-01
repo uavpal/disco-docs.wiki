@@ -138,14 +138,14 @@ These tables were generated using measurement data kindly donated by Henrik at h
 Note! These tables are designed to let you use your battery to the fullest. There is very little "reserve" below 0% battery. Even before reaching 0%, your motor may produce less thrust due to the lower voltage. Plan accordingly.
 
 ====Sanyo NCR18650GA====
-3S2P pack (2A average cell load). Example: Kluosi 7000 mAh
+3S2P pack (2A average cell load). Use this for Kluosi 7000 mAh
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.67, 8.83, 8.97, 9.22, 9.42, 9.58, 9.7, 9.8, 9.88, 10.04, 10.18, 10.79, 11.45, 11.61, 11.76, 11.86, 11.94, 12.02, 12.25
 BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 50, 75, 80, 85, 90, 95, 98, 100
 </pre>
 
-3S3P pack (1A average cell load). Example: Kluosi 10500 mAh
+3S3P pack (1A average cell load). Use this for Kluosi 10500 mAh or bigger
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.68, 8.84, 8.99, 9.26, 9.49, 9.68, 9.83, 9.95, 10.04, 10.2, 10.33, 10.95, 11.6, 11.76, 11.93, 12.03, 12.12, 12.2, 12.38
