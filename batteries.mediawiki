@@ -68,20 +68,18 @@ An important factor when considering making your own Li-Ion battery packs is how
 
 ===Recommended 18650 cells===
 * As a general rule, higher storage capacity cells have lower discharge rate. You need at least 16A discharge rate for the pack, which in a 3S2P pack means minimum 8A per cell. A 3S3P pack can make do with 6A per cell.
-* [https://lygte-info.dk/info/batteryIndex.html Lygte-info] contains capacity measurements for hundreds of different li-ion cells.
-* For 1P packs (3 cells):
+* For 1P packs (3 cells) these cells are recommended:
 ** Sony US18650VTC6 3000mAh (2809 mAh @ 3A and 2483 mAh @ 20A)
-* For 2P and 3P packs (3/6 cells):
+* For 2P and 3P packs (3/6 cells) these cells are recommended:
 ** Samsung INR18650-35E 3500mAh (3146 mAh @ 3A)
 ** Sanyo NCR18650GA 3500mAh (3071 mAh @ 3A)
 
 ===Recommended 21700 cells===
-* 21700 cells suit the Disco well. The generally higher discharge rate of 21700 cells also means it is possible to build light-weight 3S1P (3-cell) battery packs using these cells while still getting a capacity boost compared to the stock battery.
-* [https://lygte-info.dk/info/batteryIndex.html Lygte-info] has tests of 21700s too, and these rank highly:
-* For 1P packs (3 cells):
+* 21700 cells suit the Disco well. The generally higher discharge rate of 21700 cells means it is possible to build light-weight 3S1P (3-cell) battery packs using these cells while still getting a good capacity boost compared to the stock battery.
+* For 1P packs (3 cells) these cells are recommended:
 ** Samsung INR21700-40T (3647 mAh @ 3A)
 ** Sony US21700VTC6A 4000mAh (3492 mAh @ 3A)
-* For 2P packs (6 cells):
+* For 2P packs (6 cells) these cells are recommended:
 ** LG 21700 M50 5000mAh (4630 mAh @ 3A)
 ** Samsung INR21700-50E 5000mAh (4551 mAh @ 3A)
 
@@ -104,9 +102,7 @@ To use all of your capacity and to get proper % remaining reading with these pac
 You need to [[manipulating CHUCK firmware|configure the C.H.U.C.K flight computer]] by modifying /etc/parameters.conf. Make note of the hints on [[manipulating CHUCK firmware]]: settings get overwritten on upgrades! 
 
 ===Configuration parameters===
-Here are the parameters related to battery voltage you need to change. They come from [https://www.youtube.com/watch?v=NbjnA0IQi_8 CrazyPilot's video].
-
-First is a list of voltage levels for various warnings and limits. Below that you have battery cell-specific tables to calculate percentage battery left.
+Here are the parameters related to battery voltage you need to change. First is a list of voltage levels for various warnings and limits. They come from [https://www.youtube.com/watch?v=NbjnA0IQi_8 CrazyPilot's video].
 
 <pre>#/////////////////////////////////////////////////////////////
 # BATTERY
@@ -133,19 +129,21 @@ SAFETY_LOW_BATTERY_PERCENT = 9.6
 SAFETY_CRITICAL_BATTERY_PERCENT = 0</pre>
 
 ===Cell specific battery tables===
+You also need to change the battery percentage table to get an accurate reading. The table is slightly different for different battery packs, depending on the number and type of li-ion cells used.
+
+Note! These tables are designed to let you use your battery to the fullest. There is very little "reserve" below 0% battery. Even before reaching 0%, your motor may produce less thrust and climb poorly due to the low voltage. Plan your flights accordingly.
+
 These tables were generated using measurement data kindly donated by Henrik at https://lygte-info.dk.
 
-Note! These tables are designed to let you use your battery to the fullest. There is very little "reserve" below 0% battery. Even before reaching 0%, your motor may produce less thrust due to the lower voltage. Plan accordingly.
-
 ====Sanyo NCR18650GA====
-3S2P pack (2A average cell load). Use this for Kluosi 7000 mAh
+3S2P packs: (Use this for Kluosi 7000 mAh)
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.67, 8.83, 8.97, 9.22, 9.42, 9.58, 9.7, 9.8, 9.88, 10.04, 10.18, 10.79, 11.45, 11.61, 11.76, 11.86, 11.94, 12.02, 12.25
 BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 50, 75, 80, 85, 90, 95, 98, 100
 </pre>
 
-3S3P pack (1A average cell load). Use this for Kluosi 10500 mAh or bigger
+3S3P packs: (Use this for Kluosi 10500 mAh or bigger)
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.68, 8.84, 8.99, 9.26, 9.49, 9.68, 9.83, 9.95, 10.04, 10.2, 10.33, 10.95, 11.6, 11.76, 11.93, 12.03, 12.12, 12.2, 12.38
@@ -154,14 +152,14 @@ BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 5
 
 ====Samsung INR18650-35E====
 
-3S2P pack (2A average cell load):
+3S2P packs:
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.66, 8.8, 8.94, 9.15, 9.31, 9.45, 9.57, 9.67, 9.75, 9.92, 10.05, 10.71, 11.42, 11.61, 11.75, 11.83, 11.93, 12.05, 12.32
 BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 50, 75, 80, 85, 90, 95, 98, 100
 </pre>
 
-3S3P pack (1A average cell load):
+3S3P packs:
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.69, 8.85, 8.99, 9.23, 9.41, 9.59, 9.76, 9.89, 9.99, 10.17, 10.31, 10.93, 11.6, 11.79, 11.93, 12.01, 12.09, 12.2, 12.41
@@ -169,21 +167,21 @@ BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 5
 </pre>
 
 ====Sony US18650VTC6====
-3S1P pack (5A average cell load):
+3S1P packs:
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.64, 8.77, 8.87, 9.05, 9.21, 9.37, 9.52, 9.66, 9.77, 9.99, 10.15, 10.82, 11.47, 11.61, 11.7, 11.77, 11.85, 11.95, 12.22
 BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 50, 75, 80, 85, 90, 95, 98, 100
 </pre>
 
-3S2P pack (2A average cell load):
+3S2P packs:
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.68, 8.82, 8.94, 9.14, 9.31, 9.47, 9.63, 9.77, 9.9, 10.15, 10.32, 11.04, 11.68, 11.85, 11.96, 12.02, 12.11, 12.2, 12.41
 BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 50, 75, 80, 85, 90, 95, 98, 100
 </pre>
 
-3S3P pack (1A average cell load):
+3S3P packs:
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.69, 8.85, 8.98, 9.18, 9.35, 9.5, 9.67, 9.82, 9.95, 10.21, 10.39, 11.13, 11.78, 11.96, 12.07, 12.13, 12.21, 12.3, 12.47
