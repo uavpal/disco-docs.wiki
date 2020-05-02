@@ -60,7 +60,7 @@ Note that you need a separate SIM card for these to be able to report their posi
 * [https://www.aliexpress.com/item/32759825239.html Vjoycar T630] Is a 2G tracker for $23 designed to look like a bicycle light. [https://www.youtube.com/watch?v=eqfwMB77B8c Video review here].
 * [https://www.aliexpress.com/item/32818564544.html Vjoycar T633g] Is a 3G tracker for $80.
 
-Note that some very cheap/small trackers have only location based positioning based on cell towers nearby, which is generally very coarse and not usable for finding a drone. They are not always marked as such upfront.
+If you search for GPS trackers online, keep in mind that some very cheap/small trackers have only location based positioning based on cell towers nearby, which is generally very coarse and not usable for finding a drone. They are not always marked as such upfront.
 
 ===RF tracker===
 Another route is having an RF or beeping locator beacon in the drone (could be combined with GPS)
