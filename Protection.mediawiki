@@ -50,15 +50,15 @@ One important thing when selecting device is to make sure it is compatible with 
 Some alternatives (not a complete list):
 * [https://store.trackimo.com/collections/accessories/products/3g-trackimo-guardian Trackimo Guardian] (2G+3G) costs $200 for the device and $5/month after the first year.
 * [https://minifinder.com/pico-gps-tracker/ Minifinder Pico] (2G) costs €140 for the device and €9-€16/month.
-* [https://www.tailit.com/mini/ Tailit] (2G) costs $80 for the device and $7-$10/month.
+* [https://www.tailit.com/mini/ Tailit Mini] (2G) costs $80 for the device and $7-$10/month.
 
 ====Without monthly fee====
 Note that you need a separate SIM card for these to be able to report their position back to you. Most people use a prepaid SIM.
 
 * [https://www.my-gps.org/205-recognize-tk102-clone Xexun TK102] (2G) was the first small GPS tracker on the market. It is widely cloned and can be found for as little as $15.
-* [http://x.flytrex.com/shop/live-3g/ Flytrex Live 3G] (3G) costs $189
-* [https://www.aliexpress.com/item/32759825239.html Vjoycar T630] Is a 2G tracker for $23 designed to look like a bicycle light. [https://www.youtube.com/watch?v=eqfwMB77B8c Video review here]
-* [https://www.aliexpress.com/item/32818564544.html Vjoycar T633g] Is a 3G tracker for $80
+* [http://x.flytrex.com/shop/live-3g/ Flytrex Live 3G] (3G) costs $189.
+* [https://www.aliexpress.com/item/32759825239.html Vjoycar T630] Is a 2G tracker for $23 designed to look like a bicycle light. [https://www.youtube.com/watch?v=eqfwMB77B8c Video review here].
+* [https://www.aliexpress.com/item/32818564544.html Vjoycar T633g] Is a 3G tracker for $80.
 
 Note that some very cheap/small trackers have only location based positioning based on cell towers nearby, which is generally very coarse and not usable for finding a drone. They are not always marked as such upfront.
 
