@@ -5,11 +5,6 @@ Tape is good for protecting the most exposed areas, such as the leading edges of
 
 For that, you use laminate. It is a polyester covering film to laminate the drone.
 
-===Challenges===
-* weight (/thickness)
-* stiffness
-* keeping barometer, sensors, ailerons clear
-
 ===Instructions===
 * [https://www.flitetest.com/articles/quick-tip-laminating-a-foam-core-wing flitetest: quick tip laminating a foam core wing]/[https://www.flitetest.com/articles/How_to_apply_laminate_film flitetest: how to apply laminate film]
 
