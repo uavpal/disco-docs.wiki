@@ -1,5 +1,9 @@
 ==Hardening the EPP==
-Using polyester covering film to laminate the drone.
+There are two main ways of protecting the foam of the airplane: Tape and Laminate.
+
+Tape is good for protecting the most exposed areas, such as the leading edges of the wing and the landing zone on the belly. Use a bi-directional filament tape such as [https://www.3m.com/3M/en_US/company-us/all-3m-products/~/Scotch-Bi-Directional-Filament-Tape-8959/?N=5002385+3293242300&rt=rud 3M 8969], it is nearly impossible to rip. It is also a bit heavy though, so you probably do not want to cover the entire plane with it.
+
+For that, you use laminate. It is a polyester covering film to laminate the drone.
 
 ===Challenges===
 * weight (/thickness)
@@ -31,13 +35,34 @@ a 37mm filter can be fitted with a [https://www.banggood.com/37mm-UV-CPL-Filter-
 ==Waterproof electronics==
 CorrosionX can be used to protect electronics (servos, C.H.U.C.K. except the barometer) from water/corrosion<ref>https://www.youtube.com/watch?v=imjY_w3zJMo</ref><ref>https://diydrones.com/profiles/blogs/parrot-disco-for-whale-and-dolphin-survey-and-a-teardown</ref>
 
-==Retrieving a crashed and lost drone==
-Three routes:
-# disco4g can track your drone with 4g and built-in gps, even when you're flying over wifi. Downside: if the drone crashes so hard the system shuts down, the locationing will also shut down.
-# Stand-alone trackers can be the solution, showing the GPS location over cellular network: 
-#* note that many cheaper trackers have only LBS (location based positioning based on cell towers nearby, which is generally very coarse and not usable for finding a drone)
-#* make sure the tracker works on your cell phone network (most people buy a prepaid SIM)
-#* https://uavcoach.com/find-lost-drone-3-awesome-gps-drone-trackers/
-# another route is having an RF or beeping locator beacon in the drone (could be combined with GPS)
-#* https://www.rcgroups.com/forums/showthread.php?993165-Low-cost-DIY-XBee-GPS-plane-locator
-#* https://www.cnx-software.com/2018/07/06/esp32-lora-gps-tracker-ttgo-t-beam-board/
+==GPS tracking==
+With any long-range flying aircraft, it is a good insurance to have some way of tracking its' position if and when you crash it. There are three main technologies to use:
+
+===Glympse (built-in to 4gmod) ===
+Disco4g can track your drone with 4g and built-in gps, even when you're flying over wifi. Downside: If the drone crashes so hard the system shuts down (for example if the battery is ejected), the locationing will also shut down.
+
+===Stand-alone GPS tracker===
+Stand-alone trackers contain a separate GPS and send their position over the cellular network. There are alternatives with and without monthly fees.
+
+One important thing when selecting device is to make sure it is compatible with the cellular network where you plan to use it. Some GPS trackers only support the 2G GSM network, which is being shut down in parts of the world.
+
+====With monthly fee====
+Some alternatives (not a complete list):
+* [https://store.trackimo.com/collections/accessories/products/3g-trackimo-guardian Trackimo Guardian] (2G+3G) costs $200 for the device and $5/month after the first year.
+* [https://minifinder.com/pico-gps-tracker/ Minifinder Pico] (2G) costs €140 for the device and €9-€16/month.
+* [https://www.tailit.com/mini/ Tailit] (2G) costs $80 for the device and $7-$10/month.
+
+====Without monthly fee====
+Note that you need a separate SIM card for these to be able to report their position back to you. Most people use a prepaid SIM.
+
+* [https://www.my-gps.org/205-recognize-tk102-clone Xexun TK102] (2G) was the first small GPS tracker on the market. It is widely cloned and can be found for as little as $15.
+* [http://x.flytrex.com/shop/live-3g/ Flytrex Live 3G] (3G) costs $189
+* [https://www.aliexpress.com/item/32759825239.html Vjoycar T630] Is a 2G tracker for $23 designed to look like a bicycle light. [https://www.youtube.com/watch?v=eqfwMB77B8c Video review here]
+* [https://www.aliexpress.com/item/32818564544.html Vjoycar T633g] Is a 3G tracker for $80
+
+Note that some very cheap/small trackers have only location based positioning based on cell towers nearby, which is generally very coarse and not usable for finding a drone. They are not always marked as such upfront.
+
+===RF tracker===
+Another route is having an RF or beeping locator beacon in the drone (could be combined with GPS)
+* https://www.rcgroups.com/forums/showthread.php?993165-Low-cost-DIY-XBee-GPS-plane-locator
+* https://www.cnx-software.com/2018/07/06/esp32-lora-gps-tracker-ttgo-t-beam-board/
