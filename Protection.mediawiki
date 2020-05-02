@@ -64,5 +64,6 @@ If you search for GPS trackers online, keep in mind that some very cheap/small t
 
 ===RF tracker===
 Another route is having an RF or beeping locator beacon in the drone (could be combined with GPS)
-* https://www.rcgroups.com/forums/showthread.php?993165-Low-cost-DIY-XBee-GPS-plane-locator
-* https://www.cnx-software.com/2018/07/06/esp32-lora-gps-tracker-ttgo-t-beam-board/
+* [https://www.rcgroups.com/forums/showthread.php?993165-Low-cost-DIY-XBee-GPS-plane-locator DIY XBee/GPS plane locator]
+* [https://www.cnx-software.com/2018/07/06/esp32-lora-gps-tracker-ttgo-t-beam-board/ ESP32 LoRa GPS Tracker with TTGO T-Beam Board]
+* [https://www.team-blacksheep.com/products/prod:xf_nano_div_rx TBS Nano RX with beacon mode]
