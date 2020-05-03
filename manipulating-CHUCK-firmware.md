@@ -72,3 +72,4 @@ If you've peeked into `/sys/class/pwm`, you've no doubt seen device 10, 11 and 1
 | pwm_10     | IMU heating control |
 | pwm_11     | Gyro clock control  |
 | pwm_12     | Camera MCLK control |
+| pwm_13     | Camera MCLK control |
