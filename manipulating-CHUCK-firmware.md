@@ -43,7 +43,7 @@ The servo outputs are exposed to userspace as PWM class sysfs directories:
 | 5          | /sys/class/pwm/pwm_2 |
 | 6          | /sys/class/pwm/pwm_3 |
 
-After boot only pwm_3 and pwm_4 of these are visible in the sysfs tree, since they have been created by dragon-prog. To create the another entry, you need to send its' pwm number to `/sys/class/pwm/export`. To create an entry for servo port two (pwm number 5), run this command:
+After boot only pwm_3 and pwm_4 of these are visible in the sysfs tree, since they have been created by dragon-prog. To create the another entry, you need to send its' pwm number to `/sys/class/pwm/export`. For example, to create an entry for servo port two (pwm number 5), run this command:
 <pre>echo 5 > /sys/class/pwm/export</pre>
 
 The pwm directories contain three interesting files:
