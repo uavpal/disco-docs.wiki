@@ -58,16 +58,16 @@ If you for example climb very high at the beginning of a flight, your battery le
 
 This "battery level stuck" effect can also be seen with cold batteries. Cold batteries drop their voltage under load more than warm batteries, due to increased internal resistance. But batteries under load warm up, causing the battery voltage to in some cases actually ''rise'' with increased use! This too will result in the Disco user interface showing the battery level being stuck on the same value for longer than expected.
 
-==Available LiPo battery upgrades==
-LiPo doesn't require reconfiguring your Disco, but you should cut out a bit of space for a new battery and buy a hobby charger. Note that you need an XT60 connector.
+==LiPo battery upgrades==
+Adding a bigger LiPo doesn't require changing your Disco settings, but you need to cut out a bit of foam for your new battery and buy a [[batteries#Battery_chargers|balancing charger]].
 * [https://hobbyking.com/en_us/turnigy-graphene-4000mah-3s-15c-w-xt60.html Turnigy Graphene 4000 mAh] and [https://hobbyking.com/en_us/turnigy-graphene-5200mah-3s-15c-w-xt60.html 5200 mAh] is Hobbyking's own brand; a bit larger than the stock battery, so *carefully* cut out a bit of space in the width of the Disco.
 * Be careful with battery packs sold on eBay and AliExpress, they often have poor quality
 
 ==Li-Ion battery packs==
-* Some fly 3S2P cells made of 18650 Li-Ion cells. These cells are cheap and relatively light.
-* Modern 18650 cells exist that supply 30A. With such cells 3S1P will suffice. You do not gain much capacity compared to the stock battery though.
-* A 18650 cell is shorter (65mm) than the battery compartment (87mm) and two are thinner (2*18=36mm) than the 43mm space, but three cells (3*18mm) are too high.
-* Li-Ion cells have a sharper voltage drop, so configuring the CHUCK (battery table) is paramount. See below. Also note the 9.0V requirement for the motor.
+* Many people fly battery packs made of 18650 Li-Ion cells. These cells provide higher energy per weight ratio than li-po batteries.
+* Li-Ion cells can not supply as high currents as Li-Po cells. Therefore you often use two or more cells in parallel (such as 3S2P).
+* 18650 cells exist that supply 30A. With such cells 3S1P will suffice. You do not gain much capacity compared to the stock li-po battery though.
+* A 18650 cell is shorter (65mm) than the battery compartment (87mm) and two are thinner (2*18=36mm) than the 43mm space, but three cells high (3*18mm) interferes with the xt60 connector to the chuck. This can be worked around.
 
 ==Pre-built Li-Ion packs==
 * [https://www.gettitanpower.com/products/3-5ah-11-1v-60w-endurance Titan 3S is a 3S1P NCR18650GA pack]. A single pack can not provide enough current to drive the motor at lower battery percentages. Two is recommended. Two packs fit the Disco when you cut out a part behind the original battery compartment. The shift in centre of gravity is reported to not be an issue.
