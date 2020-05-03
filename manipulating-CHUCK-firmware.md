@@ -17,15 +17,48 @@ As the Disco doesn't have the Brushless Direct Current (BLDC) motors, many optio
 `BLDC_Test_bench -M -1` or `-2` plays sound #1 respectively #2 in a loop.
 
 ## dragon-prog
-can only have one instance, because /tmp/.dragon-prog.lock is used as lock file. 
+Command-line parameters: https://github.com/uavpal/disco-docs/blob/master/dragon-prog%20-h.txt
 
-When you `killall dragon-prog`, the cooling stops.
-https://github.com/uavpal/disco-docs/blob/master/dragon-prog%20-h.txt
+dragon-prog can only have one instance, because /tmp/.dragon-prog.lock is used as lock file. 
 
-The fan can be turned on again with the command:
+When you kill dragon-prog, the cooling fan stops. The fan can be turned on again with the command:
 <pre>echo 1 > /sys/devices/platform/user_gpio/FAN/value</pre>
 
 ## Setting bitrate/reducing the data usage for video
 "I did experiment a bit with limiting disco video streaming bandwidth to FFPro. For persistancy I modded /usr/bin/DragonStarter.sh script and applied -q option to dragon-prog execution line. Normally I would get 2.4Mbit streaming while disco is recording in 1080p. You can go down with 0.8 Mbit steps - ie limiting streaming bandwidth either to 1.6Mbit or 0.8Mbit. One thing to note with dragon-prog -q option - you have to set bandwidth limit a bit ABOVE desired result - otherwise streaming bandwidth starts flipping between lower values. Ie for achieving 0.8Mbit limit you should set dragon-prog -q 1000 - and for 1.6Mbit it should be 1800 (and not 1600). It needs a bit headroom - otherwise bandwidth flipping occurs."
 at -q 500, the lag is really noticeable
 
+## Using the extra servo ports
+
+The CHUCK has six servo connectors numbered 1-6. Number 1 and 6 are used to control the left and right elevons and number 2-5 are protected by red rubber covers. These servo ports can be [controlled by software](https://www.youtube.com/watch?v=yVPkTM6Ipew).
+
+The servo outputs are exposed to userspace as PWM class sysfs directories:
+
+| Servo port | Sysfs directory      |
+| ---------- | -------------------- |
+| 1          | /sys/class/pwm/pwm_4 |
+| 2          | /sys/class/pwm/pwm_5 |
+| 3          | /sys/class/pwm/pwm_6 |
+| 4          | /sys/class/pwm/pwm_1 |
+| 5          | /sys/class/pwm/pwm_2 |
+| 6          | /sys/class/pwm/pwm_3 |
+
+After boot only pwm_3 and pwm_4 of these are visible in the sysfs tree, since they have been created by dragon-prog. To create the another entry, you need to send its' pwm number to `/sys/class/pwm/export`. To create an entry for servo port two (pwm number 5), run this command:
+<pre>echo 5 > /sys/class/pwm/export</pre>
+
+The pwm directories contain three interesting files:
+
+| File | Description      |
+| ---------- | -------------------- |
+| period_ns  | The PWM period, in nanoseconds |
+| duty_ns    | The PWM duty cycle, in nanoseconds |
+| run        | 0 to disable pwm output, 1 to enable |
+
+Servos turn based on the length of the pulse you send. A 1.5ms pulse means "go to center", a shorter pulse means "go somewhere to the left" and a longer means "go somewhere to the right". 
+
+To send a 1.5ms (1500000ns) pulse every 10ms (10000000ns), write these these values to the pwm files:
+<pre>
+echo 10000000 > /sys/class/pwm/pwm_5/period_ns
+echo 1500000 > /sys/class/pwm/pwm_5/duty_ns
+echo 1 > /sys/class/pwm/pwm_5/run
+</pre>
