@@ -17,8 +17,13 @@ As the Disco doesn't have the Brushless Direct Current (BLDC) motors, many optio
 `BLDC_Test_bench -M -1` or `-2` plays sound #1 respectively #2 in a loop.
 
 ## dragon-prog
-can only have one instance, because /tmp/.dragon-prog.lock is used as lock file. **When you `killall dragon-prog`, the cooling stops!**
+can only have one instance, because /tmp/.dragon-prog.lock is used as lock file. 
+
+When you `killall dragon-prog`, the cooling stops.
 https://github.com/uavpal/disco-docs/blob/master/dragon-prog%20-h.txt
+
+The fan can be turned on again with the command:
+<pre>echo 1 > /sys/devices/platform/user_gpio/FAN/value</pre>
 
 ## Setting bitrate/reducing the data usage for video
 "I did experiment a bit with limiting disco video streaming bandwidth to FFPro. For persistancy I modded /usr/bin/DragonStarter.sh script and applied -q option to dragon-prog execution line. Normally I would get 2.4Mbit streaming while disco is recording in 1080p. You can go down with 0.8 Mbit steps - ie limiting streaming bandwidth either to 1.6Mbit or 0.8Mbit. One thing to note with dragon-prog -q option - you have to set bandwidth limit a bit ABOVE desired result - otherwise streaming bandwidth starts flipping between lower values. Ie for achieving 0.8Mbit limit you should set dragon-prog -q 1000 - and for 1.6Mbit it should be 1800 (and not 1600). It needs a bit headroom - otherwise bandwidth flipping occurs."
