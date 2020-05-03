@@ -30,20 +30,33 @@ Replacing (or supplementing) your stock battery with a larger capacity battery c
 ==Battery basics==
 * 3000mAh is 3Ah, meaning the '[https://en.wikipedia.org/wiki/Ampere_hour Amp hour]' capacity: a 3Ah battery can provide a stream of 3 Ampere for 1 hour or 1 Ampere for 3 hours.
 * 1 C means "can discharge (supply it's full capacity to the drone) in one hour". So a 3Ah battery that is 10C, can give 3*10=30A of continuous power. A 2.5Ah battery that is 20C, could give 2.5*20=50A.
-** there is a difference in continuous C, peak C, and charging C.
+** here is a difference in continuous C, peak C, and charging C.
 
-* the term 'LiPo pack' is commonly used for flat battery packs common in RC and thin laptops
-** the term 'LiIon" or "Li-Ion" is commonly used for round cells, like the ubiquitous '18650' that looks like a fat penlite - found in Tesla's, vapers, older laptops.
-* normal cells deliver 3.7V and are charged at 4.2V.
+* The term 'LiPo pack' is commonly used for flat battery packs common in RC and thin laptops
+** The term 'LiIon" or "Li-Ion" is commonly used for round cells, like the ubiquitous '18650' that looks like a fat penlite - found in Tesla's, vapers, older laptops.
+* Normal cells deliver 3.7V and are charged at 4.2V.
 ** "LiHV" cells run at 3.8V; some Multistar batteries are LiHV
 ** some cells still deliver 3.6V, but are rare
 * 3S means three in series, so 3.7V*3=11.1V, or 3.8V*3=11.4V
 * 3S2P means three in series, but two parallel, to double the power
 * (LiFePo4 can safely be ignored)
 
-* because the battery pack consists of three cells, each cell has to be balanced while charging: hence, you need a balance charger.
+* Because the battery pack consists of three cells, each cell has to be balanced while charging: hence, you need a [[batteries#Battery_chargers|balance charger]].
 
 * "RC Airplane (How to...) - LiPo (Li-Po) Batteries Basics and Tips" https://www.youtube.com/watch?v=nRMwOMlA2M4&feature=youtu.be
+
+==How the Disco measures battery level==
+Many RC flight controllers with battery monitoring use a current sensor to measure how much energy is removed from the battery.
+
+The Disco has no current sensor. Instead it monitors the battery voltage under load to figure out how much is left. This method has the advantage of the Disco not needing to know how large the battery is or how fully charged it was, to figure out how many percent capacity is left. The method has the disadvantage that it cannot know how much ''actual'' capacity is left, only how many percent.
+
+When the motor runs on full power, the battery voltage temporarily drops. When the motor power is reduced, the battery voltage recovers. This is normal, and more pronounced in li-ion batteries than li-po. It means the battery voltage goes up and down all the time, depending on how much power you use.
+
+To prevent the battery percentage display going up and down all the time, The Disco firmware only shows the lowest value it has measured. Any subsequent voltage recovery will not be shown. This can have unintuitive effects. 
+
+If you for example climb very high at the beginning of a flight, your battery level may drop rather quickly. Once you reach your altitude and start cruising, the battery level shown will stop falling and will remain on the lowest level you reached. It can be "stuck" there for quite some time.
+
+This "battery level stuck" effect can also be seen with cold batteries. Cold batteries drop their voltage under load more than warm batteries, due to increased internal resistance. But batteries under load warm up, causing the battery voltage to in some cases actually ''rise'' with increased use! This too will result in the Disco user interface showing the battery level being stuck on the same value for longer than expected.
 
 ==Available LiPo battery upgrades==
 LiPo doesn't require reconfiguring your Disco, but you should cut out a bit of space for a new battery and buy a hobby charger. Note that you need an XT60 connector.
