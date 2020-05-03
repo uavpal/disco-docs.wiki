@@ -62,3 +62,13 @@ echo 10000000 > /sys/class/pwm/pwm_5/period_ns
 echo 1500000 > /sys/class/pwm/pwm_5/duty_ns
 echo 1 > /sys/class/pwm/pwm_5/run
 </pre>
+
+### So what are those other PWM devices?
+
+If you've peeked into `/sys/class/pwm`, you've no doubt seen device 10, 11 and 12 there and asked yourself what they are and if they are anything fun to play with? Well, they're not so fun I'm afraid:
+
+| PWM device | Description         |
+| ---------- | ------------------- |
+| pwm_10     | IMU heating control |
+| pwm_11     | Gyro clock control  |
+| pwm_12     | Camera MCLK control |
