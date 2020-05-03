@@ -54,7 +54,7 @@ The pwm directories contain three interesting files:
 | duty_ns    | The PWM duty cycle, in nanoseconds |
 | run        | 0 to disable pwm output, 1 to enable |
 
-Servos turn based on the length of the pulse you send. A 1.5ms pulse means "go to center", a shorter pulse means "go somewhere to the left" and a longer means "go somewhere to the right". 
+Servos turn to a position defined by the length of the pulse you send it. A 1.5ms pulse means "go to center", a 1.0ms pulse means "rotate to 45 degrees left" and a 2.0ms pulse means "rotate to 45 degrees right". Although exactly how much they rotate are device specific. Servos vary, and there is no standardization.
 
 To send a 1.5ms (1500000ns) pulse every 10ms (10000000ns), write these these values to the pwm files:
 <pre>
