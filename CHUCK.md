@@ -1,4 +1,7 @@
 The CHUCK is basically a Un*x computer with an ARM core. The OS is very similar to Android, but you can only access it through a shell.
+
+It is also used on the Bebop drones. Recommended reading: [Bebop Hacking guide (PDF)](https://github.com/uavpal/disco-docs/raw/master/Bebop_Hacking_guide_1.6.pdf).
+
 ## Getting into the shell prompt
 * turn Disco on
 On firmware > 1.7.0:
