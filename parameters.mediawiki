@@ -1486,6 +1486,10 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | EASY_THROTTLE_CMD_THRESHOLD
 | 0.1
 |
+|-
+| EASY_MAX_DELTA_AIRSPEED 
+| 12.5 
+|
 |}
 
 == Fly-by-wire mode ==
@@ -1537,6 +1541,10 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 15.0 
 |
 |-
+| EASY_FULL_MAX_PITCH 
+| 50.0 
+|
+|-
 | EASY_FULL_MAX_ROLL 
 | 45.0 
 |
@@ -1550,14 +1558,6 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 |-
 | EASY_SEMI_MAX_DELTA_HEIGHT 
 | 10.0 
-|
-|-
-| EASY_MAX_DELTA_AIRSPEED 
-| 12.5 
-|
-|-
-| EASY_FULL_MAX_PITCH 
-| 50.0 
 |
 
 = Immelmann =
