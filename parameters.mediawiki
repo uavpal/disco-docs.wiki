@@ -1,3 +1,9 @@
+This is a list of all parameters in /etc/parameters.conf and what we know about them.
+If you see an undescribed parameter that you '''know''' what it does (no guessing please), add a description for it.
+Descriptions ''written in italics'' are original comments from the conf file.
+
+Unless otherwise specified, all parameters use metric units. That means meters for distance, m/s for speed etc.
+
 = Global =
 {|
 !Parameter name
@@ -8,57 +14,57 @@
 | 0.7853981633974483
 | π/4, used in NAV_WPT_LINE_ENTRY_ANGLE
 |-
-| GLOBAL_FMS_FREQ 
-| 200.0 
+| GLOBAL_FMS_FREQ
+| 200.0
 |
 |-
-| GLOBAL_LED_SLOW_BLINKING_PERIOD 
-| 0.5 
+| GLOBAL_LED_SLOW_BLINKING_PERIOD
+| 0.5
+| LED blink time for slow blink
+|-
+| GLOBAL_LED_FAST_BLINKING_PERIOD
+| 0.2
+| LED blink time for fast blink
+|-
+| GLOBAL_LED_FAST_BLINKING_TIME
+| 3.0
 |
 |-
-| GLOBAL_LED_FAST_BLINKING_PERIOD 
-| 0.2 
+| GLOBAL_FIFO_SIZE
+| 5
 |
 |-
-| GLOBAL_LED_FAST_BLINKING_TIME 
-| 3.0 
+| GLOBAL_MIN_GROUNDSPEED
+| 5.0
 |
 |-
-| GLOBAL_FIFO_SIZE 
-| 5 
-|
-|-
-| GLOBAL_MIN_GROUNDSPEED 
-| 5.0 
-|
-|-
-| GLOBAL_MIN_INFLIGHT_AIRSPEED 
-| 2.0 
+| GLOBAL_MIN_INFLIGHT_AIRSPEED
+| 2.0
 |''"Airspeed under which the aircraft is not considered in flight"''
 |-
-| GLOBAL_MAX_INFLIGHT_AIRSPEED 
-| 20.0 
+| GLOBAL_MAX_INFLIGHT_AIRSPEED
+| 20.0
 |
 |-
-| GLOBAL_CPU_LOAD_UPDATE_PERIOD_USEC 
-| 2000000 
+| GLOBAL_CPU_LOAD_UPDATE_PERIOD_USEC
+| 2000000
 |
 |-
-| RADIO_MODE_AUTO 
-| 0 
+| RADIO_MODE_AUTO
+| 0
 | Fly in automatic mode
 |-
-| RADIO_MODE_EASY_MANUAL 
-| 1 
+| RADIO_MODE_EASY_MANUAL
+| 1
 | Fly in easy manual mode
 |-
-| RADIO_MODE_MANUAL 
-| 2 
+| RADIO_MODE_MANUAL
+| 2
 | Fly in full manual mode
 |-
-| RC_MODE 
-| RADIO_MODE_AUTO 
-| Select control mode
+| RC_MODE
+| RADIO_MODE_AUTO
+| Select control mode from RADIO_MODE_*
 |}
 
 = Battery =
@@ -67,32 +73,32 @@
 !Default value
 !Description
 |-
-| BATTERY_FILTER_CO_HZ 
-| 1.0 
+| BATTERY_FILTER_CO_HZ
+| 1.0
 |
 |-
-| VBAT_MIN 
-| 9.7 
+| VBAT_MIN
+| 9.7
 |
 |-
-| VBAT_LOW 
-| 9.8 
+| VBAT_LOW
+| 9.8
 |
 |-
-| VBAT_SHUTDOWN 
-| 9.0 
-|
+| VBAT_SHUTDOWN
+| 9.0
+| At this voltage, the Disco shuts down the motor to protect the battery
 |-
-| BATTERY_PERCENTAGE_TABLE_LENGTH 
-| 15 
-|
+| BATTERY_PERCENTAGE_TABLE_LENGTH
+| 15
+| Number of entries in the below two parameters
 |-
-| BATTERY_PERCENTAGE_TABLE_PERCENTAGE 
-| 0, 5, 10, 15, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100 
+| BATTERY_PERCENTAGE_TABLE_PERCENTAGE
+| 0, 5, 10, 15, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100
 | A list of percentages for which voltages are provided below.
 |-
-| BATTERY_PERCENTAGE_TABLE_VOLTAGE 
-| 9.5, 11.04, 11.11, 11.21, 11.3, 11.4, 11.6, 11.9, 12.02, 12.11, 12.19, 12.26, 12.35, 12.45, 12.5 
+| BATTERY_PERCENTAGE_TABLE_VOLTAGE
+| 9.5, 11.04, 11.11, 11.21, 11.3, 11.4, 11.6, 11.9, 12.02, 12.11, 12.19, 12.26, 12.35, 12.45, 12.5
 | A voltage for each percentage listed above.
 |}
 
@@ -103,20 +109,20 @@
 !Default value
 !Description
 |-
-| IMU_FILTER_ACC_CO_HZ 
-| 30.0 
+| IMU_FILTER_ACC_CO_HZ
+| 30.0
 |
 |-
-| IMU_LOW_ACC_THRESHOLD_MIN 
-| 9.5 
+| IMU_LOW_ACC_THRESHOLD_MIN
+| 9.5
 |
 |-
-| IMU_LOW_ACC_THRESHOLD_MAX 
-| 10.1 
+| IMU_LOW_ACC_THRESHOLD_MAX
+| 10.1
 |
 |-
-| ACC_HORIZONTALITY_TEST 
-| 30.0 
+| ACC_HORIZONTALITY_TEST
+| 30.0
 |''"The actual value of accHorizontalityTest will be ACC_HORIZONTALITY_TEST * DEG_TO_RAD * GRAVITY"''
 |}
 
@@ -126,32 +132,32 @@
 !Default value
 !Description
 |-
-| IMU_FILTER_GYRO_CO_HZ 
-| 30.0 
+| IMU_FILTER_GYRO_CO_HZ
+| 30.0
 |
 |-
-| IMU_FILTER_VAR_ERROR_CO_HZ 
-| 1.6 
+| IMU_FILTER_VAR_ERROR_CO_HZ
+| 1.6
 |
 |-
-| IMU_ENABLE_BIAIS_FOR_GYRO 
-| true 
+| IMU_ENABLE_BIAIS_FOR_GYRO
+| true
 |
 |-
-| IMU_ENABLE_AIRSPEED_CENT_FORCE_COMP 
-| true 
+| IMU_ENABLE_AIRSPEED_CENT_FORCE_COMP
+| true
 |
 |-
-| IMU_ENABLE_COMPUTED_MEASUREMENT_ERROR 
-| true 
+| IMU_ENABLE_COMPUTED_MEASUREMENT_ERROR
+| true
 |
 |-
-| IMU_CONSECUTIVE_STABLE_DETECTION_THRESHOLD 
-| 100 
+| IMU_CONSECUTIVE_STABLE_DETECTION_THRESHOLD
+| 100
 |''"0.5 * GLOBAL_FMS_FREQ"''
 |-
-| IMU_GYRO_STABLE_THRESHOLD 
-| 0.03 
+| IMU_GYRO_STABLE_THRESHOLD
+| 0.03
 |
 |}
 
@@ -161,24 +167,24 @@
 !Default value
 !Description
 |-
-| PITOT_FILTER_AIR_ACCELERATION_CO_HZ 
-| 0.8 
+| PITOT_FILTER_AIR_ACCELERATION_CO_HZ
+| 0.8
 |
 |-
-| PITOT_FILTER_OFFSET_CO_HZ 
-| 0.3165 
+| PITOT_FILTER_OFFSET_CO_HZ
+| 0.3165
 |
 |-
-| PITOT_CALIBRATION_GAIN 
-| 0.9306 
+| PITOT_CALIBRATION_GAIN
+| 0.9306
 |
 |-
-| PITOT_CALIBRATION_OFFSET 
-| 22.9274 
+| PITOT_CALIBRATION_OFFSET
+| 22.9274
 |
 |-
-| PITOT_FILTER_DYN_PRESSURE_CO_HZ 
-| 10.0 
+| PITOT_FILTER_DYN_PRESSURE_CO_HZ
+| 10.0
 |
 |}
 
@@ -188,12 +194,12 @@
 !Default value
 !Description
 |-
-| BARO_FILTER_CO_HZ 
-| 0.6 
+| BARO_FILTER_CO_HZ
+| 0.6
 |
 |-
-| BARO_GLITCH_LIMITER 
-| 100.0 
+| BARO_GLITCH_LIMITER
+| 100.0
 |
 |}
 
@@ -203,49 +209,49 @@
 !Default value
 !Description
 |-
-| US_TRANSIT_LOW_TO_HIGH 
-| 1.5 
+| US_TRANSIT_LOW_TO_HIGH
+| 1.5
 |
 |-
-| US_TRANSIT_HIGH_TO_LOW 
-| 0.75 
+| US_TRANSIT_HIGH_TO_LOW
+| 0.75
 |
 |-
-| US_TRANSIT_COUNT 
-| 50 
+| US_TRANSIT_COUNT
+| 50
 |
 |-
-| ULTRASOUND_CMD_NO_CMD 
-| 0 
-|
+| ULTRASOUND_CMD_NO_CMD
+| 0
+| Constant used in US_CMD
 |-
-| ULTRASOUND_CMD_SET_MODE 
-| 1 
-|
+| ULTRASOUND_CMD_SET_MODE
+| 1
+| Constant used in US_CMD
 |-
-| ULTRASOUND_CMD_SET_NB_PULSES 
-| 2 
-|
+| ULTRASOUND_CMD_SET_NB_PULSES
+| 2
+| Constant used in US_CMD
 |-
-| ULTRASOUND_CMD_SET_VOLTAGE_MODE 
-| 4 
-|
+| ULTRASOUND_CMD_SET_VOLTAGE_MODE
+| 4
+| Constant used in US_CMD
 |-
-| ULTRASOUND_CMD_SET_NB_PULSES_AND_TENSION_MODE 
-| 6 
-|
+| ULTRASOUND_CMD_SET_NB_PULSES_AND_TENSION_MODE
+| 6
+| Constant used in US_CMD
 |-
-| ULTRASOUND_CMD_SET_FREQUENCY 
-| 8 
-|
+| ULTRASOUND_CMD_SET_FREQUENCY
+| 8
+| Constant used in US_CMD
 |-
-| ULTRASOUND_CMD_START 
-| 16 
-|
+| ULTRASOUND_CMD_START
+| 16
+| Constant used in US_CMD
 |-
-| ULTRASOUND_CMD_STOP 
-| 32 
-|
+| ULTRASOUND_CMD_STOP
+| 32
+| Constant used in US_CMD
 |-
 | US_CMD 
 | ULTRASOUND_CMD_SET_MODE 
@@ -716,23 +722,23 @@
 |-
 | MISSION_END_BEHAVIOR_GO_HOME 
 | 0 
-|
+| Go home after mission ends
 |-
 | MISSION_END_BEHAVIOR_LOOP 
 | 1 
-|
+| Restart mission after it ends
 |-
 | MISSION_END_BEHAVIOR_GO_START 
 | 2 
-|
+| Go to start after mission ends
 |-
 | MISSION_END_BEHAVIOR_GO_LANDING 
 | 3 
-|
+| To to landing after mission ends
 |-
 | MISSION_END_BEHAVIOR 
 | MISSION_END_BEHAVIOR_GO_LANDING
-|
+| What to do after mission ends.
 |}
 
 = Home =
@@ -1442,7 +1448,7 @@
 |
 |}
 
-=Manual flying=
+=Manual flying modes=
 == Easy manual mode ==
 {|
 !Parameter name
