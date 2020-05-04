@@ -6,7 +6,7 @@
 |-
 | M_PI_4
 | 0.7853981633974483
-| π/4
+| π/4, used in NAV_WPT_LINE_ENTRY_ANGLE
 |-
 | GLOBAL_FMS_FREQ 
 | 200.0 
@@ -46,19 +46,19 @@
 |-
 | RADIO_MODE_AUTO 
 | 0 
-|
+| Fly in automatic mode
 |-
 | RADIO_MODE_EASY_MANUAL 
 | 1 
-|
+| Fly in easy manual mode
 |-
 | RADIO_MODE_MANUAL 
 | 2 
-|
+| Fly in full manual mode
 |-
 | RC_MODE 
 | RADIO_MODE_AUTO 
-|
+| Select control mode
 |}
 
 = Battery =
@@ -87,13 +87,13 @@
 | 15 
 |
 |-
-| BATTERY_PERCENTAGE_TABLE_VOLTAGE 
-| 9.5, 11.04, 11.11, 11.21, 11.3, 11.4, 11.6, 11.9, 12.02, 12.11, 12.19, 12.26, 12.35, 12.45, 12.5 
-|
-|-
 | BATTERY_PERCENTAGE_TABLE_PERCENTAGE 
 | 0, 5, 10, 15, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100 
-|
+| A list of percentages for which voltages are provided below.
+|-
+| BATTERY_PERCENTAGE_TABLE_VOLTAGE 
+| 9.5, 11.04, 11.11, 11.21, 11.3, 11.4, 11.6, 11.9, 12.02, 12.11, 12.19, 12.26, 12.35, 12.45, 12.5 
+| A voltage for each percentage listed above.
 |}
 
 = Sensors =
