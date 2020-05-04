@@ -1,4 +1,6 @@
-All parameters of /etc/parameters.conf
+All parameters of /etc/parameters.conf.
+
+Since github limits the visible width of all pages, it is recommended to install the [Wide Github chrome extension](https://chrome.google.com/webstore/detail/wide-github/kaalofacklcidaampbokdplbklpeldpj?hl=en) to view this page.
 
 | Parameter | Default value | Parrot comment | Community comment |
 | :-- | :-- | :-- | :-- |
@@ -76,7 +78,7 @@ All parameters of /etc/parameters.conf
 | THRESHOLD_POSITION_DEVIATION_ERROR_TO_FIX_GPS	| 10 |||
 | THRESHOLD_SPEED_DEVIATION_ERROR_TO_FIX_GPS | 10 |||
 | COURSE_GPS_FILTER_CO_HZ | 5.0 |||
-| # WORKING-AREA | | | # The distance beyond the security distance at which the plane starts to land. ||
+| # WORKING-AREA | | The distance beyond the security distance at which the plane starts to land. |
 | WORKING_AREA_RADIUS_MARGIN | 100.0 |||
 | WORKING_AREA_CEILING | 150.0 |||
 | WORKING_AREA_CEILING_MARGIN | 10.0 |||
