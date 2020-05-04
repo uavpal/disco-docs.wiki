@@ -1,8 +1,8 @@
-This is a list of all parameters in /etc/parameters.conf and what we know about them.
+This is a list of all parameters in <code>/etc/parameters.conf</code> and what we know about them.
 If you see an undescribed parameter that you '''know''' what it does (no guessing please), add a description for it.
 Descriptions ''written in italics'' are original comments from the conf file.
 
-Unless otherwise specified, all parameters use metric units. That means meters for distance, m/s for speed etc.
+Unless otherwise specified, all parameters use metric units. That means meter for distance, m/s for speed etc.
 
 = Global =
 {|
