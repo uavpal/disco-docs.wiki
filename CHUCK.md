@@ -7,7 +7,7 @@ On firmware > 1.7.0:
 * telnet to 192.168.41.1
 
 Read on:
-[manipulating CHUCK firmware](manipulating-CHUCK-firmware)
+> [manipulating CHUCK firmware](manipulating-CHUCK-firmware)
 
 ## Network ports
 * 21
@@ -26,5 +26,5 @@ Kristian @ slack:
 >https://www.molex.com/pdm_docs/sd/475890001_sd.pdf
 >https://www.molex.com/pdm_docs/sd/475891001_sd.pdf
 
-==boards==
+## boards
 https://diydrones.com/profiles/blogs/parrot-disco-for-whale-and-dolphin-survey-and-a-teardown
