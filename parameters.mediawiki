@@ -87,7 +87,7 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 |-
 | VBAT_SHUTDOWN
 | 9.0
-| At this voltage, the Disco shuts down the motor to protect the battery
+| Voltage at which the Disco shuts down the motor to protect the battery
 |-
 | BATTERY_PERCENTAGE_TABLE_LENGTH
 | 15
