@@ -1,4 +1,4 @@
-==FPV camera==
+## FPV camera
 FPV cameras for DIY drones:
 * small and light
 * lower quality video
@@ -9,10 +9,10 @@ FPV cameras for DIY drones:
 
 Often, these cams are installed on the tail, on the wing tip or facing backwards so you can see the Disco while it's flying. Useful for getting a feel of what the drone is doing.
 
-===Cameras===
+### Cameras
 * Runcam Split 3
 
-=="GoPro"==
+## "GoPro"
 * Higher quality image (often higher than the Disco itself)
 * Relatively heavy and big
 ** Often have their own battery
@@ -21,18 +21,18 @@ Often, these cams are installed on the tail, on the wing tip or facing backwards
 
 Often mounted just facing forward, or on bottom (behind the battery) for aerial photography/mapping.
 
-===Cameras===
+### Cameras
 * GoPro Hero Session 3 & 4
 * Runcam 5, Runcam 5 orange
 
-==360==
+## 360
 * Camera able to shoot all around
 * Some are better at stabilising the panorama, some wobble with the Disco
 * 180 degrees camera's: unknown?
 
 Always installed on the canopy (and often also lost because too heavy!). Viewer can choose to look at the horizon, props or flapping wings.
 
-===Example flights===
+### Example flights
 * [Dustin Dunnill: Xiaomi Mijia Sphere](https://www.youtube.com/watch?v=ceB1EyjCbZI) ([in rain](https://www.youtube.com/watch?v=7mSPQTpaDVc))
 * [Dustin Dunnill: Insta 360 one X](https://www.youtube.com/watch?v=PvJ-faOzQUg)
 * Herve Pellarin: [lg360](https://www.youtube.com/watch?v=iOQd5dHF-0o) ([2](https://www.youtube.com/watch?v=iEpJtW8RAy0))
