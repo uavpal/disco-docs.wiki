@@ -1,3 +1,6 @@
+Your disco won't be able to fly if the [[CHUCK]] camera is broken.
+But, you can add a second camera, if you want a second perspective (see your UAV itself while it's flying) or for better quality video.
+
 ## FPV camera
 FPV cameras for DIY drones:
 * small and light
@@ -11,6 +14,9 @@ Often, these cams are installed on the tail, on the wing tip or facing backwards
 
 ### Cameras
 * Runcam Split 3
+
+### Examples
+* [raven attacking a Parrot Disco](https://www.youtube.com/watch?v=NUz9CXeWHr8)
 
 ## "GoPro"
 * Higher quality image (often higher than the Disco itself)
@@ -37,4 +43,5 @@ Always installed on the canopy (and often also lost because too heavy!). Viewer 
 * [Dustin Dunnill: Insta 360 one X](https://www.youtube.com/watch?v=PvJ-faOzQUg)
 * Herve Pellarin: [lg360](https://www.youtube.com/watch?v=iOQd5dHF-0o) ([2](https://www.youtube.com/watch?v=iEpJtW8RAy0))
 * Ro jo: [unknown camera](https://www.youtube.com/watch?v=5go4p3EEkEw)
+* [Gear360](https://www.youtube.com/watch?v=2FkvAWkOUk8)
 * [Wunder C1](https://www.youtube.com/watch?v=vnd3YBkd-zw)
