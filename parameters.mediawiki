@@ -1559,6 +1559,7 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | EASY_SEMI_MAX_DELTA_HEIGHT 
 | 10.0 
 |
+|}
 
 = Immelmann =
 {|
