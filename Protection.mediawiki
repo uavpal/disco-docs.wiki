@@ -46,6 +46,7 @@ Some alternatives (not a complete list):
 * [https://store.trackimo.com/collections/accessories/products/3g-trackimo-guardian Trackimo Guardian] (2G+3G) costs $200 for the device and $5/month after the first year.
 * [https://minifinder.com/pico-gps-tracker/ Minifinder Pico] (2G) costs €140 for the device and €9-€16/month.
 * [https://www.tailit.com/mini/ Tailit Mini] (2G) costs $80 for the device and $7-$10/month.
+* [https://tractive.com/en/ Tractive] (2G) costs $60 for the device and $4-$8/month. A nice detail is that you can buy the subscription only when you need it, i.e. when you've lost your plane!
 
 ====Without monthly fee====
 Note that you need a separate SIM card for these to be able to report their position back to you. Most people use a prepaid SIM.
