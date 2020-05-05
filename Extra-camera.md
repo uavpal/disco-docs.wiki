@@ -17,7 +17,7 @@ Often, these cams are installed on the tail, on the wing tip or facing backwards
 
 ### Examples
 * [raven attacking a Parrot Disco](https://www.youtube.com/watch?v=NUz9CXeWHr8)
-
+* [Dustin Dunnill comparison of Disco's cam to DJI FPV set](https://youtu.be/yktsNFZWHWM?t=1216)
 ## "GoPro"
 * Higher quality image (often higher than the Disco itself)
 * Relatively heavy and big
@@ -30,6 +30,15 @@ Often mounted just facing forward, or on bottom (behind the battery) for aerial 
 ### Cameras
 * GoPro Hero Session 3 & 4
 * Runcam 5, Runcam 5 orange
+
+## Gymbal cameras
+
+* Really smooth flight videos
+* relatively heigh in weight (but they're becomming smaller!
+
+### Examples
+* [DJI Osmo Pocket (bolt-on)](https://www.youtube.com/watch?v=fjGIbzmeqn4)
+
 
 ## 360
 * Camera able to shoot all around
