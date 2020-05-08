@@ -12,7 +12,7 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 |-
 | M_PI_4
 | 0.7853981633974483
-| π/4, used in NAV_WPT_LINE_ENTRY_ANGLE
+| π/4, used in NAV_WPT_LINE_&#8203;ENTRY_ANGLE
 |-
 | GLOBAL_FMS_FREQ
 | 200.0
@@ -46,8 +46,7 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 20.0
 |
 |-
-| GLOBAL_CPU_LOAD_UPDATE_
-PERIOD_USEC
+| GLOBAL_CPU_LOAD_UPDATE_&#8203;PERIOD_USEC
 | 2000000
 |
 |-
@@ -64,7 +63,7 @@ PERIOD_USEC
 | Fly in full manual mode
 |-
 | RC_MODE
-| RADIO_MODE_AUTO
+| RADIO_MODE_&#8203;AUTO
 | Select control mode from RADIO_MODE_*
 |}
 
@@ -90,18 +89,15 @@ PERIOD_USEC
 | 9.0
 | Voltage at which the Disco shuts down the motor to protect the battery
 |-
-| BATTERY_PERCENTAGE_TABLE_
-LENGTH
+| BATTERY_PERCENTAGE_TABLE_&#8203;LENGTH
 | 15
 | Number of entries in the below two parameters
 |-
-| BATTERY_PERCENTAGE_TABLE_
-PERCENTAGE
+| BATTERY_PERCENTAGE_TABLE_&#8203;PERCENTAGE
 | 0, 5, 10, 15, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100
 | A list of percentages for which voltages are provided below.
 |-
-| BATTERY_PERCENTAGE_TABLE_
-VOLTAGE
+| BATTERY_PERCENTAGE_TABLE_&#8203;VOLTAGE
 | 9.5, 11.04, 11.11, 11.21, 11.3, 11.4, 11.6, 11.9, 12.02, 12.11, 12.19, 12.26, 12.35, 12.45, 12.5
 | A voltage for each percentage listed above.
 |}
@@ -267,7 +263,7 @@ FREQUENCY
 | Constant used in US_CMD
 |-
 | US_CMD 
-| ULTRASOUND_CMD_SET_MODE 
+| ULTRASOUND_CMD_&#8203;SET_MODE 
 |
 |}
 
@@ -765,8 +761,7 @@ CLOCKWISE
 | To to landing after mission ends
 |-
 | MISSION_END_BEHAVIOR 
-| MISSION_END_BEHAVIOR_
-GO_LANDING
+| MISSION_END_&#8203;BEHAVIOR_&#8203;GO_&#8203;LANDING
 | What to do after mission ends.
 |}
 
@@ -1412,12 +1407,10 @@ WAYPOINT
 |
 |-
 | HOLD_WAYPOINT_TURN_DIRECTION 
-| WPT_CIRCLE_
-CLOCKWISE 
+| WPT_CIRCLE_&#8203;CLOCKWISE 
 |
 |-
-| USE_CONFIG_HOLD_WAYPOINT_
-TURN_DIRECTION 
+| USE_CONFIG_HOLD_WAYPOINT_&#8203;TURN_DIRECTION 
 | true 
 |
 |}
@@ -1927,8 +1920,7 @@ IF_GROUNDSPEED_INVALID
 |
 |-
 | FC_ALTITUDE_MDF_DMAX_1 
-| FC_ALTITUDE_MAX_
-VERTICAL_SPEED 
+| FC_ALTITUDE_&#8203;MAX_&#8203;VERTICAL_&#8203;SPEED 
 |
 |-
 | FC_ALTITUDE_MDF_DMAX_2 
