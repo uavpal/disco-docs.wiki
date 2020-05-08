@@ -36,18 +36,18 @@ There are three circuit boards in the CHUCK:
 ### Main board
 
 #### Top view
-[![Top view of main board](https://github.com/uavpal/disco-docs/blob/master/pcb/chuck-top-thumb.jpg)](https://github.com/uavpal/disco-docs/blob/master/pcb/chuck-top.jpg)
+[![Top view of main board](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/chuck-top-thumb.jpg)](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/chuck-top.jpg)
 
 #### Bottom view
-[![Bottom view of main board](https://github.com/uavpal/disco-docs/blob/master/pcb/chuck-bottom-thumb.jpg)](https://github.com/uavpal/disco-docs/blob/master/pcb/chuck-bottom.jpg)
+[![Bottom view of main board](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/chuck-bottom-thumb.jpg)](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/chuck-bottom.jpg)
 
 ### BLDC board
 
 #### Top view
-[![Top view of BLDC board](https://github.com/uavpal/disco-docs/blob/master/pcb/bldc-top-thumb.jpg)](https://github.com/uavpal/disco-docs/blob/master/pcb/bldc-top.jpg)
+[![Top view of BLDC board](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/bldc-top-thumb.jpg)](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/bldc-top.jpg)
 
 #### Bottom view
-[![Bottom view of BLDC board](https://github.com/uavpal/disco-docs/blob/master/pcb/bldc-bottom-thumb.jpg)](https://github.com/uavpal/disco-docs/blob/master/pcb/bldc-bottom.jpg)
+[![Bottom view of BLDC board](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/bldc-bottom-thumb.jpg)](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/bldc-bottom.jpg)
 
 ### GPS board
 
@@ -55,4 +55,4 @@ There are three circuit boards in the CHUCK:
 The top of the GPS board is just the GPS antenna.
 
 #### Bottom view
-[![Bottom view of GPS board](https://github.com/uavpal/disco-docs/blob/master/pcb/gps-bottom-thumb.jpg)](https://github.com/uavpal/disco-docs/blob/master/pcb/gps-bottom.jpg)
+[![Bottom view of GPS board](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/gps-bottom-thumb.jpg)](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/gps-bottom.jpg)
