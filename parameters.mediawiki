@@ -46,7 +46,8 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 20.0
 |
 |-
-| GLOBAL_CPU_LOAD_UPDATE_PERIOD_USEC
+| GLOBAL_CPU_LOAD_UPDATE_
+PERIOD_USEC
 | 2000000
 |
 |-
@@ -89,15 +90,18 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 9.0
 | Voltage at which the Disco shuts down the motor to protect the battery
 |-
-| BATTERY_PERCENTAGE_TABLE_LENGTH
+| BATTERY_PERCENTAGE_TABLE_
+LENGTH
 | 15
 | Number of entries in the below two parameters
 |-
-| BATTERY_PERCENTAGE_TABLE_PERCENTAGE
+| BATTERY_PERCENTAGE_TABLE_
+PERCENTAGE
 | 0, 5, 10, 15, 25, 45, 55, 79, 84, 88, 91, 94, 96, 98, 100
 | A list of percentages for which voltages are provided below.
 |-
-| BATTERY_PERCENTAGE_TABLE_VOLTAGE
+| BATTERY_PERCENTAGE_TABLE_
+VOLTAGE
 | 9.5, 11.04, 11.11, 11.21, 11.3, 11.4, 11.6, 11.9, 12.02, 12.11, 12.19, 12.26, 12.35, 12.45, 12.5
 | A voltage for each percentage listed above.
 |}
@@ -144,15 +148,18 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | true
 |
 |-
-| IMU_ENABLE_AIRSPEED_CENT_FORCE_COMP
+| IMU_ENABLE_AIRSPEED_
+CENT_FORCE_COMP
 | true
 |
 |-
-| IMU_ENABLE_COMPUTED_MEASUREMENT_ERROR
+| IMU_ENABLE_COMPUTED_
+MEASUREMENT_ERROR
 | true
 |
 |-
-| IMU_CONSECUTIVE_STABLE_DETECTION_THRESHOLD
+| IMU_CONSECUTIVE_STABLE_
+DETECTION_THRESHOLD
 | 100
 |''"0.5 * GLOBAL_FMS_FREQ"''
 |-
@@ -167,7 +174,8 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 !Default value
 !Description
 |-
-| PITOT_FILTER_AIR_ACCELERATION_CO_HZ
+| PITOT_FILTER_AIR_ACCELERATION_
+CO_HZ
 | 0.8
 |
 |-
@@ -183,7 +191,8 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 22.9274
 |
 |-
-| PITOT_FILTER_DYN_PRESSURE_CO_HZ
+| PITOT_FILTER_DYN_PRESSURE_
+CO_HZ
 | 10.0
 |
 |}
@@ -229,19 +238,23 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 1
 | Constant used in US_CMD
 |-
-| ULTRASOUND_CMD_SET_NB_PULSES
+| ULTRASOUND_CMD_SET_
+NB_PULSES
 | 2
 | Constant used in US_CMD
 |-
-| ULTRASOUND_CMD_SET_VOLTAGE_MODE
+| ULTRASOUND_CMD_SET_
+VOLTAGE_MODE
 | 4
 | Constant used in US_CMD
 |-
-| ULTRASOUND_CMD_SET_NB_PULSES_AND_TENSION_MODE
+| ULTRASOUND_CMD_SET_
+NB_PULSES_AND_TENSION_MODE
 | 6
 | Constant used in US_CMD
 |-
-| ULTRASOUND_CMD_SET_FREQUENCY
+| ULTRASOUND_CMD_SET_
+FREQUENCY
 | 8
 | Constant used in US_CMD
 |-
@@ -362,7 +375,8 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 10 
 |
 |-
-| PREFLIGHT_MAX_ALLOWABLE_ATTITUDE_ANGLE 
+| PREFLIGHT_MAX_ALLOWABLE_
+ATTITUDE_ANGLE 
 | 10.0 
 |
 |-
@@ -382,15 +396,18 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 10.6 
 |
 |-
-| PREFLIGHT_MAX_ALLOWABLE_AIRSPEED 
+| PREFLIGHT_MAX_ALLOWABLE_
+AIRSPEED 
 | 2.0 
 |
 |-
-| PREFLIGHT_MAX_ALLOWABLE_HEIGHT 
+| PREFLIGHT_MAX_ALLOWABLE_
+HEIGHT 
 | 10.0 
 |
 |-
-| PREFLIGHT_MAX_ALLOWABLE_ALTITUDE_SIGMA 
+| PREFLIGHT_MAX_ALLOWABLE_
+ALTITUDE_SIGMA 
 | 4.0 
 |
 |-
@@ -511,15 +528,18 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 300.0 
 |
 |-
-| TAKEOFF_REACH_MIN_SPD_GOAL_PITCH_OFFSET 
+| TAKEOFF_REACH_MIN_SPD_
+GOAL_PITCH_OFFSET 
 | 10.0 
 |
 |-
-| TAKEOFF_REACH_MIN_SPD_GOAL_PITCH_RANGE 
+| TAKEOFF_REACH_MIN_SPD_
+GOAL_PITCH_RANGE 
 | 20.0 
 |
 |-
-| TAKEOFF_REACH_MIN_SPD_AIRSPEED_RANGE 
+| TAKEOFF_REACH_MIN_SPD_
+AIRSPEED_RANGE 
 | 7.0 
 |
 |-
@@ -551,11 +571,13 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 30.0 
 |
 |-
-| TAKEOFF_BEST_ANGLE_GOAL_PITCH_REDUCED 
+| TAKEOFF_BEST_ANGLE_GOAL_
+PITCH_REDUCED 
 | 20.0 
 |
 |-
-| TAKEOFF_BEST_ANGLE_GOAL_PITCH_COUNTER 
+| TAKEOFF_BEST_ANGLE_GOAL_
+PITCH_COUNTER 
 | 1000 
 |
 |-
@@ -636,19 +658,23 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 10.0 
 |''"Approach angle to the line, if it is still further away than NAV_LINE_FOLLOW_TAU."''
 |-
-| NAV_WPT_MAXIMUM_COURSE_ERROR_MARGIN_FOR_CIRCLE_TRANSITION 
+| NAV_WPT_MAXIMUM_COURSE_ERROR_
+MARGIN_FOR_CIRCLE_TRANSITION 
 | 10.0 
 |''"The max. course difference between aircraft's course and the course nedded to go to the next CIRCLE or LINE waypoint, starting from a CIRCLE waypoint. In [deg]."''
 |-
-| NAV_WPT_DEFAULT_AIRSPEED_ERROR_MARGIN 
+| NAV_WPT_DEFAULT_AIRSPEED_
+ERROR_MARGIN 
 | 5.0 
 |''"The default precision to have for the airspeed at a waypoint in [m/s]"''
 |-
-| NAV_WPT_DEFAULT_ALTITUDE_ERROR_MARGIN 
+| NAV_WPT_DEFAULT_ALTITUDE_
+ERROR_MARGIN 
 | 5.0 
 |''"The default precision to have for the altitude at a waypoint in [m]"''
 |-
-| NAV_WPT_DEFAULT_COURSE_ERROR_MARGIN 
+| NAV_WPT_DEFAULT_COURSE_
+ERROR_MARGIN 
 | 15.0 
 |''"The default precision to have for the course at a waypoint in [deg]"''
 |-
@@ -660,7 +686,8 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 10.0 
 |''"The precision to have when on a CIRCLE waypoint, distance from ideal radius [m]"''
 |-
-| NAV_WPT_CIRCLE_WAYPOINT_TRANSITION_ANTICIPATION_ANGLE 
+| NAV_WPT_CIRCLE_WAYPOINT_
+TRANSITION_ANTICIPATION_ANGLE 
 | 15.0 
 |''"The angle to anticipate the waypoint transition between circles."''
 |-
@@ -704,7 +731,8 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 50.0 
 |''"Default height above ground for normal waypoints."''
 |-
-| NAV_DEFAULT_TURN_DIRECTION_CLOCKWISE 
+| NAV_DEFAULT_TURN_DIRECTION_
+CLOCKWISE 
 | false 
 |
 |-
@@ -737,7 +765,8 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | To to landing after mission ends
 |-
 | MISSION_END_BEHAVIOR 
-| MISSION_END_BEHAVIOR_GO_LANDING
+| MISSION_END_BEHAVIOR_
+GO_LANDING
 | What to do after mission ends.
 |}
 
@@ -825,7 +854,8 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 30.0 
 |
 |-
-| CLDG_REMAINING_AIR_DISTANCE_MEAN_SPEED 
+| CLDG_REMAINING_AIR_DISTANCE_
+MEAN_SPEED 
 | 12.0 
 |
 |-
@@ -837,7 +867,8 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 30.0 
 |
 |-
-| CLDG_DELTA_HEIGHT_FROM_WPT_TO_STABILIZE 
+| CLDG_DELTA_HEIGHT_FROM_WPT_
+TO_STABILIZE 
 | 20.0 
 |
 |-
@@ -888,15 +919,18 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 30.0 
 |
 |-
-| LLDG_DIST_TO_LANDING_SPOT_THRESHOLD 
+| LLDG_DIST_TO_LANDING_SPOT_
+THRESHOLD 
 | 150.0 
 |
 |-
-| LLDG_DIST_TO_TOUCHDOWN_THRESHOLD 
+| LLDG_DIST_TO_TOUCHDOWN_
+THRESHOLD 
 | -150.0 
 |
 |-
-| LLDG_REL_TO_PLANE_WIND_HEADING_THRESHOLD 
+| LLDG_REL_TO_PLANE_
+WIND_HEADING_THRESHOLD 
 | 70.0 
 |
 |-
@@ -929,7 +963,8 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | Altitude above ground level.
 |-
 | LLDG_INIT_LANDING_ALTITUDE_REF
-| PARAM_ALTITUDE_ABOVE_TAKE_OFF
+| PARAM_ALTITUDE_
+ABOVE_TAKE_OFF
 | ''"=Reference point for the altitude."''
 |-
 | LLDG_INIT_APPROACH_RADIUS
@@ -952,11 +987,13 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 40.0
 |
 |-
-| LLDG_INIT_BASE_WPT_MIN_ANGULAR_SWEEP
+| LLDG_INIT_BASE_WPT_
+MIN_ANGULAR_SWEEP
 | 90.0
 |
 |-
-| LLDG_INIT_OVERHEAD_WPT_MIN_ANGULAR_SWEEP
+| LLDG_INIT_OVERHEAD_WPT_
+MIN_ANGULAR_SWEEP
 | 90.0
 |
 |}
@@ -1046,11 +1083,13 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 30.0 
 |''"The expected slope during touch-down."''
 |-
-| LDGS_FLARE_HEIGHT_NO_OPTIC_FLOW 
+| LDGS_FLARE_HEIGHT_
+NO_OPTIC_FLOW 
 | 3.0 
 |''"The height to aim when optic-flow is not available."''
 |-
-| LDGS_FLARE_HEIGHT_OPTIC_FLOW 
+| LDGS_FLARE_HEIGHT_
+OPTIC_FLOW 
 | 3.0 
 |''"The height to aim when optic-flow is available."''
 |-
@@ -1178,55 +1217,68 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 0.5 
 |
 |-
-| LDGS_DESCENT_SLOPE_ANGLE_LOWER_BND 
+| LDGS_DESCENT_SLOPE_ANGLE_
+LOWER_BND 
 | 5.0 
 |
 |-
-| LDGS_DESCENT_SLOPE_ANGLE_UPPER_BND 
+| LDGS_DESCENT_SLOPE_ANGLE_
+UPPER_BND 
 | 45.0 
 |
 |-
-| LDGS_NORMAL_TOUCH_WIND_COMP_LOWER_BND 
+| LDGS_NORMAL_TOUCH_WIND_COMP_
+LOWER_BND 
 | -10.0 
 |
 |-
-| LDGS_NORMAL_TOUCH_WIND_COMP_UPPER_BND 
+| LDGS_NORMAL_TOUCH_WIND_COMP_
+UPPER_BND 
 | 30.0 
 |
 |-
-| LDGS_NORMAL_TOUCH_NO_MOT_COMP_LOWER_BND 
+| LDGS_NORMAL_TOUCH_NO_MOT_COMP_
+LOWER_BND 
 | -20.0 
 |
 |-
-| LDGS_NORMAL_TOUCH_NO_MOT_COMP_UPPER_BND 
+| LDGS_NORMAL_TOUCH_NO_MOT_COMP_
+UPPER_BND 
 | 50.0 
 |
 |-
-| LDGS_NORMAL_SLOPE_DIST_TOTAL_LOWER_BND 
+| LDGS_NORMAL_SLOPE_DIST_TOTAL_
+LOWER_BND 
 | 20.0 
 |
 |-
-| LDGS_BLIND_TOUCH_WIND_COMP_LOWER_BND 
+| LDGS_BLIND_TOUCH_WIND_COMP_
+LOWER_BND 
 | -10.0 
 |
 |-
-| LDGS_BLIND_TOUCH_WIND_COMP_UPPER_BND 
+| LDGS_BLIND_TOUCH_WIND_COMP_
+UPPER_BND 
 | 30.0 
 |
 |-
-| LDGS_BLIND_TOUCH_NO_MOT_COMP_LOWER_BND 
+| LDGS_BLIND_TOUCH_NO_MOT_COMP_
+LOWER_BND 
 | -20.0 
 |
 |-
-| LDGS_BLIND_TOUCH_NO_MOT_COMP_UPPER_BND 
+| LDGS_BLIND_TOUCH_NO_MOT_COMP_
+UPPER_BND 
 | 50.0 
 |
 |-
-| LDGS_TOUCHDOWN_HEIGHT_AGL_THRESHOLD 
+| LDGS_TOUCHDOWN_HEIGHT_
+AGL_THRESHOLD 
 | 0.5 
 |
 |-
-| LDGS_BLIND_LANDING_HEIGHT_BARO_THRESHOLD 
+| LDGS_BLIND_LANDING_HEIGHT_
+BARO_THRESHOLD 
 | 40.0 
 |
 |}
@@ -1311,11 +1363,13 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 30.0 
 |
 |-
-| FASTC_DELTA_HEIGHT_TO_GO_AROUND_HEIGHT 
+| FASTC_DELTA_HEIGHT_TO_
+GO_AROUND_HEIGHT 
 | 20.0 
 |
 |-
-| FASTC_DELTA_HEIGHT_TO_WAYPOINT 
+| FASTC_DELTA_HEIGHT_TO_
+WAYPOINT 
 | 30.0 
 |
 |-
@@ -1358,10 +1412,12 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 |
 |-
 | HOLD_WAYPOINT_TURN_DIRECTION 
-| WPT_CIRCLE_CLOCKWISE 
+| WPT_CIRCLE_
+CLOCKWISE 
 |
 |-
-| USE_CONFIG_HOLD_WAYPOINT_TURN_DIRECTION 
+| USE_CONFIG_HOLD_WAYPOINT_
+TURN_DIRECTION 
 | true 
 |
 |}
@@ -1408,11 +1464,13 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 18.0 
 |''"Max allowed wind speed"''
 |-
-| SAFETY_STRONG_WIND_GROUNDSPEED_UPPER_BOUND 
+| SAFETY_STRONG_WIND_GROUNDSPEED_
+UPPER_BOUND 
 | 2.0 
 |
 |-
-| SAFETY_STRONG_WIND_AIRSPEED_LOWER_BOUND 
+| SAFETY_STRONG_WIND_AIRSPEED_
+LOWER_BOUND 
 | 5.0 
 |
 |-
@@ -1839,7 +1897,8 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 | 7.0 
 |
 |-
-| FC_DEFAULT_THRUST_COMMAND_IF_GROUNDSPEED_INVALID 
+| FC_DEFAULT_THRUST_COMMAND_
+IF_GROUNDSPEED_INVALID 
 | 0.5 
 |
 |-
@@ -1868,7 +1927,8 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 |
 |-
 | FC_ALTITUDE_MDF_DMAX_1 
-| FC_ALTITUDE_MAX_VERTICAL_SPEED 
+| FC_ALTITUDE_MAX_
+VERTICAL_SPEED 
 |
 |-
 | FC_ALTITUDE_MDF_DMAX_2 
@@ -2287,7 +2347,8 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 |
 |-
 | USER_CONFIG_HOLD_WAYPOINT_TURN_DIRECTION 
-| WPT_CIRCLE_CLOCKWISE 
+| WPT_CIRCLE_
+CLOCKWISE 
 |
 |-
 | USER_CONFIG_HOLD_WAYPOINT_HEIGHT 
@@ -2303,7 +2364,8 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 |
 |-
 | USER_CONFIG_PITCH_MODE_INVERTED 
-| PITCH_MODE_NORMAL 
+| PITCH_MODE_
+NORMAL 
 |
 |-
 | FLAT_VIDEO_STAB_MODE 
@@ -2319,7 +2381,8 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 |
 |-
 | USER_CONFIG_VIDEO_STABILIZATION_MODE 
-| PARTIAL_FLAT_VIDEO_STAB_MODE 
+| PARTIAL_FLAT_
+VIDEO_STAB_MODE 
 |
 |-
 | RETURN_HOME_TYPE_TAKEOFF 
@@ -2331,11 +2394,13 @@ Unless otherwise specified, all parameters use metric units. That means meter fo
 |
 |-
 | USER_CONFIG_RETURN_HOME_TYPE 
-| RETURN_HOME_TYPE_TAKEOFF 
+| RETURN_HOME_
+TYPE_TAKEOFF 
 |
 |-
 | USER_CONFIG_PREFERRED_RETURN_HOME_TYPE 
-| RETURN_HOME_TYPE_TAKEOFF 
+| RETURN_HOME_
+TYPE_TAKEOFF 
 |
 |-
 | USER_CONFIG_RETURN_HOME_DELAY 
