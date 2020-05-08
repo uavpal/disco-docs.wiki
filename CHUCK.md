@@ -29,5 +29,30 @@ Kristian @ slack:
 >https://www.molex.com/pdm_docs/sd/475890001_sd.pdf
 >https://www.molex.com/pdm_docs/sd/475891001_sd.pdf
 
-## boards
-https://diydrones.com/profiles/blogs/parrot-disco-for-whale-and-dolphin-survey-and-a-teardown
+## Boards
+
+There are three circuit boards in the CHUCK:
+
+### Main board
+
+#### Top view
+[![Top view of main board](https://github.com/uavpal/disco-docs/blob/master/pcb/chuck-top-thumb.jpg)](https://github.com/uavpal/disco-docs/blob/master/pcb/chuck-top.jpg)
+
+#### Bottom view
+[![Bottom view of main board](https://github.com/uavpal/disco-docs/blob/master/pcb/chuck-bottom-thumb.jpg)](https://github.com/uavpal/disco-docs/blob/master/pcb/chuck-bottom.jpg)
+
+### BLDC board
+
+#### Top view
+[![Top view of BLDC board](https://github.com/uavpal/disco-docs/blob/master/pcb/bldc-top-thumb.jpg)](https://github.com/uavpal/disco-docs/blob/master/pcb/bldc-top.jpg)
+
+#### Bottom view
+[![Bottom view of BLDC board](https://github.com/uavpal/disco-docs/blob/master/pcb/bldc-bottom-thumb.jpg)](https://github.com/uavpal/disco-docs/blob/master/pcb/bldc-bottom.jpg)
+
+### GPS board
+
+#### Top view
+The top of the GPS board is just the GPS antenna.
+
+#### Bottom view
+[![Bottom view of GPS board](https://github.com/uavpal/disco-docs/blob/master/pcb/gps-bottom-thumb.jpg)](https://github.com/uavpal/disco-docs/blob/master/pcb/gps-bottom.jpg)
