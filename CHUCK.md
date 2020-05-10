@@ -50,7 +50,9 @@ There are three circuit boards in the CHUCK:
 * Flash ROM (U obscured): [Kioxia TC58BYG0S3HBAI6](https://business.kioxia.com/en-us/memory/detail.TC58BYG0S3HBAI6.html) 1 Gbit SLC NAND memory
 * Air speed sensor (U1003): [TE MS4515DO](https://www.te.com/global-en/product-CAT-BLPS0001.html) pressure transducer
 * Wifi chip (U700): [Broadcom BCM43525](https://www.broadcom.com/products/wireless/wireless-lan-infrastructure/bcm43525) 3x3 11ac Dual-band Radio
-
+* Ultrasonic transciever (U505): (Unidentified model)
+* USB hub (U602): [Microchip/SMSC USB2442](http://ww1.microchip.com/downloads/en/devicedoc/00001726b.pdf) 2-Port USB 2.0 Hi-Speed Hub Controller
+* IMU (U1005): [Invensense MPU-6050](https://invensense.tdk.com/products/motion-tracking/6-axis/mpu-6050/) Six-Axis (Gyro + Accelerometer) MEMS MotionTracking Device
 
 ### BLDC board
 
