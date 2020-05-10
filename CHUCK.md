@@ -41,7 +41,7 @@ There are three circuit boards in the CHUCK:
 #### Bottom view
 [![Bottom view of main board](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/chuck-bottom-thumb.jpg)](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/chuck-bottom.jpg)
 
-#### Identified components
+#### Notable components
 
 * Main CPU (U1): Parrot P7 custom chip with ARMv7 core
 * Co-processor (U obscured): Parrot P7MU: Holds ADC, temperature sensor etc.
