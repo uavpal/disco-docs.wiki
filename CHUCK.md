@@ -41,6 +41,16 @@ There are three circuit boards in the CHUCK:
 #### Bottom view
 [![Bottom view of main board](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/chuck-bottom-thumb.jpg)](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/chuck-bottom.jpg)
 
+#### Identified components
+
+* Main CPU (U1): Parrot P7 custom chip with ARMv7 core
+* Co-processor (U obscured): Parrot P7MU: Holds ADC, temperature sensor etc.
+* RAM (U200): [Nanya NT5CC128M16JR-DI](https://www.nanya.com/en/Product/4114/NT5CC128M16JR-DI) 2Gbit DD3 DRAM
+* Flash ROM (U obscured): [Kioxia TC58BYG0S3HBAI6](https://business.kioxia.com/en-us/memory/detail.TC58BYG0S3HBAI6.html) 1 Gbit SLC NAND memory
+* Air speed sensor (U1003): [TE MS4515DO](https://www.te.com/global-en/product-CAT-BLPS0001.html) pressure transducer
+* Wifi chip (U700): [Broadcom BCM43525](https://www.broadcom.com/products/wireless/wireless-lan-infrastructure/bcm43525) 3x3 11ac Dual-band Radio
+
+
 ### BLDC board
 
 #### Top view
