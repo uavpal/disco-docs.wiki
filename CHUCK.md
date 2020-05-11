@@ -81,7 +81,7 @@ There are three circuit boards in the CHUCK:
 The top of the GPS board is just the GPS antenna.
 
 #### Bottom view
-[![Bottom view of GPS board](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/gps-bottom-thumb.jpg)](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/gps-bottom.jpg)# Boot log for the chuck
+[![Bottom view of GPS board](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/gps-bottom-thumb.jpg)](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/gps-bottom.jpg)
 
 ## Boot log
 
