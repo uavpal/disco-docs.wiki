@@ -38,20 +38,24 @@ There are three circuit boards in the CHUCK:
 #### Top view
 [![Top view of main board](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/chuck-top-thumb.jpg)](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/chuck-top.jpg)
 
+#### Components
+
+* RAM (U200): [Nanya NT5CC128M16JR-DI](https://www.nanya.com/en/Product/4114/NT5CC128M16JR-DI) 2Gbit DD3 DRAM
+* Air speed sensor (U1003): [TE MS4515DO](https://www.te.com/global-en/product-CAT-BLPS0001.html) pressure transducer
+* Wifi chip (U700): [Broadcom BCM43525](https://www.broadcom.com/products/wireless/wireless-lan-infrastructure/bcm43525) 3x3 11ac Dual-band Radio
+
 #### Bottom view
 [![Bottom view of main board](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/chuck-bottom-thumb.jpg)](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/chuck-bottom.jpg)
 
-#### Notable components
+#### Components
 
 * Main CPU (U1): Parrot P7 custom chip with ARMv7 core
 * Co-processor (U obscured): Parrot P7MU: Holds ADC, temperature sensor etc.
-* RAM (U200): [Nanya NT5CC128M16JR-DI](https://www.nanya.com/en/Product/4114/NT5CC128M16JR-DI) 2Gbit DD3 DRAM
 * eMMC (U1300): [Kioxia THGBMJG8C2LBAIL](https://business.kioxia.com/en-us/memory/mlc-nand/emmc.html) 32GB
 * Flash ROM (U obscured): [Kioxia TC58BYG0S3HBAI6](https://business.kioxia.com/en-us/memory/detail.TC58BYG0S3HBAI6.html) 1 Gbit SLC NAND memory
-* Air speed sensor (U1003): [TE MS4515DO](https://www.te.com/global-en/product-CAT-BLPS0001.html) pressure transducer
-* Wifi chip (U700): [Broadcom BCM43525](https://www.broadcom.com/products/wireless/wireless-lan-infrastructure/bcm43525) 3x3 11ac Dual-band Radio
 * USB hub (U602): [Microchip/SMSC USB2442](http://ww1.microchip.com/downloads/en/devicedoc/00001726b.pdf) 2-Port USB 2.0 Hi-Speed Hub Controller
 * IMU (U1004 & U1005): 2 x [Invensense MPU-6050](https://invensense.tdk.com/products/motion-tracking/6-axis/mpu-6050/) Six-Axis (Gyro + Accelerometer) MEMS MotionTracking Device
+* Ultrasonic transducer (U1001): Model unknown
 
 ### BLDC board
 
