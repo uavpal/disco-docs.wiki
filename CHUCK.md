@@ -49,7 +49,7 @@ There are three circuit boards in the CHUCK:
 
 #### Components
 
-* Main CPU (U1): Parrot P7 custom chip with ARMv7 core and Mali400 GPU
+* Main CPU (U1): Parrot P7 custom chip with two ARMv7 cores and a Mali400 GPU
 * Co-processor (U obscured): Parrot P7MU: Holds ADC, temperature sensor etc.
 * eMMC (U1300): [Kioxia THGBMJG8C2LBAIL](https://business.kioxia.com/en-us/memory/mlc-nand/emmc.html) 32GB
 * Flash ROM (U obscured): [Kioxia TC58BYG0S3HBAI6](https://business.kioxia.com/en-us/memory/detail.TC58BYG0S3HBAI6.html) 1 Gbit SLC NAND memory
