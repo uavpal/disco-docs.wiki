@@ -72,3 +72,8 @@ The top of the GPS board is just the GPS antenna.
 
 #### Bottom view
 [![Bottom view of GPS board](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/gps-bottom-thumb.jpg)](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/gps-bottom.jpg)
+
+### Other components
+
+* Front camera: [ON Semiconductor MT9F002](https://www.onsemi.com/pub/Collateral/MT9F002-D.PDF) 1/2.3‐inch 14 Mp CMOS Digital Image Sensor
+* Down camera: [ON Semiconductor MT9V117](https://files.niemo.de/aptina_pdfs/MT9V117_Data_Sheet.pdf) 1/6-inch 0.3 Mp CMOS Digital Image Sensor
