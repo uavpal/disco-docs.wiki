@@ -67,6 +67,11 @@ There are three circuit boards in the CHUCK:
 #### Top view
 [![Top view of BLDC board](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/bldc-top-thumb.jpg)](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/bldc-top.jpg)
 
+#### Components
+
+* CPU (U101): [Cypress CY8C3445AXI-104](https://www.cypress.com/part/cy8c3445axi-104) 8-bit System-on-Chip with Intel 8051 core
+* Fuse (F2): Fuse on the power line to the main board
+
 #### Bottom view
 [![Bottom view of BLDC board](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/bldc-bottom-thumb.jpg)](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/bldc-bottom.jpg)
 
