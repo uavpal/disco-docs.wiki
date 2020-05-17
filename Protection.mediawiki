@@ -4,6 +4,11 @@ There are two main ways of protecting the foam of the airplane: Tape and Laminat
 Tape is good for protecting the most exposed areas, such as the leading edges of the wing and the landing zone on the belly. Use a bi-directional filament tape such as [https://www.3m.com/3M/en_US/company-us/all-3m-products/~/Scotch-Bi-Directional-Filament-Tape-8959/?N=5002385+3293242300&rt=rud 3M 8969], it is nearly impossible to rip. It is also a bit heavy though, so you probably do not want to cover the entire plane with it.
 
 For that, you use laminate. It is a polyester covering film to laminate the drone.
+==Repairing the EPP==
+* Tape the hinge using filament tape. Clean surfaces with alcohol. Fold the elevon down, apply tape on the top side. Fold it up, apply tape on the bottom side side.
+* Try warming the bent eleveon with hot water, it should expand back to original shape.
+* If that fails, clamp it softly between two boards or other straight items for at least a day.
+* If that fails too, tape/glue a 3mm carbon tube to the trailing edge to keep it straight.
 
 ===Instructions===
 * [https://www.flitetest.com/articles/quick-tip-laminating-a-foam-core-wing flitetest: quick tip laminating a foam core wing]/[https://www.flitetest.com/articles/How_to_apply_laminate_film flitetest: how to apply laminate film]
