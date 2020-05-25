@@ -1,4 +1,5 @@
 ==Stronger motor==
+The motor is mostly limited by the ESC, that provides electrical power to the motor. The ESC is inside the CHUCK thus can't be replaced. The only alternative to that is using Ardupilot instead of the stock flight systems.
 (what size and strenght?
 The cylindrical portion of the motor is called the "can". Can size is a crude proxy for power. The wider and longer the can is, the more power it can handle.)
 * Leopard 2835 has been used by multiple people, also in the [https://www.youtube.com/watch?v=FZ81hwX20e4 Night Fury]
