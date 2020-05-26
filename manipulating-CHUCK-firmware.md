@@ -11,7 +11,7 @@ _**Note: backup first! Make sure you mount the 'disk' as writeable! Settings get
 There are three known temperature sensors, see: https://github.com/uavpal/disco-docs/issues/9
 
 ## BLDC test
-As the Disco doesn't have the Brushless Direct Current (BLDC) motors, many options do not work in the program `BLDC_Test_bench`.
+Run `BLDC_Test_bench -h` to get a list of options. This program is used in both Disco and Bebop, so some options are only useful on either model.
 
 ### Locator sound when you loose your Disco
 `BLDC_Test_bench -M -1` or `-2` plays sound #1 respectively #2 in a loop.
