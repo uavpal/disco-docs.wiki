@@ -81,18 +81,18 @@ An important factor when considering making your own Li-Ion battery packs is how
 
 ===Recommended 18650 cells===
 * As a general rule, higher storage capacity cells have lower discharge rate. You need at least 16A discharge rate for the pack, which in a 3S2P pack means minimum 8A per cell. A 3S3P pack can make do with 6A per cell.
-* For 1P packs (3 cells) these cells are recommended:
+* For 1p packs (3 cells) these cells are recommended:
 ** Sony US18650VTC6 3000mAh (2809 mAh @ 3A and 2483 mAh @ 20A)
-* For 2P and 3P packs (3/6 cells) these cells are recommended:
+* For 2p and 3p packs (3/6 cells) these cells are recommended:
 ** Samsung INR18650-35E 3500mAh (3146 mAh @ 3A)
 ** Sanyo NCR18650GA 3500mAh (3071 mAh @ 3A)
 
 ===Recommended 21700 cells===
 * 21700 cells suit the Disco well. The generally higher discharge rate of 21700 cells means it is possible to build light-weight 3S1P (3-cell) battery packs using these cells while still getting a good capacity boost compared to the stock battery.
-* For 1P packs (3 cells) these cells are recommended:
+* For 1p packs (3 cells) these cells are recommended:
 ** Samsung INR21700-40T (3647 mAh @ 3A)
 ** Sony US21700VTC6A 4000mAh (3492 mAh @ 3A)
-* For 2P packs (6 cells) these cells are recommended:
+* For 2p packs (6 cells) or larger, these cells are recommended:
 ** LG 21700 M50 5000mAh (4630 mAh @ 3A)
 ** Samsung INR21700-50E 5000mAh (4551 mAh @ 3A)
 
@@ -149,14 +149,14 @@ Note! These tables are designed to let you use your battery to the fullest. Ther
 These tables were generated using measurement data kindly donated by Henrik at https://lygte-info.dk.
 
 ====Sanyo NCR18650GA====
-3S2P packs: (Use this for Kluosi 7000 mAh)
+3s2p packs: (Use this for Kluosi 7000 mAh)
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.65, 8.79, 8.92, 9.16, 9.35, 9.51, 9.64, 9.74, 9.82, 9.99, 10.12, 10.7, 11.38, 11.53, 11.7, 11.83, 11.92, 12.0, 12.25
 BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 50, 75, 80, 85, 90, 95, 98, 100
 </pre>
 
-3S3P packs: (Use this for Kluosi 10500 mAh or bigger)
+3s3p packs: (Use this for Kluosi 10500 mAh or bigger)
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.66, 8.8, 8.94, 9.19, 9.41, 9.6, 9.75, 9.87, 9.97, 10.15, 10.27, 10.86, 11.52, 11.68, 11.86, 12.0, 12.1, 12.18, 12.38
@@ -165,14 +165,14 @@ BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 5
 
 ====Samsung INR18650-35E====
 
-3S2P packs:
+3s2p packs:
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.64, 8.77, 8.89, 9.1, 9.25, 9.38, 9.5, 9.61, 9.69, 9.86, 9.99, 10.61, 11.32, 11.52, 11.7, 11.8, 11.91, 12.02, 12.32
 BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 50, 75, 80, 85, 90, 95, 98, 100
 </pre>
 
-3S3P packs:
+3s3p packs:
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.67, 8.81, 8.94, 9.17, 9.34, 9.51, 9.67, 9.81, 9.92, 10.1, 10.25, 10.83, 11.51, 11.69, 11.88, 11.98, 12.07, 12.17, 12.41
@@ -180,21 +180,21 @@ BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 5
 </pre>
 
 ====Sony US18650VTC6====
-3S1P packs:
+3s1p packs:
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.63, 8.74, 8.84, 9.01, 9.16, 9.3, 9.44, 9.58, 9.7, 9.92, 10.08, 10.73, 11.38, 11.54, 11.66, 11.75, 11.83, 11.92, 12.22
 BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 50, 75, 80, 85, 90, 95, 98, 100
 </pre>
 
-3S2P packs:
+3s2p packs:
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.66, 8.79, 8.9, 9.09, 9.25, 9.39, 9.54, 9.68, 9.81, 10.06, 10.25, 10.94, 11.58, 11.76, 11.92, 12.0, 12.08, 12.18, 12.41
 BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 50, 75, 80, 85, 90, 95, 98, 100
 </pre>
 
-3S3P packs:
+3s3p packs:
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.68, 8.82, 8.94, 9.13, 9.29, 9.43, 9.58, 9.72, 9.86, 10.12, 10.33, 11.03, 11.66, 11.86, 12.03, 12.11, 12.18, 12.28, 12.47
@@ -202,14 +202,14 @@ BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 5
 </pre>
 
 ====Samsung INR21700-50E====
-3S2P packs:
+3s2p packs:
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.65, 8.77, 8.89, 9.11, 9.31, 9.5, 9.65, 9.78, 9.88, 10.05, 10.18, 10.77, 11.45, 11.62, 11.81, 11.92, 11.99, 12.08, 12.31
 BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 50, 75, 80, 85, 90, 95, 98, 100
 </pre>
 
-3S3P packs:
+3s3p packs:
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.66, 8.8, 8.93, 9.15, 9.36, 9.56, 9.73, 9.87, 9.99, 10.17, 10.3, 10.91, 11.58, 11.76, 11.96, 12.06, 12.12, 12.2, 12.39
