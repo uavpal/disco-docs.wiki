@@ -37,8 +37,8 @@ Replacing (or supplementing) your stock battery with a larger capacity battery c
 * Normal cells deliver 3.7V and are charged at 4.2V.
 ** "LiHV" cells run at 3.8V; some Multistar batteries are LiHV
 ** some cells still deliver 3.6V, but are rare
-* 3S means three in series, so 3.7V*3=11.1V, or 3.8V*3=11.4V
-* 3S2P means three in series, but two parallel, to double the power
+* 3s means three in series, so 3.7V*3=11.1V, or 3.8V*3=11.4V
+* 3s2p means three in series, but two in parallel, to double the power
 * (LiFePo4 can safely be ignored)
 
 * Because the battery pack consists of three cells, each cell has to be balanced while charging: hence, you need a [[batteries#Battery_chargers|balance charger]].
@@ -65,22 +65,22 @@ Adding a bigger LiPo doesn't require changing your Disco settings, but you need 
 
 ==Li-Ion battery packs==
 * Many people fly battery packs made of 18650 Li-Ion cells. These cells provide higher energy per weight ratio than li-po batteries.
-* Li-Ion cells can not supply as high currents as Li-Po cells. Therefore you often use two or more cells in parallel (such as 3S2P).
-* 18650 cells exist that supply 30A. With such cells 3S1P will suffice. You do not gain much capacity compared to the stock li-po battery though.
+* Li-Ion cells can not supply as high currents as Li-Po cells. Therefore you often use two or more cells in parallel (such as 3s2p).
+* 18650 cells exist that supply 30A. With such cells 3s1p will suffice. You do not gain much capacity compared to the stock li-po battery though.
 * A 18650 cell is shorter (65mm) than the battery compartment (87mm) and two are thinner (2*18=36mm) than the 43mm space, but three cells high (3*18mm) interferes with the xt60 connector to the chuck. This can be worked around.
 
 ==Pre-built Li-Ion packs==
-* [https://www.gettitanpower.com/products/3-5ah-11-1v-60w-endurance Titan 3S is a 3S1P NCR18650GA pack]. A single pack can not provide enough current to drive the motor at lower battery percentages. Two is recommended. Two packs fit the Disco when you cut out a part behind the original battery compartment. The shift in centre of gravity is reported to not be an issue.
-* FPV-brain.net makes a 3S2P pack that is fitted for the Disco, with a 3d-printed cradle. They're only available on Facebook.
-* [https://www.aliexpress.com/item/32944696094.html Kluosi UAV 7000mAh] is a 3S2P pack with Panasonic NCR1850GA cells in a 2x3 configuration. Leave a comment when ordering if you want them to build some other configuration. Recommended charging current: 0.5C = 3.5A.
-* [https://www.aliexpress.com/item/32944608901.html Kluosi UAV 10500 mAh] is a 3S3P pack with Panasonic NCR1850GA cells in a 3x3 configuration. Leave a comment when ordering if you want them to build some other configuration. Recommended charging current: 0.5C = 5A.
-* [https://marsen.com.au/products/battery-packs/parrot-disco-fpv-11-1v-10000mah-li-ion-battery-upgrade/ Marsen 10000mAh] is a 3S3P pack in a 5+4 configuration that is made specifically for the Parrot Disco. Unfortunately Marsen can't ship this pack outside Australia.
+* [https://www.gettitanpower.com/products/3-5ah-11-1v-60w-endurance Titan 3S] is a 3s1p NCR18650GA pack. A single pack can not provide enough current to drive the motor at lower battery percentages. Two is recommended. Two packs fit the Disco when you cut out a part behind the original battery compartment. The shift in centre of gravity is reported to not be an issue.
+* FPV-brain.net makes a 3s2p pack that is fitted for the Disco, with a 3d-printed cradle. They're only available on Facebook.
+* [https://www.aliexpress.com/item/32944696094.html Kluosi UAV 7000mAh] is a 3s2p pack with Panasonic NCR1850GA cells in a 2x3 configuration. Leave a comment when ordering if you want them to build some other configuration. Recommended charging current: 0.5C = 3.5A.
+* [https://www.aliexpress.com/item/32944608901.html Kluosi UAV 10500 mAh] is a 3s3p pack with Panasonic NCR1850GA cells in a 3x3 configuration. Leave a comment when ordering if you want them to build some other configuration. Recommended charging current: 0.5C = 5A.
+* [https://marsen.com.au/products/battery-packs/parrot-disco-fpv-11-1v-10000mah-li-ion-battery-upgrade/ Marsen 10000mAh] is a 3s3p pack in a 5+4 configuration that is made specifically for the Parrot Disco. Unfortunately Marsen can't ship this pack outside Australia.
 
 ==DIY Li-Ion packs==
 An important factor when considering making your own Li-Ion battery packs is how to connect the cells together. They are not easy to solder, you can easily damage the cells by heating them up too much. All professionally made Li-Ion packs are spot welded, a method that transmit far less heat to the cell internals.
 
 ===Recommended 18650 cells===
-* As a general rule, higher storage capacity cells have lower discharge rate. You need at least 16A discharge rate for the pack, which in a 3S2P pack means minimum 8A per cell. A 3S3P pack can make do with 6A per cell.
+* As a general rule, higher storage capacity cells have lower discharge rate. You need at least 16A discharge rate for the pack, which in a 3s2p pack means minimum 8A per cell. A 3s3p pack can make do with 6A per cell.
 * For 1p packs (3 cells) these cells are recommended:
 ** Sony US18650VTC6 3000mAh (2809 mAh @ 3A and 2483 mAh @ 20A)
 * For 2p and 3p packs (3/6 cells) these cells are recommended:
@@ -88,7 +88,7 @@ An important factor when considering making your own Li-Ion battery packs is how
 ** Sanyo NCR18650GA 3500mAh (3071 mAh @ 3A)
 
 ===Recommended 21700 cells===
-* 21700 cells suit the Disco well. The generally higher discharge rate of 21700 cells means it is possible to build light-weight 3S1P (3-cell) battery packs using these cells while still getting a good capacity boost compared to the stock battery.
+* 21700 cells suit the Disco well. The generally higher discharge rate of 21700 cells means it is possible to build light-weight 3s1p (3-cell) battery packs using these cells while still getting a good capacity boost compared to the stock battery.
 * For 1p packs (3 cells) these cells are recommended:
 ** Samsung INR21700-40T (3647 mAh @ 3A)
 ** Sony US21700VTC6A 4000mAh (3492 mAh @ 3A)
