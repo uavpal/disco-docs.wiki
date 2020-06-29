@@ -73,7 +73,7 @@ Adding a bigger LiPo doesn't require changing your Disco settings, but you need 
 * [https://www.gettitanpower.com/products/3-5ah-11-1v-60w-endurance Titan 3S] is a 3s1p NCR18650GA pack. A single pack can not provide enough current to drive the motor at lower battery percentages. Two is recommended. Two packs fit the Disco when you cut out a part behind the original battery compartment. The shift in centre of gravity is reported to not be an issue.
 * FPV-brain.net makes a 3s2p pack that is fitted for the Disco, with a 3d-printed cradle. They're only available on Facebook.
 * [https://www.aliexpress.com/item/32944696094.html Kluosi UAV 7000mAh] is a 3s2p pack with Panasonic NCR1850GA cells in a 2x3 configuration. Leave a comment when ordering if you want them to build some other configuration. Recommended charging current: 0.5C = 3.5A.
-* [https://www.aliexpress.com/item/32944608901.html Kluosi UAV 10500 mAh] is a 3s3p pack with Panasonic NCR1850GA cells in a 3x3 configuration. Leave a comment when ordering if you want them to build some other configuration. Recommended charging current: 0.5C = 5A.
+* [https://www.aliexpress.com/item/4001087066211.html Kluosi UAV 10500 mAh] is a 3s3p pack with Panasonic NCR1850GA cells in a 5+4 Parrot Disco specific configuration. Recommended charging current: 0.5C = 5A.
 * [https://marsen.com.au/products/battery-packs/parrot-disco-fpv-11-1v-10000mah-li-ion-battery-upgrade/ Marsen 10000mAh] is a 3s3p pack in a 5+4 configuration that is made specifically for the Parrot Disco. Unfortunately Marsen can't ship this pack outside Australia.
 
 ==DIY Li-Ion packs==
