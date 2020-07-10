@@ -141,6 +141,8 @@ SAFETY_LOW_BATTERY_PERCENT = 9.6
 #Battery voltage below which a critical alert is emitted.
 SAFETY_CRITICAL_BATTERY_PERCENT = 0</pre>
 
+===Default configuration / battery table for stock battery===
+See the [https://github.com/uavpal/disco-docs/blob/master/default%20fw/1.7.1/etc/parameters.conf#L28 stock parameters.conf from Firmware 1.7.1]
 ===Cell specific battery tables===
 You also need to change the battery percentage table to get an accurate reading. The table is slightly different for different battery packs, depending on the number and type of li-ion cells used.
 
