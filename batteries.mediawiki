@@ -35,7 +35,7 @@ Replacing (or supplementing) your stock battery with a larger capacity battery c
 * The term 'LiPo pack' is commonly used for flat battery packs common in RC and thin laptops
 ** The term 'LiIon" or "Li-Ion" is commonly used for round cells, like the ubiquitous '18650' that looks like a fat penlite - found in Tesla's, vapers, older laptops.
 * Normal cells deliver 3.7V and are charged at 4.2V.
-** "LiHV" cells run at 3.8V; some Multistar batteries are LiHV
+** "LiHV" cells run at 3.8V per cell; Multistar is a common seller of LiHV. Incompatible with the Parrot Disco.
 ** some cells still deliver 3.6V, but are rare
 * 3s means three in series, so 3.7V*3=11.1V, or 3.8V*3=11.4V
 * 3s2p means three in series, but two in parallel, to double the power
@@ -62,6 +62,7 @@ This "battery level stuck" effect can also be seen with cold batteries. Cold bat
 Adding a bigger LiPo doesn't require changing your Disco settings, but you need to cut out a bit of foam for your new battery and buy a [[batteries#Battery_chargers|balancing charger]].
 * [https://hobbyking.com/en_us/turnigy-graphene-4000mah-3s-15c-w-xt60.html Turnigy Graphene 4000 mAh] and [https://hobbyking.com/en_us/turnigy-graphene-5200mah-3s-15c-w-xt60.html 5200 mAh] is Hobbyking's own brand; a bit larger than the stock battery, so *carefully* cut out a bit of space in the width of the Disco.
 * Be careful with battery packs sold on eBay and AliExpress, they often have poor quality
+* The Disco hardware will not accept ''LiHV'' (high voltage batteries). No (hardware) mod is possible/known.
 
 ==Li-Ion battery packs==
 * Many people fly battery packs made of 18650 Li-Ion cells. These cells provide higher energy per weight ratio than li-po batteries.
