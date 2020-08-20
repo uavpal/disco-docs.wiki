@@ -101,6 +101,7 @@ An important factor when considering making your own Li-Ion battery packs is how
 Depending on the size and disposition of your battery pack, you might have to carve a little in the foam on the side and/or behind the stock battery bay.
 
 Here is a top view drawing of the stock battery bay showing the size of 18650 and 21700 li-ion cells in transverse and longitudinal configurations:
+
 [[https://user-images.githubusercontent.com/229360/73398553-014dab00-42e6-11ea-8a9b-6500167b8328.png]]
 
 Here is a side view drawing comparing various battery pack configurations with the stock battery bay:
