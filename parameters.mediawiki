@@ -2384,7 +2384,7 @@ VIDEO_STAB_MODE
 | USER_CONFIG_RETURN_HOME_TYPE 
 | RETURN_HOME_
 TYPE_TAKEOFF 
-| "I edited the following to be Pilot instead of Takeoff. I went to test my disco and the disco won't even launch with the launch button." -- redparrott727
+| "I edited this to be Pilot instead of Takeoff. I went to test my disco and the disco won't even launch with the launch button." -- redparrott727
 |-
 | USER_CONFIG_PREFERRED_RETURN_HOME_TYPE 
 | RETURN_HOME_
