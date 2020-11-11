@@ -11,6 +11,11 @@ You can modify the CHUCK to make it allow a higher current draw, thus enable use
 
 This is done by changing the value of resistor R135 on bottom-side the BLDC board. The stock resistor is a R010 (10 mΩ), giving a current limit of ~25 A. Lowering the resistance to 7 mΩ (adding two R050 resistors on top) raises the current limit to ~35 A.
 
+
+[[https://user-images.githubusercontent.com/229360/98817587-990e2700-242a-11eb-9bdf-c9c127b9a2d3.jpg]]
+
+Do note that the MR30 motor connector is rated for 30 amp peak current.
+
 ==Better servos==
 * [https://uavpal.com/disco-docs/Servo-Replacement-for-the-Parrot-Disco EMAX ES08MD II Digital Servo Replacement for the Parrot Disco]
 ==Navigation lights==
