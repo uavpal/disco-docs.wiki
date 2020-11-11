@@ -1,10 +1,16 @@
-==Stronger motor==
-The motor is mostly limited by the ESC, that provides electrical power to the motor. The ESC is inside the CHUCK thus can't be replaced. The only alternative to that is using Ardupilot instead of the stock flight systems.
-(what size and strenght?
-The cylindrical portion of the motor is called the "can". Can size is a crude proxy for power. The wider and longer the can is, the more power it can handle.)
+==Alternative motor==
+The choice of motor is limited by the BLDC motor controller. It rejects motors with a current draw higher than 25 A or thereabouts. The BLDC is custom to the CHUCK and cannot be replaced with a normal ESC.
+
+Some motors that have been paired with the CHUCK:
 * Leopard 2835 has been used by multiple people, also in the [https://www.youtube.com/watch?v=FZ81hwX20e4 Night Fury]
 * SunnySky X2216 looks like a good alternative.
-* a previously suggested motor with a much smaller can but higher claimed power: https://hobbyking.com/en_us/multistar-elite-2308-1400-multi-rotor-motor-cw-ccw.html
+* A previously suggested motor with a much smaller can but higher claimed power: https://hobbyking.com/en_us/multistar-elite-2308-1400-multi-rotor-motor-cw-ccw.html
+
+==Raise current limit==
+You can modify the CHUCK to make it allow a higher current draw, thus enable use of a bigger motor and/or a bigger propeller.
+
+This is done by changing the value of resistor R135 on bottom-side the BLDC board. The stock resistor is a R010 (10 mΩ), giving a current limit of ~25 A. Lowering the resistance to 7 mΩ (adding two R050 resistors on top) raises the current limit to ~35 A.
+
 ==Better servos==
 * [https://uavpal.com/disco-docs/Servo-Replacement-for-the-Parrot-Disco EMAX ES08MD II Digital Servo Replacement for the Parrot Disco]
 ==Navigation lights==
