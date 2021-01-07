@@ -1072,7 +1072,7 @@ MIN_ANGULAR_SWEEP
 |-
 | LDGS_TOUCHDOWN_SLOPE 
 | 30.0 
-|''"The expected slope during touch-down."''
+|The expected slope angle during touch-down. Lower this value to 25 or 20 for softer landings with a heavy plane.
 |-
 | LDGS_FLARE_HEIGHT_
 NO_OPTIC_FLOW 
