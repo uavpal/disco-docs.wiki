@@ -153,14 +153,14 @@ Note! These tables are designed to let you use your battery to the fullest. Ther
 These tables were generated using measurement data kindly donated by Henrik at https://lygte-info.dk.
 
 ====Sanyo NCR18650GA====
-3s2p packs: (Use this for Kluosi 7000 mAh)
+3s2p packs: (Use this for NCR 7000 mAh)
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.65, 8.79, 8.92, 9.16, 9.35, 9.51, 9.64, 9.74, 9.82, 9.99, 10.12, 10.7, 11.38, 11.53, 11.7, 11.83, 11.92, 12.0, 12.25
 BATTERY_PERCENTAGE_TABLE_PERCENTAGE = 0, 1, 2, 3, 5, 7, 9, 11, 13, 15, 20, 25, 50, 75, 80, 85, 90, 95, 98, 100
 </pre>
 
-3s3p packs: (Use this for Kluosi 10500 mAh or bigger)
+3s3p packs: (Use this for NCR 10500 mAh or bigger)
 <pre>
 BATTERY_PERCENTAGE_TABLE_LENGTH = 20
 BATTERY_PERCENTAGE_TABLE_VOLTAGE = 8.5, 8.66, 8.8, 8.94, 9.19, 9.41, 9.6, 9.75, 9.87, 9.97, 10.15, 10.27, 10.86, 11.52, 11.68, 11.86, 12.0, 12.1, 12.18, 12.38
