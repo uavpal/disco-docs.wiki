@@ -30,6 +30,7 @@ Kristian @ slack:
 >https://www.molex.com/pdm_docs/sd/475891001_sd.pdf
 
 ## Boards
+X-Ray images for the boards are now available. To view them correctly, use ImageJ ([click for online version](https://ij.imjoy.io/)) and open the corresponding tif file. Then go to image -> Adjust -> Brightness/Contrast and change them to view different layers of the board.
 
 There are three circuit boards in the CHUCK:
 
@@ -37,6 +38,8 @@ There are three circuit boards in the CHUCK:
 
 #### Top view
 [![Top view of main board](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/chuck-top-thumb.jpg)](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/chuck-top.jpg)
+
+[Download X-Ray](https://github.com/uavpal/disco-docs/blob/master/pcb/X-Ray_CHUCK.tif?raw=true)
 
 #### Components
 
@@ -67,6 +70,8 @@ There are three circuit boards in the CHUCK:
 #### Top view
 [![Top view of BLDC board](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/bldc-top-thumb.jpg)](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/bldc-top.jpg)
 
+[Download X-Ray](https://github.com/uavpal/disco-docs/blob/master/pcb/X-Ray_BLDC.tif?raw=true)
+
 #### Components
 
 * CPU (U101): [Cypress CY8C3445AXI-104](https://www.cypress.com/part/cy8c3445axi-104) 8-bit System-on-Chip with Intel 8051 core
@@ -82,6 +87,8 @@ The top of the GPS board is just the GPS antenna.
 
 #### Bottom view
 [![Bottom view of GPS board](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/gps-bottom-thumb.jpg)](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/gps-bottom.jpg)
+
+[Download X-Ray](https://github.com/uavpal/disco-docs/blob/master/pcb/X-Ray_GPS.tif?raw=true)
 
 ## Boot log
 
