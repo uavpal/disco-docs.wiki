@@ -30,7 +30,7 @@ Kristian @ slack:
 >https://www.molex.com/pdm_docs/sd/475891001_sd.pdf
 
 ## Boards
-X-Ray images for the boards are now available. To view them correctly, use ImageJ ([click for online version](https://ij.imjoy.io/)) and open the corresponding tif file. Then go to image -> Adjust -> Brightness/Contrast and change them to view different layers of the board.
+X-Ray images for the boards are now available (see download link below each image). To view them correctly, use ImageJ ([click for online version](https://ij.imjoy.io/)) and open the corresponding tif file. Then go to image -> Adjust -> Brightness/Contrast and change them to view different layers of the board.
 
 There are three circuit boards in the CHUCK:
 
