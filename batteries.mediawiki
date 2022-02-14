@@ -73,20 +73,23 @@ Adding a bigger LiPo doesn't require changing your Disco settings, but you need 
 ==Pre-built Li-Ion packs==
 * [https://www.gettitanpower.com/products/3-5ah-11-1v-60w-endurance Titan 3S] is a 3s1p NCR18650GA pack. A single pack can not provide enough current to drive the motor at lower battery percentages. Two is recommended. Two packs fit the Disco when you cut out a part behind the original battery compartment. The shift in centre of gravity is reported to not be an issue.
 * FPV-brain.net makes a 3s2p pack that is fitted for the Disco, with a 3d-printed cradle. They're only available on Facebook.
-* [https://s.click.aliexpress.com/e/_d7ZjZIv Kluosi UAV 7000mAh] is a 3s2p pack <del>with Panasonic NCR18650GA cells</del> in a 3+3 Parrot Disco specific configuration (parallelogram). '''Update 2021-05:''' Kluosi has changed from NCR to "KLS-35P" cells with lower capacity. Buyer beware.
-* [https://s.click.aliexpress.com/e/_dWewQcv Kluosi UAV 10500 mAh] is a 3s3p pack <del>with Panasonic NCR18650GA cells</del> in a 5+4 Parrot Disco specific configuration (isosceles trapezoid). '''Update 2021-05:''' Kluosi has changed from NCR to "KLS-35P" cells with lower capacity. Buyer beware.
+* [https://s.click.aliexpress.com/e/_d7ZjZIv Kluosi UAV 7000mAh] is a 3s2p pack <del>with Panasonic NCR18650GA cells</del> in a 3+3 Parrot Disco specific configuration (parallelogram). '''Update 2021-05:''' Kluosi has changed their standard cell from NCR to "KLS-35P" cells with lower capacity and discharge rating. These are not recommended.
+* [https://s.click.aliexpress.com/e/_dWewQcv Kluosi UAV 10500 mAh] is a 3s3p pack <del>with Panasonic NCR18650GA cells</del> in a 5+4 Parrot Disco specific configuration (isosceles trapezoid). '''Update 2021-05:''' Kluosi has changed their standard cell from NCR to "KLS-35P" cells with lower capacity and discharge rating. These are not recommended.
 * [https://marsen.com.au/products/battery-packs/parrot-disco-fpv-11-1v-10000mah-li-ion-battery-upgrade/ Marsen 10000mAh] is a 3s3p pack in a 5+4 configuration that is made specifically for the Parrot Disco. Unfortunately Marsen can't ship this pack outside Australia.
 
 ==DIY Li-Ion packs==
 An important factor when considering making your own Li-Ion battery packs is how to connect the cells together. They are not easy to solder, you can easily damage the cells by heating them up too much. All professionally made Li-Ion packs are spot welded, a method that transmit far less heat to the cell internals.
 
 ===Recommended 18650 cells===
-* As a general rule, higher storage capacity cells have lower discharge rate. You need at least 16A discharge rate for the pack, which in a 3s2p pack means minimum 8A per cell. A 3s3p pack can make do with 6A per cell.
+* As a general rule, higher storage capacity cells have lower discharge rate. You need at least 16A discharge rate for the pack, which in a 3s2p pack means minimum 8A per cell. A 3s3p pack can make do with 6A per cell. 
 * For 1p packs (3 cells) these cells are recommended:
 ** Sony US18650VTC6 3000mAh (2809 mAh @ 3A and 2483 mAh @ 20A)
 * For 2p and 3p packs (3/6 cells) these cells are recommended:
+** Sony US18650VTC6 3000mAh (2809 mAh @ 3A and 2483 mAh @ 20A)
 ** Samsung INR18650-35E 3500mAh (3146 mAh @ 3A)
 ** Sanyo NCR18650GA 3500mAh (3071 mAh @ 3A)
+
+A note on cells: While many people have good experience with the low-discharge Sanyo and Samsung cells, they do not provide as linear a battery curve as the higher-discharge Sony cells do. What this means in practice is that, as the battery nears empty, big climbs will pull the battery percentage down quite fast with the Sony and Samsung cells while the Sony cells provide a more linear curve.
 
 ===Recommended 21700 cells===
 * 21700 cells suit the Disco well. The generally higher discharge rate of 21700 cells means it is possible to build light-weight 3s1p (3-cell) battery packs using these cells while still getting a good capacity boost compared to the stock battery.
