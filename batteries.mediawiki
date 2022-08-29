@@ -59,10 +59,11 @@ If you for example climb very high at the beginning of a flight, your battery le
 This "battery level stuck" effect can also be seen with cold batteries. Cold batteries drop their voltage under load more than warm batteries, due to increased internal resistance. But batteries under load warm up, causing the battery voltage to in some cases actually ''rise'' with increased use! This too will result in the Disco user interface showing the battery level being stuck on the same value for longer than expected.
 
 ==LiPo battery upgrades==
-Adding a bigger LiPo doesn't require changing your Disco settings, but you need to cut out a bit of foam for your new battery and buy a [[batteries#Battery_chargers|balancing charger]].
-* [https://hobbyking.com/en_us/turnigy-graphene-4000mah-3s-15c-w-xt60.html Turnigy Graphene 4000 mAh] and [https://hobbyking.com/en_us/turnigy-graphene-5200mah-3s-15c-w-xt60.html 5200 mAh] is Hobbyking's own brand; a bit larger than the stock battery, so *carefully* cut out a bit of space in the width of the Disco.
-* Be careful with battery packs sold on eBay and AliExpress, they often have poor quality
-* The Disco hardware will not accept ''LiHV'' (high voltage batteries). No (hardware) mod is possible/known.
+Adding a bigger LiPo doesn't require changing your Disco settings, but you may need to cut out a bit of foam to fit the new battery.
+* [https://www.amazon.co.uk/dp/B09CK96Z2B Zeee Premium Series 3S Lipo Battery 11.4V 120C 4200mAh] is a very close fit to stock. Comes with Deans plug so you also need a [https://www.amazon.co.uk/dp/B09K5NZ82Q/ Deans/XT60 adapter].
+* [https://hobbyking.com/en_us/turnigy-graphene-4000mah-3s-15c-w-xt60.html Turnigy Graphene 4000 mAh] and [https://hobbyking.com/en_us/turnigy-graphene-5200mah-3s-15c-w-xt60.html 5200 mAh] is Hobbyking's own brand; a bit larger than the stock battery, so carefully cut out a bit of space in the width of the Disco.
+* Be careful with battery packs sold on eBay and AliExpress, some have poor quality.
+* The Disco hardware will not accept ''LiHV'' (high voltage batteries), it throws an error message. No known hardware mod exists.
 
 ==Li-Ion battery packs==
 * Many people fly battery packs made of 18650 Li-Ion cells. These cells provide higher energy per weight ratio than li-po batteries.
