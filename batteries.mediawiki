@@ -33,10 +33,9 @@ Replacing (or supplementing) your stock battery with a larger capacity battery c
 ** here is a difference in continuous C, peak C, and charging C.
 
 * The term 'LiPo pack' is commonly used for flat battery packs common in RC and thin laptops
-** The term 'LiIon" or "Li-Ion" is commonly used for round cells, like the ubiquitous '18650' that looks like a fat penlite - found in Tesla's, vapers, older laptops.
-* Normal cells deliver 3.7V and are charged at 4.2V.
-** "LiHV" cells run at 3.8V per cell; Multistar is a common seller of LiHV. Incompatible with the Parrot Disco.
-** some cells still deliver 3.6V, but are rare
+** The term 'LiIon" or "Li-Ion" is commonly used for round cells, like the ubiquitous '18650' that looks like a fat penlite - found in Teslas, vapers, older laptops.
+* Normal cells are charged to 4.2V
+* "LiHV" cells are carged higher, up to 4.5V. They are incompatible with the Parrot Disco.
 * 3s means three in series, so 3.7V*3=11.1V, or 3.8V*3=11.4V
 * 3s2p means three in series, but two in parallel, to double the power
 * (LiFePo4 can safely be ignored)
@@ -72,15 +71,13 @@ Adding a bigger LiPo doesn't require changing your Disco settings, but you may n
 * A 18650 cell is shorter (65mm) than the battery compartment (87mm) and two are thinner (2*18=36mm) than the 43mm space, but three cells high (3*18mm) interferes with the xt60 connector to the chuck. This can be worked around.
 
 ==Pre-built Li-Ion packs==
-* [https://upgradeenergytech.com/products/upgrade-energy-dark-lithium-3s-11-1v-4100mah-25c-liion Upgrade Energy Dark Lithium 4100 mah 3S] is a 3s1p Molicel P42A pack made in the USA. It is a good pack to start getting into LiIon, giving a significant battery upgrade without adding much weight. It is sold in their web shop but also available from [https://www.getfpv.com/upgrade-energy-dark-lithium-4100mah-3s-11-1v-25c-li-ion-battery.html GetFPV] and [https://www.ebay.com/itm/203650110951 Ebay].
-* [https://www.gettitanpower.com/products/3-5ah-11-1v-60w-endurance Titan 3S] is a 3s1p NCR18650GA pack. A single pack can not provide enough current to drive the motor at lower battery percentages. Two is recommended. Two packs fit the Disco when you cut out a part behind the original battery compartment. The shift in centre of gravity is reported to not be an issue.
-* FPV-brain.net makes a 3s2p pack that is fitted for the Disco, with a 3d-printed cradle. They're only available on Facebook.
-* [https://s.click.aliexpress.com/e/_d7ZjZIv Kluosi UAV 7000mAh] is a 3s2p pack <del>with Panasonic NCR18650GA cells</del> in a 3+3 Parrot Disco specific configuration (parallelogram). '''Update 2021-05:''' Kluosi has changed their standard cell from NCR to "KLS-35P" cells with lower capacity and discharge rating. These are not recommended.
-* [https://s.click.aliexpress.com/e/_dWewQcv Kluosi UAV 10500 mAh] is a 3s3p pack <del>with Panasonic NCR18650GA cells</del> in a 5+4 Parrot Disco specific configuration (isosceles trapezoid). '''Update 2021-05:''' Kluosi has changed their standard cell from NCR to "KLS-35P" cells with lower capacity and discharge rating. These are not recommended.
+(Updated 2022-12-08)
+* [https://www.upgradeenergytech.com/product-page/3s-11-1v-4200mah-25c-dark-lithium Upgrade Energy Dark Lithium 3S 4200mah] is a 3s1p Molicel P42A pack made in the USA. It is a good pack to start getting into LiIon, giving a significant battery upgrade without adding much weight. It is sold in their web shop but also available from [https://www.getfpv.com/upgrade-energy-dark-lithium-4100mah-3s-11-1v-25c-li-ion-battery.html GetFPV] and [https://www.ebay.com/itm/203650110951 Ebay].
+* [https://titanbatteries.com/products/titan-6000mah-11-1v?_pos=14&_sid=42309ed61&_ss=r Titan 3S 6000mAh] is a 3s2p Murata US18650VTC6 pack made in the USA.
 * [https://marsen.com.au/products/battery-packs/parrot-disco-fpv-11-1v-10000mah-li-ion-battery-upgrade/ Marsen 10000mAh] is a 3s3p pack in a 5+4 configuration that is made specifically for the Parrot Disco. Unfortunately Marsen can't ship this pack outside Australia.
 
 ==DIY Li-Ion packs==
-An important factor when considering making your own Li-Ion battery packs is how to connect the cells together. They are not easy to solder, you can easily damage the cells by heating them up too much. All professionally made Li-Ion packs are spot welded, a method that transmit far less heat to the cell internals.
+You can absolutely make your own Li-Ion battery pack. You need to get a spot welder, they are available from ~$50 online. [https://www.banggood.com/DIY-Spot-Welder-9-Gears-Mini-Spot-Welding-Machine-With-Quick-Release-Pen-Nickel-Plate-18650-Battery-Spot-Welder-p-1805616.html Such as this BIFRC one].
 
 ===Recommended 18650 cells===
 * As a general rule, higher storage capacity cells have lower discharge rate. You need at least 16A discharge rate for the pack, which in a 3s2p pack means minimum 8A per cell. A 3s3p pack can make do with 6A per cell. 
@@ -96,6 +93,7 @@ A note on cells: While many people have good experience with the low-discharge S
 ===Recommended 21700 cells===
 * 21700 cells suit the Disco well. The generally higher discharge rate of 21700 cells means it is possible to build light-weight 3s1p (3-cell) battery packs using these cells while still getting a good capacity boost compared to the stock battery.
 * For 1p packs (3 cells) these cells are recommended:
+** Molicel P42A 4200 mAh (3832 mAh @ 3A)
 ** Samsung INR21700-40T (3647 mAh @ 3A)
 ** Sony US21700VTC6A 4000mAh (3492 mAh @ 3A)
 * For 2p packs (6 cells) or larger, these cells are recommended:
