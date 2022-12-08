@@ -88,7 +88,7 @@ You can absolutely make your own Li-Ion battery pack. You need to get a spot wel
 ** Samsung INR18650-35E 3500mAh (3146 mAh @ 3A)
 ** Sanyo NCR18650GA 3500mAh (3071 mAh @ 3A)
 
-A note on cells: While many people have good experience with the low-discharge Sanyo and Samsung cells, they do not provide as linear a battery curve as the higher-discharge Sony cells do. What this means in practice is that, as the battery nears empty, big climbs will pull the battery percentage down quite fast with the Sony and Samsung cells while the Sony cells provide a more linear curve.
+A note on cells: While many people have good experience with the low-discharge Sanyo and Samsung cells, they do not provide as linear a battery curve as the higher-discharge Sony cells do. What this means in practice is that, as the battery nears empty, big climbs will pull the battery percentage down quite fast with the Sanyo and Samsung cells while the Sony cells provide a more linear curve.
 
 ===Recommended 21700 cells===
 * 21700 cells suit the Disco well. The generally higher discharge rate of 21700 cells means it is possible to build light-weight 3s1p (3-cell) battery packs using these cells while still getting a good capacity boost compared to the stock battery.
