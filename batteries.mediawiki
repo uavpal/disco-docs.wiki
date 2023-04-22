@@ -71,8 +71,9 @@ Adding a bigger LiPo doesn't require changing your Disco settings, but you may n
 * A 18650 cell is shorter (65mm) than the battery compartment (87mm) and two are thinner (2*18=36mm) than the 43mm space, but three cells high (3*18mm) interferes with the xt60 connector to the chuck. This can be worked around.
 
 ==Pre-built Li-Ion packs==
-(Updated 2022-12-08)
-* [https://www.upgradeenergytech.com/product-page/3s-11-1v-4200mah-25c-dark-lithium Upgrade Energy Dark Lithium 3S 4200mah] is a 3s1p Molicel P42A pack made in the USA. It is a good pack to start getting into LiIon, giving a significant battery upgrade without adding much weight. It is sold in their web shop but also available from [https://www.getfpv.com/upgrade-energy-dark-lithium-4100mah-3s-11-1v-25c-li-ion-battery.html GetFPV] and [https://www.ebay.com/itm/203650110951 Ebay].
+(Updated 2023-04-22)
+* [https://www.upgradeenergytech.com/product-page/parrot-disco-upgrade-battery Upgrade Energy Parrot Disco Upgrade Battery] is a 5000mAh 3s1p 21700 pack consisting of what is listed as "Tesla cells", which probably means Panasonic NCR21700A. Made in the USA. It is a good pack to start getting into LiIon, giving a significant battery upgrade without adding much weight. 
+* [https://www.upgradeenergytech.com/product-page/3s-11-1v-4200mah-25c-dark-lithium Upgrade Energy Dark Lithium 3S 4200mah] is a 3s1p Molicel P42A pack made in the USA. It is sold in their web shop but also available from [https://www.getfpv.com/upgrade-energy-dark-lithium-4100mah-3s-11-1v-25c-li-ion-battery.html GetFPV] and [https://www.ebay.com/itm/203650110951 Ebay].
 * [https://titanbatteries.com/products/titan-6000mah-11-1v Titan 3S 6000mAh] is a 3s2p Murata US18650VTC6 pack made in the USA.
 * [https://marsen.com.au/products/battery-packs/parrot-disco-fpv-11-1v-10000mah-li-ion-battery-upgrade/ Marsen 10000mAh] is a 3s3p pack in a 5+4 configuration that is made specifically for the Parrot Disco. Unfortunately Marsen can't ship this pack outside Australia.
 * [http://electronicarc.com/catalogo/lion-power-li-ion-battery-pack-3s2p-7000mah-111v-p-3549.html ElectronicaRC 3S2P 7000 mAh] is made of Sanyo NCR18650GA cells. It is made in and shipped from Spain, and thus convenient for EU citizens. They build it with an XT90 connector as default, so remember to ask them to put on an XT60 instead.
