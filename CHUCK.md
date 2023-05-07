@@ -80,6 +80,10 @@ There are three circuit boards in the CHUCK:
 #### Bottom view
 [![Bottom view of BLDC board](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/bldc-bottom-thumb.jpg)](https://raw.githubusercontent.com/uavpal/disco-docs/master/pcb/bldc-bottom.jpg)
 
+#### Components
+
+* Motor driver (U104): [MPS MP6530](https://www.monolithicpower.com/en/mp6530.html)
+
 ### GPS board
 
 #### Top view
