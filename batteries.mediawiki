@@ -151,12 +151,12 @@ SAFETY_CRITICAL_BATTERY_PERCENT = 0</pre>
 
 In addition to the above voltage-specific parameters, you may want to try changing a few flight parameters to help the Disco handle the heavier battery. Some people experience roll instability with a bigger battery, and these changes makes the Disco more stable when turning:
 <pre>
-# Increase turn radius to 50m (default 30)
+# Increase turn radius to 50m (default 30.0)
 # This both reduces roll and slows down how fast the wind direction changes.
 NAV_DEFAULT_RADIUS = 50.0
 
-# Limit roll angle to 20 degrees (default 35)
-NAV_DEFAULT_MAX_TURNRATE = 20
+# Limit roll angle to 20 degrees (default 35.0)
+NAV_DEFAULT_MAX_TURNRATE = 20.0
 
 # If the above changes are not enough, you can try increasing cruise speed from 12 to 16 m/s.
 # This increases lift and control authority at the cost of some endurance.
